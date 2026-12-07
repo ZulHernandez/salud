@@ -8,6 +8,7 @@ import { UIContextProvider } from "./components/context/UIProvider.jsx";
 import { LanguageContextProvider } from "./components/context/LanguageProvider.jsx";
 import { ViewContextProvider } from "./components/context/ViewProvider.jsx";
 import { ThemeContextProvider } from "./components/context/ThemeProvider.jsx";
+import { FavoritosContextProvider } from "./components/context/FavoritosProvider.jsx";
 
 import "./styles/index.scss";
 
@@ -23,9 +24,11 @@ root.render(
                 <ViewContextProvider>
                     <ThemeContextProvider>
                         <GlassFilterProvider>
-                            <UIContextProvider>
-                                <App />
-                            </UIContextProvider>
+                            <FavoritosContextProvider>
+                                <UIContextProvider>
+                                    <App />
+                                </UIContextProvider>
+                            </FavoritosContextProvider>
                         </GlassFilterProvider>
                     </ThemeContextProvider>
                 </ViewContextProvider>

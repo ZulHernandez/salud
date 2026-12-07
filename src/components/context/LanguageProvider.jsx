@@ -1,11 +1,12 @@
 import { useCallback, useMemo } from "react";
-import { useNavigate, useLocation } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
+import { useLocationDeFondo } from "../../hooks/useLocationDeFondo";
 import { translations } from "../../utils/i18n";
 import { LanguageContext } from "./LanguageContext";
 
 export const LanguageContextProvider = ({ children }) => {
 	const navigate = useNavigate();
-	const location = useLocation();
+	const location = useLocationDeFondo();
 
 	// Extraemos el idioma directamente del path: /home/es/lista -> es
 	const pathSegments = location.pathname.split("/");
@@ -24,6 +25,7 @@ export const LanguageContextProvider = ({ children }) => {
 				translations[language]?.themeColors?.[key] || // Buscamos en el nuevo objeto de colores
 				translations[language]?.licours?.[key] || // Buscamos en el nuevo objeto de filtros
 				translations[language]?.drinks?.[key] || // Buscamos en el nuevo objeto de tragos
+				translations[language]?.ganish?.[key] || // Nombres de adornos (hielo, cítricos, hierbas...)
 				key
 			);
 		},

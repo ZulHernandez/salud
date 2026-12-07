@@ -1,0 +1,43 @@
+@use "../tokens/tokens.scss" as *;
+
+.main-no-results.trago-no-encontrado {
+    @include fnFlex(column, center, center, 1.5rem);
+    width: 100%;
+    min-height: 40vh;
+    text-align: center;
+    padding: 4rem 2rem;
+
+    h2 {
+        @include fnFont(2.4rem, 900, normal, -0.08rem, $negro);
+    }
+
+    span {
+        @include fnFont(1.6rem, 400, normal, normal, rgba($negro, 0.65));
+    }
+}
+
+.trago-no-encontrado-acciones {
+    @include fnFlex(row, center, center, 1.5rem);
+    flex-wrap: wrap;
+    margin-top: 1.5rem;
+}
+
+.trago-no-encontrado-boton {
+    @include fnFont(1.5rem, 700, normal, normal, #fff);
+    background-color: $rojo;
+    border: $rojo 0.2rem solid;
+    border-radius: 2rem;
+    padding: 1rem 2rem;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.2s ease;
+
+    &:hover {
+        opacity: 0.85;
+    }
+
+    &--secundario {
+        background-color: transparent;
+        color: $rojo;
+    }
+}

@@ -1,0 +1,48 @@
+@use "../tokens/tokens.scss" as *;
+
+.trago-modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    background-color: rgba(0, 0, 0, 0.5);
+    @include fnFlex(row, center, flex-start, 0rem);
+    padding: 6rem 6rem;
+    // El contenido siempre cabe en 80vh en escritorio (ver
+    // .trago-detalle-nav/-visor/-contenido, con su propio scroll interno
+    // y altura fija a 80vh), así que el backdrop nunca necesita scrollear
+    // ahí. En mobile, en cambio, .trago-detalle pasa a columna apilada
+    // (nav + visor + contenido, uno debajo del otro) y esa columna sí
+    // puede ser más alta que la pantalla: el backdrop -el mismo elemento
+    // que ya se pasa como scrollRootRef para el IntersectionObserver de
+    // useSeccionActiva- tiene que poder scrollear para alcanzarlo.
+    overflow-y: hidden;
+    overflow-x: hidden;
+    @media (max-width: 900px) {
+        padding: 3rem 1.5rem;
+        overflow-y: auto;
+    }
+}
+
+.trago-modal-contenedor {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+    height: 80vh;
+    background-color: #ffffff;
+    border-radius: 2rem;
+    padding: 5rem 5rem 5rem 3rem;
+    margin: auto 0;
+
+    @media (max-width: 900px) {
+        // Alto fijo a 80vh: en la columna apilada de mobile el contenido
+        // real (nav + visor + contenido) casi siempre pesa más que eso, y
+        // se desbordaba del cuadro blanco en vez de empujarlo a crecer.
+        // Acá, en cambio, el cuadro blanco crece con su contenido -lo que
+        // scrollea es el backdrop de afuera, ver arriba-.
+        height: auto;
+        min-height: 0;
+        margin: 0;
+        padding: 3rem 2rem;
+        border-radius: 2rem;
+    }
+}

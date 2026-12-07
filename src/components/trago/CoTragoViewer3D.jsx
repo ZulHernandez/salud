@@ -1,0 +1,233 @@
+import { useEffect, useMemo, useRef, useState } from "react";
+import { Canvas, useFrame } from "@react-three/fiber";
+import { OrbitControls } from "@react-three/drei";
+import * as THREE from "three";
+
+import { useLiquidBands3D } from "../../hooks/useLiquidBands3D";
+import { useLanguage } from "../context/LanguageContext";
+import VasoLiquido3D from "./three/VasoLiquido3D";
+import { calcularExplosion, MARGEN_ENCUADRE, VELOCIDAD_ANIMACION } from "../../utils/vasos3d/animacionExplosion";
+import { obtenerRadioMaximo } from "../../utils/vasos3d/perfilesVasos3d";
+
+// Proporciones FIJAS del ángulo 3/4 de la cámara. En una cámara
+// ortográfica la distancia a la que está no cambia el tamaño aparente de
+// nada -eso lo hace el zoom (ver ActualizadorCamara)-, así que basta con
+// una distancia fija y generosa (sobra para el peor caso, totalmente
+// explotado) en vez de tener que recalcularla a cada cuadro; lo único que
+// sí tiene que animarse cuadro a cuadro es la altura del punto de mira,
+// que es la que de verdad decide qué tan "grande" se ve el trago.
+function calcularEncuadreBase(alturaMaximaPosible) {
+	const distancia = alturaMaximaPosible * 3;
+	const lejano = Math.max(distancia * 2, alturaMaximaPosible * 10);
+	return {
+		lejano,
+		offsetX: distancia * 0.42,
+		offsetZ: distancia * 0.91,
+		offsetYExtra: alturaMaximaPosible * 0.12,
+	};
+}
+
+// Cota generosa (no exacta: solo para dimensionar distancia/plano lejano,
+// que no afectan el tamaño aparente) del peor caso totalmente explotado,
+// muy por encima de cualquier separación real que calcularExplosion vaya
+// a pedir en pantalla -así el plano lejano nunca recorta nada aunque el
+// visor sea enorme o chiquito-.
+function estimarAlturaMaximaPosible(perfil, bandas) {
+	return perfil.altura * (2 + bandas.length);
+}
+
+// Función plana (fuera del componente) a propósito: muta la cámara, los
+// controles y el objeto plano `estado` (ya des-referenciado de su ref)
+// cada cuadro -patrón estándar en este archivo para animar sin pasar por
+// refs de React dentro de useFrame, ver VasoLiquido3D-.
+function actualizarCamara(camera, controles, encuadreBase, estado, delta, miraYActual, zoomObjetivo) {
+	if (Math.abs(camera.zoom - zoomObjetivo) > 1e-4) {
+		camera.zoom = zoomObjetivo;
+		camera.updateProjectionMatrix();
+	}
+
+	if (estado.resetting) {
+		camera.position.x = THREE.MathUtils.damp(camera.position.x, encuadreBase.offsetX, 4, delta);
+		camera.position.z = THREE.MathUtils.damp(camera.position.z, encuadreBase.offsetZ, 4, delta);
+		controles.target.x = THREE.MathUtils.damp(controles.target.x, 0, 4, delta);
+		controles.target.z = THREE.MathUtils.damp(controles.target.z, 0, 4, delta);
+
+		if (
+			Math.abs(camera.position.x - encuadreBase.offsetX) < 0.01 &&
+			Math.abs(camera.position.z - encuadreBase.offsetZ) < 0.01
+		) {
+			estado.resetting = false;
+		}
+	}
+
+	// Panning vertical: siempre activo siguiendo el estado de explosión
+	// (arrastre o no). Se mueve cámara Y punto de mira la misma distancia
+	// para preservar el ángulo actual del usuario.
+	const deltaY = miraYActual - controles.target.y;
+	if (Math.abs(deltaY) > 1e-4) {
+		controles.target.y += deltaY;
+		camera.position.y += deltaY;
+	}
+
+	controles.update();
+}
+
+// Vive DENTRO del <Canvas>: cada cuadro
+//  1) anima el progreso mezcla <-> explosión (mismo damp, misma velocidad
+//     y el mismo delta de cuadro que usa VasoLiquido3D, así quedan
+//     sincronizados sin tener que compartir una ref entre componentes),
+//  2) con ese progreso, interpola el alto de encuadre entre "solo el
+//     vaso" (mezclado: el trago se ve lo más grande posible, sin dejar
+//     aire reservado para una explosión que todavía no pasó) y "vaso +
+//     explotado completo" (calcularExplosion, con el piso de separación
+//     en píxeles ya resuelto para el alto real del visor),
+//  3) ajusta el zoom ortográfico y hace panning vertical (cámara + punto
+//     de mira, la misma distancia los dos, para no leerse como un cambio
+//     de ángulo) para seguir ese centro que sube al explotar,
+//  4) si el puntero salió del visor, además suelta el ángulo que el
+//     usuario arrastró (solo X/Z) y lo regresa al 3/4 de siempre, sin
+//     pelearse con el panning vertical de arriba (que sigue el estado de
+//     explosión, no el mouse) -ver actualizarCamara-.
+function ActualizadorCamara({ perfil, bandas, exploded, controlsRef, encuadreBase, estadoPuntero, radioMaximoPerfil }) {
+	const progresoRef = useRef(0);
+
+	useFrame(({ camera, size }, delta) => {
+		const controles = controlsRef.current;
+		if (!camera.isOrthographicCamera || !controles) return;
+
+		const objetivo = exploded ? 1 : 0;
+		progresoRef.current = THREE.MathUtils.damp(progresoRef.current, objetivo, VELOCIDAD_ANIMACION, delta);
+		const progreso = progresoRef.current;
+
+		const { alturaEncuadreExplotado } = calcularExplosion(perfil, bandas, size.height);
+		const alturaEncuadreActual = THREE.MathUtils.lerp(perfil.altura, alturaEncuadreExplotado, progreso);
+		const miraYActual = alturaEncuadreActual / 2;
+
+		// El zoom tiene que respetar AMBAS dimensiones, no solo el alto: un
+		// vaso corto y ancho (rocks, old fashioned) puede necesitar más ancho
+		// de pantalla, en proporción, que lo que el margen calculado solo a
+		// partir del alto del contenedor le iba a dar -terminaba recortado
+		// por los lados en vez de ajustado-. Se usa el zoom más chico de los
+		// dos (el que más "aleja" la cámara) para que SIEMPRE quepan las dos
+		// cosas completas, aunque eso signifique no llenar del todo la otra
+		// dimensión.
+		const zoomDesdeAlto = size.height / (alturaEncuadreActual * MARGEN_ENCUADRE);
+		const zoomDesdeAncho = size.width / (radioMaximoPerfil * 2 * MARGEN_ENCUADRE);
+		const zoomObjetivo = Math.min(zoomDesdeAlto, zoomDesdeAncho);
+
+		actualizarCamara(camera, controles, encuadreBase, estadoPuntero.current, delta, miraYActual, zoomObjetivo);
+	});
+
+	return null;
+}
+
+const CoTragoViewer3D = ({ drink }) => {
+	const { t } = useLanguage();
+	const { perfil, bandas } = useLiquidBands3D(drink);
+	const [exploded, setExploded] = useState(false);
+
+	// Encuadre inicial: en reposo (sin explotar), el visor arranca
+	// encuadrando solo el vaso -el trago se ve lo más grande posible desde
+	// el primer cuadro-; ActualizadorCamara toma el relevo a partir de ahí.
+	const alturaMaximaPosible = useMemo(
+		() => estimarAlturaMaximaPosible(perfil, bandas),
+		[perfil, bandas],
+	);
+	const encuadreBase = useMemo(
+		() => calcularEncuadreBase(alturaMaximaPosible),
+		[alturaMaximaPosible],
+	);
+	const posicionInicial = useMemo(
+		() => [encuadreBase.offsetX, perfil.altura / 2 + encuadreBase.offsetYExtra, encuadreBase.offsetZ],
+		[encuadreBase, perfil.altura],
+	);
+	const miraInicial = useMemo(() => [0, perfil.altura / 2, 0], [perfil.altura]);
+	const radioMaximoPerfil = useMemo(() => obtenerRadioMaximo(perfil), [perfil]);
+
+	const controlsRef = useRef(null);
+	// Flags simples compartidos con el interior del Canvas; no necesitan
+	// disparar un re-render de React, por eso viven en un ref.
+	const estadoPuntero = useRef({ down: false, saliendoConArrastre: false, resetting: false });
+
+	useEffect(() => {
+		const alSoltar = () => {
+			estadoPuntero.current.down = false;
+			if (estadoPuntero.current.saliendoConArrastre) {
+				estadoPuntero.current.saliendoConArrastre = false;
+				estadoPuntero.current.resetting = true;
+			}
+		};
+		window.addEventListener("pointerup", alSoltar);
+		return () => window.removeEventListener("pointerup", alSoltar);
+	}, []);
+
+	const alEntrarPuntero = () => {
+		estadoPuntero.current.resetting = false;
+		estadoPuntero.current.saliendoConArrastre = false;
+	};
+	const alSalirPuntero = () => {
+		if (estadoPuntero.current.down) {
+			estadoPuntero.current.saliendoConArrastre = true;
+		} else {
+			estadoPuntero.current.resetting = true;
+		}
+	};
+	const alPresionarPuntero = () => {
+		estadoPuntero.current.down = true;
+		estadoPuntero.current.resetting = false;
+	};
+
+	return (
+		<div className="detalle-viewer-3d">
+			<div className="detalle-viewer-3d-lienzo">
+				<Canvas
+					orthographic
+					camera={{ position: posicionInicial, near: 0.1, far: encuadreBase.lejano, zoom: 1 }}
+					onPointerEnter={alEntrarPuntero}
+					onPointerLeave={alSalirPuntero}
+					onPointerDown={alPresionarPuntero}
+				>
+					<ambientLight intensity={0.75} />
+					<directionalLight position={[5, 10, 7]} intensity={1.1} />
+					<directionalLight position={[-6, 4, -5]} intensity={0.4} />
+
+					<VasoLiquido3D
+						perfil={perfil}
+						bandas={bandas}
+						mixColor={drink.mix_color || drink.ingredients[0]?.alcohol?.color || "#8a5a3c"}
+						exploded={exploded}
+					/>
+
+					<OrbitControls
+						ref={controlsRef}
+						target={miraInicial}
+						enablePan={false}
+						enableZoom={false}
+						minPolarAngle={Math.PI * 0.15}
+						maxPolarAngle={Math.PI * 0.85}
+					/>
+					<ActualizadorCamara
+						perfil={perfil}
+						bandas={bandas}
+						exploded={exploded}
+						controlsRef={controlsRef}
+						encuadreBase={encuadreBase}
+						estadoPuntero={estadoPuntero}
+						radioMaximoPerfil={radioMaximoPerfil}
+					/>
+				</Canvas>
+			</div>
+
+			<button
+				type="button"
+				className={`detalle-viewer-3d-explotar${exploded ? " activo" : ""}`}
+				onClick={() => setExploded((valor) => !valor)}
+				aria-pressed={exploded}
+			>
+				{t(exploded ? "trago-detalle__ver-mezclado" : "trago-detalle__ver-capas")}
+			</button>
+		</div>
+	);
+};
+
+export default CoTragoViewer3D;

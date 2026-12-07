@@ -4,7 +4,9 @@
     @include fnFlex(column, flex-start, flex-start, 3rem);
     padding: 2rem 5rem;
     h1 {
-        margin: 0;
+        // Separa el encabezado de letra del final de la sección anterior
+        // (si no, queda pegado al último item/card de arriba).
+        margin: 6rem 0 0;
     }
     @media (max-width: 660px) {
         padding: 18rem 3rem;
@@ -15,12 +17,29 @@
     &-lista {
         width: 100%;
     }
+    &-trago {
+        padding: 14rem 5rem 2rem;
+        max-width: 140rem;
+        margin: 0 auto;
+        @media (max-width: 660px) {
+            padding: 20rem 3rem 2rem;
+        }
+    }
     &-cuadricula {
         // Cada fila ya trae exactamente "columns" tragos (los arma
         // useCatalogRows para la virtualización), así que no hace falta
         // flex-wrap: la fila siempre cabe.
         @include fnFlex(row, flex-start, flex-start, 3rem);
         width: 100%;
+        // El gap HORIZONTAL entre cards de una misma fila ya es 3rem (ver
+        // arriba), pero entre una fila y la siguiente no había nada: el
+        // listado está virtualizado con filas position:absolute (ver
+        // RoHome), así que el "gap" de .main (el flex column de afuera)
+        // no les llega -gap solo afecta a hijos en flujo normal-. El
+        // margin sí lo mide measureElement (igual que el margin-top de
+        // 2rem en .list, ver list.scss), así que alcanza con este
+        // margin-top para que el gap vertical quede igual al horizontal.
+        margin-top: 3rem;
     }
     &-no-results {
         @include fnFlex(column, center, center, 1rem);
@@ -33,5 +52,15 @@
         span{
             @include fnFont(1.5rem, 600, normal, normal, rgba($negro, 0.4));
         }
+    }
+}
+
+.trago-detalle-volver {
+    @include fnFont(1.4rem, 600, normal, normal, rgba($negro, 0.6));
+    display: inline-block;
+    margin-bottom: 2rem;
+    text-decoration: none;
+    &:hover {
+        color: $rojo;
     }
 }

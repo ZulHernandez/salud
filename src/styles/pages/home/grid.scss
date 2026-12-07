@@ -1,7 +1,15 @@
 @use "../../tokens/tokens.scss" as *;
 
 .grid {
+    position: relative;
     @include fnFlex(column, flex-start, center, 3rem);
+
+    &-favorito {
+        position: absolute;
+        top: 1.6rem;
+        right: 1.8rem;
+        z-index: 2;
+    }
     // La fila (.main-cuadricula) ya trae un número fijo de tragos por
     // breakpoint (ver CatalogProvider), así que cada card solo necesita
     // repartirse el espacio disponible entre sus hermanas de la misma fila.
@@ -38,8 +46,13 @@
         .grid-viewer-liquid-layer {
             background-color: transparent !important;
         }
+        // 3rem -> 3.2rem acá era justo lo que, en la cuadrícula angosta
+        // (2-3 columnas), podía empujar un nombre a una línea más y
+        // cambiar el alto de esa card frente a sus vecinas al pasar el
+        // mouse. El negrita (900) ya marca el hover sin necesidad de que
+        // crezca el tamaño.
         h3 {
-            @include fnFont(3.2rem, 900, normal, -0.24rem, $negro);
+            @include fnFont(3rem, 900, normal, -0.24rem, $negro);
         }
         .grid-viewer {
             scale: 1.1;
@@ -62,15 +75,18 @@
             }
         }
     }
-    // Número de catálogo estable del trago (ver useCatalogNumbers).
-    &-numero {
-        @include fnFont(1.1rem, 600, normal, normal, rgba($negro, 0.4));
-        text-align: center;
-    }
     h3 {
         @include fnFont(3rem, 700, normal, -0.24rem, $negro);
         text-align: center;
         transition: all 0.3s ease;
+        // A 3rem, un nombre largo ("maduraised old fashioned godfather")
+        // se parte en 3 líneas dentro de las ~15-20rem de ancho que deja
+        // la cuadrícula de 2 columnas en mobile, empujando el vaso hacia
+        // abajo y descuadrando la tarjeta frente a sus vecinas más cortas.
+        @media (max-width: 768px) {
+            font-size: 2.1rem;
+            letter-spacing: -0.12rem;
+        }
     }
     &-viewer {
         @include fnFlex(column, flex-start, center, 0rem);

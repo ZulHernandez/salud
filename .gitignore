@@ -32,3 +32,7 @@ src/styles/**/*.css.map
 
 # Config local de Claude Code (launch.json para levantar el dev server desde el editor)
 .claude/
+
+# Carpeta de screenshots/comparaciones generadas durante sesiones de Claude
+# Code (no es parte del proyecto, son archivos de trabajo temporales)
+/Claude outputs/

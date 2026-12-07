@@ -1,10 +1,18 @@
 @use "../../tokens/tokens.scss" as *;
 
 .card {
+    position: relative;
     @include fnFlex(column, flex-start, center, 5rem);
     @include fnWidth(5rem, 5rem, 5rem, 5rem, 50rem);
     min-width: 50rem;
     max-width: 50rem;
+
+    &-favorito {
+        position: absolute;
+        top: 2rem;
+        right: 2.2rem;
+        z-index: 2;
+    }
     // Dentro de "cards-container" (carrusel horizontal) todas las cards de
     // una letra quedan montadas en el DOM a la vez (ese eje no se virtualiza,
     // ver useCatalogRows). content-visibility le dice al navegador que se
@@ -55,11 +63,17 @@
         }
         .card-info {
             &-ingredients-text {
+                // Antes crecía de 1.4rem a 1.6rem acá: con la columna de
+                // ancho fijo (8rem, ver -ingredients-element) eso bastaba
+                // para que el texto pasara a una línea más y la card
+                // entera creciera de alto al pasar el mouse. El 'hover' ya
+                // se nota por el negrita (900) y el box-shadow/scale del
+                // resto de la card; no hace falta que crezca el texto.
                 &-quantity {
-                    @include fnFont(1.6rem, 900, normal, normal, $negro);
+                    @include fnFont(1.4rem, 900, normal, normal, $negro);
                 }
                 &-name {
-                    @include fnFont(1.6rem, 400, normal, normal, $negro);
+                    @include fnFont(1.4rem, 400, normal, normal, $negro);
                     text-transform: capitalize;
                 }
             }
@@ -70,11 +84,6 @@
                 }
             }
         }
-    }
-    // Número de catálogo estable del trago (ver useCatalogNumbers).
-    &-numero {
-        @include fnFont(1.2rem, 600, normal, normal, rgba($negro, 0.4));
-        text-align: center;
     }
     h3 {
         @include fnFont(4.8rem, 700, normal, -0.24rem, $negro);
@@ -103,14 +112,6 @@
             aspect-ratio: 1/1;
             @media (max-width: 768px) {
                 zoom: 0.8;
-            }
-        }
-        &-ganish {
-            @include fnFlex(column, center, center, 0rem);
-            position: relative;
-            z-index: 0;
-            img {
-                aspect-ratio: 1/1;
             }
         }
     }

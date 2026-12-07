@@ -1,5 +1,6 @@
 import { useMemo, useCallback } from "react";
-import { useNavigate, useLocation } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
+import { useLocationDeFondo } from "../../hooks/useLocationDeFondo";
 import { BitmaskService } from "../../utils/bitmask";
 import { glassware_names } from "../../utils/glassware";
 import { licoursNames } from "../../utils/licours";
@@ -7,10 +8,10 @@ import { GlassFilterContext } from "./GlassFilterContext";
 
 export const GlassFilterProvider = ({ children }) => {
     const navigate = useNavigate();
-    const location = useLocation();
+    const location = useLocationDeFondo();
 
     // --- 1. LECTURA INTEGRADA (Chips + Search) ---
-    const { activeFilters, searchQuery } = useMemo(() => {
+    const { activeFilters, searchQuery, soloFavoritos } = useMemo(() => {
         const searchParams = new URLSearchParams(location.search);
 
         // Decodificamos Cristaleria (parametro 'g')
@@ -24,9 +25,17 @@ export const GlassFilterProvider = ({ children }) => {
         // Leemos busqueda (parametro 'q')
         const q = searchParams.get("q") || "";
 
+        // Toggle de "solo favoritos" (parametro 'fav'), independiente del
+        // bitmask de cristalería/licores -no es un atributo del trago, es
+        // membresía en el Set de FavoritosProvider- pero vive en el mismo
+        // querystring que el resto de los filtros para que sea compartible
+        // y sobreviva un refresh igual que ellos.
+        const soloFavoritos = searchParams.get("fav") === "1";
+
         return {
             activeFilters: { glass, spirits },
-            searchQuery: q
+            searchQuery: q,
+            soloFavoritos,
         };
     }, [location.search]);
 
@@ -78,6 +87,22 @@ export const GlassFilterProvider = ({ children }) => {
         [location.pathname, location.search, navigate]
     );
 
+    // --- 3b. LOGICA DE "SOLO FAVORITOS" ---
+    const toggleSoloFavoritos = useCallback(() => {
+        const newParams = new URLSearchParams(location.search);
+
+        if (soloFavoritos) {
+            newParams.delete("fav");
+        } else {
+            newParams.set("fav", "1");
+        }
+
+        navigate(
+            { pathname: location.pathname, search: newParams.toString() },
+            { replace: true }
+        );
+    }, [soloFavoritos, location.pathname, location.search, navigate]);
+
     // --- 4. VALORES EXPUESTOS ---
     const value = useMemo(
         () => ({
@@ -85,6 +110,8 @@ export const GlassFilterProvider = ({ children }) => {
             activeSpirits: activeFilters.spirits,
             searchQuery, // El texto actual del buscador
             setSearchQuery, // La funcion para actualizar la busqueda
+            soloFavoritos, // Si el toggle de "solo favoritos" está activo
+            toggleSoloFavoritos, // La funcion para prenderlo/apagarlo
             totalFilters: activeFilters.glass.length + activeFilters.spirits.length,
             toggleGlass: (name) => toggleFilter(name, "glass"),
             toggleSpirit: (name) => toggleFilter(name, "licours"),
@@ -95,7 +122,14 @@ export const GlassFilterProvider = ({ children }) => {
                 ...activeFilters.spirits.map((name) => ({ text: name, type: "licours" })),
             ],
         }),
-        [activeFilters, toggleFilter, searchQuery, setSearchQuery]
+        [
+            activeFilters,
+            toggleFilter,
+            searchQuery,
+            setSearchQuery,
+            soloFavoritos,
+            toggleSoloFavoritos,
+        ]
     );
 
     return (

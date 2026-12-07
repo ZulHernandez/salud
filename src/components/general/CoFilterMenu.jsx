@@ -5,10 +5,12 @@ import { useState } from "react";
 
 import { useAvailableFilters } from "../../hooks/useAvailableFilters";
 import { useUI } from "../context/UIContext";
+import { useGlassFilter } from "../context/GlassFilterContext";
 
 import CoFilter from "./CoFilter";
 
 import icon_chevron from "../../assets/icons/chevron.svg";
+import icon_favorito from "../../assets/icons/favorito.svg";
 
 const CoColapsable = ({ title, list, desc, type }) => {
 	const { t } = useLanguage();
@@ -52,6 +54,7 @@ const CoFilterMenu = () => {
 	const { accentColor } = useTheme();
 	const { toggleSidebar, isSidebarOpen } = useUI();
 	const { vasosDisponibles, licoresDisponibles } = useAvailableFilters();
+	const { soloFavoritos, toggleSoloFavoritos } = useGlassFilter();
 
 	return (
 		<div className={`sidebar${!isSidebarOpen ? "--close" : ""}`}>
@@ -76,6 +79,15 @@ const CoFilterMenu = () => {
 				</div>
 			</div>
 			<div className="sidebar-body">
+				<button
+					type="button"
+					className={`sidebar-favoritos-toggle${soloFavoritos ? " sidebar-favoritos-toggle--activo" : ""}`}
+					onClick={toggleSoloFavoritos}
+					aria-pressed={soloFavoritos}
+				>
+					<img src={icon_favorito} alt="" />
+					<span>{t("filtro-favoritos__label")}</span>
+				</button>
 				<CoColapsable
 					title="colapsable-title__vasos"
 					list={vasosDisponibles}

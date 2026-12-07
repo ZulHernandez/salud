@@ -1,10 +1,11 @@
 import { useCallback, useMemo } from "react";
-import { useNavigate, useLocation } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
+import { useLocationDeFondo } from "../../hooks/useLocationDeFondo";
 import { ViewContext } from "./ViewContext";
 
 export const ViewContextProvider = ({ children }) => {
 	const navigate = useNavigate();
-	const location = useLocation();
+	const location = useLocationDeFondo();
 
 	// 1. Calculamos la vista actual directamente del pathname (Sin useMemo para esto)
 	// Esto es síncrono y siempre reflejará la realidad de la URL

@@ -4,6 +4,8 @@
 // de vasos/licores que no crece con el catálogo) que el resto de la app ya
 // esperaba antes. Así CoCard/CoGrid/CoList/CoViewer/useFilteredDrinks no
 // necesitan enterarse de que el dato ahora llega por red.
+import { slugify } from "./slug";
+
 export function hydrateDrinks(recetas, { glassware, licours }) {
 	const hidratado = {};
 
@@ -28,7 +30,35 @@ export function hydrateDrinks(recetas, { glassware, licours }) {
 			unity: receta.unity,
 			infoAli: receta.infoAli,
 			mix_color: receta.mix_color,
+			// Secciones de la vista de detalle (ver CoTragoDetalle). Pueden
+			// venir vacías/ausentes en recetas viejas o nuevas sin completar
+			// todavía: se normalizan a arreglo vacío para que el componente
+			// no tenga que acordarse de chequear null en cada sección.
+			preparacion: receta.preparacion ?? [],
+			servir: receta.servir ?? [],
+			adorno: receta.adorno ?? [],
+			historia: receta.historia ?? [],
+			nutricion: receta.nutricion ?? [],
+			referencias: receta.referencias ?? [],
 		};
+	}
+
+	// Slugs estables para las URLs de detalle (/home/:lang/trago/:slug):
+	// se basan en la clave interna (no en el nombre traducido), para que no
+	// cambien según idioma ni si el catálogo crece. Se calculan en una
+	// segunda pasada y se desambiguan si dos claves llegaran a producir el
+	// mismo slug (no pasa hoy con las 18 recetas actuales, pero el catálogo
+	// va a crecer a 1000+).
+	const slugsUsados = new Map();
+	for (const clave of Object.keys(hidratado)) {
+		const base = slugify(clave) || "trago";
+		let slug = base;
+		let sufijo = 2;
+		while (slugsUsados.has(slug)) {
+			slug = `${base}-${sufijo++}`;
+		}
+		slugsUsados.set(slug, clave);
+		hidratado[clave].slug = slug;
 	}
 
 	return hidratado;

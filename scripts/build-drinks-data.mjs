@@ -62,6 +62,16 @@ for (const [claveTrago, trago] of Object.entries(drinks)) {
 		unity: trago.unity,
 		infoAli: trago.infoAli,
 		mix_color: trago.mix_color,
+		// Secciones de la vista de detalle (ver CoTragoDetalle). Todavía con
+		// contenido de relleno (tragoPlaceholder.js) en la mayoría de los
+		// tragos: se pasan tal cual, el usuario las va completando en
+		// drinks.js trago por trago.
+		preparacion: trago.preparacion,
+		servir: trago.servir,
+		adorno: trago.adorno,
+		historia: trago.historia,
+		nutricion: trago.nutricion,
+		referencias: trago.referencias,
 	};
 }
 

@@ -155,6 +155,13 @@ input[type="text"] {
     backdrop-filter: blur(7px);
     color: #fff;
     z-index: 100;
+    // En mobile, el header (iconos) y la barra de búsqueda quedan mucho
+    // más cerca entre sí que en escritorio: el mismo margin-top de arriba
+    // no alcanzaba para separar este menú del buscador, y se le montaba
+    // encima un poco (se veía, aunque seguía siendo clickeable).
+    @media (max-width: 768px) {
+        margin-top: 1.8rem;
+    }
     hr {
         width: 100%;
         border: none;
@@ -201,6 +208,25 @@ input[type="text"] {
             }
         }
     }
+
+    &-modo-oscuro {
+        @include fnFlex(row, center, center, 0.5rem);
+        width: 100%;
+        height: 2.2rem;
+        border: 1px solid rgba(#fff, 0.5);
+        border-radius: 1rem;
+        background-color: transparent;
+        cursor: pointer;
+        transition: all 0.2s ease;
+        @include fnFont(1.2rem, 500, normal, normal, "#fff");
+        &:hover {
+            background-color: rgba(#fff, 0.15);
+        }
+        &--activo {
+            background-color: rgba(#fff, 0.2);
+            border-color: #fff;
+        }
+    }
 }
 
 .filters {
@@ -227,3 +253,57 @@ input[type="text"] {
     filter: blur(50px);
 }
 
+
+// Botón de favorito (corazón), compartido por las cards del catálogo
+// (CoCard/CoGrid/CoList) y por el detalle del trago. Vive acá -no en cada
+// archivo de card- porque es un solo componente (CoFavoritoBoton) que se
+// posiciona distinto según quién lo use (ver card.scss/grid.scss/list.scss
+// para el position:absolute de cada contexto).
+.favorito-boton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: none;
+    padding: 0.5rem;
+    margin: 0;
+    cursor: pointer;
+    color: rgba($negro, 0.3);
+    line-height: 0;
+    transition: color 0.2s ease, transform 0.15s ease;
+
+    &:hover {
+        color: rgba($negro, 0.55);
+    }
+
+    &--activo {
+        color: $rojo;
+    }
+
+    &:active {
+        transform: scale(0.85);
+    }
+}
+
+// Modo oscuro: en vez de redefinir manualmente cada superficie (nav, cards,
+// modal, sidebar...), invertimos los colores de toda la página. Es la
+// opción "automática" que pidió el usuario: barato de mantener y consistente
+// en toda la app aunque crezca. El único costo es que el contenido que SÍ
+// tiene color propio importante (el trago/vaso/hielo/guarnición, tanto en
+// las miniaturas 2D como en el visor 3D) se vería con los colores invertidos
+// -un trago rojo se vería verde-, así que a esos contenedores les aplicamos
+// el filtro inverso para que el líquido se vea con su color real sobre un
+// fondo ya oscurecido.
+html[data-tema="oscuro"] {
+    background-color: #fff;
+    filter: invert(1) hue-rotate(180deg);
+}
+
+html[data-tema="oscuro"] {
+    .card-viewer,
+    .grid-viewer,
+    .list-viewer,
+    .detalle-viewer-3d-lienzo {
+        filter: invert(1) hue-rotate(180deg);
+    }
+}

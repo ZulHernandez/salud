@@ -2,21 +2,32 @@ import { memo } from "react";
 
 import "../../styles/pages/home/card.scss";
 import { useLanguage } from "../context/LanguageContext";
-import { useCatalogNumbers } from "../../hooks/useCatalogNumbers";
+import { useAbrirTrago } from "../../hooks/useAbrirTrago";
 
 import CoViewer from "./CoViewer";
+import CoFavoritoBoton from "./CoFavoritoBoton";
 
 import chill from "../../assets/icons/chill.svg";
 
 const CoCard = memo(({ drink }) => {
 	const { t, language } = useLanguage();
-	const numerosDeCatalogo = useCatalogNumbers();
+	const abrirTrago = useAbrirTrago();
 
 	return (
-		<div className="card" tabIndex={0}>
-			<p className="card-numero">
-				N.{String(numerosDeCatalogo.get(drink.key) ?? 0).padStart(2, "0")}
-			</p>
+		<div
+			className="card"
+			tabIndex={0}
+			role="button"
+			aria-label={t(drink.name)}
+			onClick={() => abrirTrago(drink)}
+			onKeyDown={(evento) => {
+				if (evento.key === "Enter" || evento.key === " ") {
+					evento.preventDefault();
+					abrirTrago(drink);
+				}
+			}}
+		>
+			<CoFavoritoBoton drinkKey={drink.key} className="card-favorito" />
 			<h3>{t(drink.name)}</h3>
 			<CoViewer drink={drink} kind={"card"} />
 			<div className="card-info">

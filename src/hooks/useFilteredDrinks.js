@@ -1,6 +1,7 @@
 import { use, useMemo } from "react";
 import { useLanguage } from "../components/context/LanguageContext";
 import { useGlassFilter } from "../components/context/GlassFilterContext";
+import { useFavoritos } from "../components/context/FavoritosContext";
 import { getCatalogoPromise } from "../utils/drinksSource";
 
 // Filtra, ordena (según el idioma activo) y agrupa por inicial el catálogo
@@ -14,7 +15,8 @@ import { getCatalogoPromise } from "../utils/drinksSource";
 // memoria para el resto de la sesión.
 export function useFilteredDrinks() {
 	const { t, language } = useLanguage();
-	const { allFilters, searchQuery } = useGlassFilter();
+	const { allFilters, searchQuery, soloFavoritos } = useGlassFilter();
+	const { esFavorito } = useFavoritos();
 	const drinks = use(getCatalogoPromise());
 
 	return useMemo(() => {
@@ -39,7 +41,12 @@ export function useFilteredDrinks() {
 					: drink.ingredients.some((ing) => ing.alcohol.name === f.text),
 			);
 
-			return matchesChips && translatedName.includes(searchLower);
+			// "Solo favoritos" no es un atributo del trago -es membresía en
+			// el Set de FavoritosProvider- así que se evalúa aparte de los
+			// chips de cristalería/licores.
+			const matchesFavoritos = !soloFavoritos || esFavorito(key);
+
+			return matchesChips && matchesFavoritos && translatedName.includes(searchLower);
 		});
 
 		// Ordenamos por la traducción
@@ -62,7 +69,7 @@ export function useFilteredDrinks() {
 		}, []);
 
 		// IMPORTANTE: language debe estar en las deps para que se dispare el re-render
-	}, [drinks, language, searchQuery, allFilters, t]);
+	}, [drinks, language, searchQuery, allFilters, soloFavoritos, esFavorito, t]);
 }
 
 export default useFilteredDrinks;

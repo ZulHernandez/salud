@@ -24,7 +24,67 @@
 			"calories": 183,
 			"alcVol": 21.57
 		},
-		"mix_color": "#D55633"
+		"mix_color": "#D55633",
+		"preparacion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"servir": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"adorno": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"historia": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus.",
+			"Nullam sodales ligula diam, a vulputate lectus malesuada id. Praesent vulputate urna eget ex vehicula, vitae auctor velit semper. Cras accumsan tristique augue, at facilisis sapien interdum quis. Curabitur id finibus massa, at bibendum nulla. Quisque lectus ex, malesuada vel ultrices vel, vehicula in libero. Nunc sed fermentum velit, sed congue ipsum. Maecenas porta ipsum eget ornare bibendum. Ut sit amet arcu et urna sollicitudin posuere ut quis turpis. Proin laoreet tincidunt finibus. Etiam et scelerisque lectus, a maximus lorem. Sed in tellus nisi. Nulla scelerisque vulputate volutpat. Quisque vulputate ultricies sodales. Ut cursus, neque mattis aliquet varius, tellus elit efficitur nisi, in suscipit sem dui quis ipsum. Fusce condimentum, justo mi lobortis sapien, a tincidunt mattis tellus at lectus.",
+			"Praesent finibus arcu est, sed tempus nisi suscipit sit amet. Donec consectetur, risus et tincidunt interdum, est magna mattis neque, eu faucibus justo ante eu dolor. Quisque semper aliquam urna eu cursus. In consequat sed vel convallis dapibus. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Donec aliquet rutrum dolor, eu finibus mi imperdiet at. Praesent nec sollicitudin diam, nec porttitor elit.",
+			"Duis efficitur sem a diam pretium, eget egestas arcu malesuada. Integer sapien lectus, congue sit amet quam non, congue finibus ante. Fusce vitae leo id mi aliquet sagittis. Suspendisse placerat sagittis velit, vestibulum consequat orci vehicula non. Nam porta, lacus eget placerat bibendum, eros purus condimentum nunc, id dictum ligula nulla blandit eros. Nunc ornare sed leo quis condimentum. Donec non sapien luctus, maximus felis ut, sagittis turpis. Etiam posuere nulla sed vehicula rutrum. Phasellus cursus lacinia orci, convallis posuere lectus molestie non. Nunc eleifend efficitur enim ac molestie. Aliquam placerat, lectus in eleifend congue, ligula odio mollis justo, eget egestas metus lectus sed sem. Fusce semper sem id sem posuere facilisis.",
+			"In eget semper velit. Donec aliquam venenatis placerat. Nam et ipsum vitae orci auctor mattis. Duis nec libero vulputate, condimentum mauris sit amet, imperdiet tellus. Nullam justo sem, eleifend non urna quis, tempor lacinia lacus. Nullam a rutrum tortor, in eleifend leo. Nullam mattis sollicitudin tempus. In vel sem massa. Pellentesque tristique congue molestie. Nulla facilisi. Sed odio ex, lobortis sit amet molestie aliquet, ullamcorper vitae massa. Ut pharetra ante eu iaculis feugiat. Maecenas sodales vel mi vitae commodo. Nulla et sapien rhoncus, blandit tortor eu, pulvinar augue."
+		],
+		"nutricion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus."
+		],
+		"referencias": [
+			{
+				"texto": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+				"url": null
+			},
+			{
+				"texto": "Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+				"url": null
+			},
+			{
+				"texto": "Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+				"url": null
+			},
+			{
+				"texto": "Duis mattis ante a ullamcorper tincidunt.",
+				"url": null
+			},
+			{
+				"texto": "Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+				"url": null
+			},
+			{
+				"texto": "Vestibulum at erat a sem tempor fermentum.",
+				"url": null
+			}
+		]
 	},
 	"last word": {
 		"glass": "coupe - coupette - champagne",
@@ -59,7 +119,67 @@
 			"calories": 185,
 			"alcVol": 21.88
 		},
-		"mix_color": "#D1CAAA"
+		"mix_color": "#D1CAAA",
+		"preparacion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"servir": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"adorno": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"historia": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus.",
+			"Nullam sodales ligula diam, a vulputate lectus malesuada id. Praesent vulputate urna eget ex vehicula, vitae auctor velit semper. Cras accumsan tristique augue, at facilisis sapien interdum quis. Curabitur id finibus massa, at bibendum nulla. Quisque lectus ex, malesuada vel ultrices vel, vehicula in libero. Nunc sed fermentum velit, sed congue ipsum. Maecenas porta ipsum eget ornare bibendum. Ut sit amet arcu et urna sollicitudin posuere ut quis turpis. Proin laoreet tincidunt finibus. Etiam et scelerisque lectus, a maximus lorem. Sed in tellus nisi. Nulla scelerisque vulputate volutpat. Quisque vulputate ultricies sodales. Ut cursus, neque mattis aliquet varius, tellus elit efficitur nisi, in suscipit sem dui quis ipsum. Fusce condimentum, justo mi lobortis sapien, a tincidunt mattis tellus at lectus.",
+			"Praesent finibus arcu est, sed tempus nisi suscipit sit amet. Donec consectetur, risus et tincidunt interdum, est magna mattis neque, eu faucibus justo ante eu dolor. Quisque semper aliquam urna eu cursus. In consequat sed vel convallis dapibus. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Donec aliquet rutrum dolor, eu finibus mi imperdiet at. Praesent nec sollicitudin diam, nec porttitor elit.",
+			"Duis efficitur sem a diam pretium, eget egestas arcu malesuada. Integer sapien lectus, congue sit amet quam non, congue finibus ante. Fusce vitae leo id mi aliquet sagittis. Suspendisse placerat sagittis velit, vestibulum consequat orci vehicula non. Nam porta, lacus eget placerat bibendum, eros purus condimentum nunc, id dictum ligula nulla blandit eros. Nunc ornare sed leo quis condimentum. Donec non sapien luctus, maximus felis ut, sagittis turpis. Etiam posuere nulla sed vehicula rutrum. Phasellus cursus lacinia orci, convallis posuere lectus molestie non. Nunc eleifend efficitur enim ac molestie. Aliquam placerat, lectus in eleifend congue, ligula odio mollis justo, eget egestas metus lectus sed sem. Fusce semper sem id sem posuere facilisis.",
+			"In eget semper velit. Donec aliquam venenatis placerat. Nam et ipsum vitae orci auctor mattis. Duis nec libero vulputate, condimentum mauris sit amet, imperdiet tellus. Nullam justo sem, eleifend non urna quis, tempor lacinia lacus. Nullam a rutrum tortor, in eleifend leo. Nullam mattis sollicitudin tempus. In vel sem massa. Pellentesque tristique congue molestie. Nulla facilisi. Sed odio ex, lobortis sit amet molestie aliquet, ullamcorper vitae massa. Ut pharetra ante eu iaculis feugiat. Maecenas sodales vel mi vitae commodo. Nulla et sapien rhoncus, blandit tortor eu, pulvinar augue."
+		],
+		"nutricion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus."
+		],
+		"referencias": [
+			{
+				"texto": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+				"url": null
+			},
+			{
+				"texto": "Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+				"url": null
+			},
+			{
+				"texto": "Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+				"url": null
+			},
+			{
+				"texto": "Duis mattis ante a ullamcorper tincidunt.",
+				"url": null
+			},
+			{
+				"texto": "Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+				"url": null
+			},
+			{
+				"texto": "Vestibulum at erat a sem tempor fermentum.",
+				"url": null
+			}
+		]
 	},
 	"naked & famous": {
 		"glass": "coupe - coupette - champagne",
@@ -89,7 +209,67 @@
 			"calories": 179,
 			"alcVol": 17.65
 		},
-		"mix_color": "#FE4D02"
+		"mix_color": "#FE4D02",
+		"preparacion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"servir": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"adorno": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"historia": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus.",
+			"Nullam sodales ligula diam, a vulputate lectus malesuada id. Praesent vulputate urna eget ex vehicula, vitae auctor velit semper. Cras accumsan tristique augue, at facilisis sapien interdum quis. Curabitur id finibus massa, at bibendum nulla. Quisque lectus ex, malesuada vel ultrices vel, vehicula in libero. Nunc sed fermentum velit, sed congue ipsum. Maecenas porta ipsum eget ornare bibendum. Ut sit amet arcu et urna sollicitudin posuere ut quis turpis. Proin laoreet tincidunt finibus. Etiam et scelerisque lectus, a maximus lorem. Sed in tellus nisi. Nulla scelerisque vulputate volutpat. Quisque vulputate ultricies sodales. Ut cursus, neque mattis aliquet varius, tellus elit efficitur nisi, in suscipit sem dui quis ipsum. Fusce condimentum, justo mi lobortis sapien, a tincidunt mattis tellus at lectus.",
+			"Praesent finibus arcu est, sed tempus nisi suscipit sit amet. Donec consectetur, risus et tincidunt interdum, est magna mattis neque, eu faucibus justo ante eu dolor. Quisque semper aliquam urna eu cursus. In consequat sed vel convallis dapibus. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Donec aliquet rutrum dolor, eu finibus mi imperdiet at. Praesent nec sollicitudin diam, nec porttitor elit.",
+			"Duis efficitur sem a diam pretium, eget egestas arcu malesuada. Integer sapien lectus, congue sit amet quam non, congue finibus ante. Fusce vitae leo id mi aliquet sagittis. Suspendisse placerat sagittis velit, vestibulum consequat orci vehicula non. Nam porta, lacus eget placerat bibendum, eros purus condimentum nunc, id dictum ligula nulla blandit eros. Nunc ornare sed leo quis condimentum. Donec non sapien luctus, maximus felis ut, sagittis turpis. Etiam posuere nulla sed vehicula rutrum. Phasellus cursus lacinia orci, convallis posuere lectus molestie non. Nunc eleifend efficitur enim ac molestie. Aliquam placerat, lectus in eleifend congue, ligula odio mollis justo, eget egestas metus lectus sed sem. Fusce semper sem id sem posuere facilisis.",
+			"In eget semper velit. Donec aliquam venenatis placerat. Nam et ipsum vitae orci auctor mattis. Duis nec libero vulputate, condimentum mauris sit amet, imperdiet tellus. Nullam justo sem, eleifend non urna quis, tempor lacinia lacus. Nullam a rutrum tortor, in eleifend leo. Nullam mattis sollicitudin tempus. In vel sem massa. Pellentesque tristique congue molestie. Nulla facilisi. Sed odio ex, lobortis sit amet molestie aliquet, ullamcorper vitae massa. Ut pharetra ante eu iaculis feugiat. Maecenas sodales vel mi vitae commodo. Nulla et sapien rhoncus, blandit tortor eu, pulvinar augue."
+		],
+		"nutricion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus."
+		],
+		"referencias": [
+			{
+				"texto": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+				"url": null
+			},
+			{
+				"texto": "Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+				"url": null
+			},
+			{
+				"texto": "Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+				"url": null
+			},
+			{
+				"texto": "Duis mattis ante a ullamcorper tincidunt.",
+				"url": null
+			},
+			{
+				"texto": "Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+				"url": null
+			},
+			{
+				"texto": "Vestibulum at erat a sem tempor fermentum.",
+				"url": null
+			}
+		]
 	},
 	"daiquiri": {
 		"glass": "coupe - coupette - champagne",
@@ -120,7 +300,67 @@
 			"calories": 139,
 			"alcVol": 17.84
 		},
-		"mix_color": "#E2DDD2"
+		"mix_color": "#E2DDD2",
+		"preparacion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"servir": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"adorno": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"historia": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus.",
+			"Nullam sodales ligula diam, a vulputate lectus malesuada id. Praesent vulputate urna eget ex vehicula, vitae auctor velit semper. Cras accumsan tristique augue, at facilisis sapien interdum quis. Curabitur id finibus massa, at bibendum nulla. Quisque lectus ex, malesuada vel ultrices vel, vehicula in libero. Nunc sed fermentum velit, sed congue ipsum. Maecenas porta ipsum eget ornare bibendum. Ut sit amet arcu et urna sollicitudin posuere ut quis turpis. Proin laoreet tincidunt finibus. Etiam et scelerisque lectus, a maximus lorem. Sed in tellus nisi. Nulla scelerisque vulputate volutpat. Quisque vulputate ultricies sodales. Ut cursus, neque mattis aliquet varius, tellus elit efficitur nisi, in suscipit sem dui quis ipsum. Fusce condimentum, justo mi lobortis sapien, a tincidunt mattis tellus at lectus.",
+			"Praesent finibus arcu est, sed tempus nisi suscipit sit amet. Donec consectetur, risus et tincidunt interdum, est magna mattis neque, eu faucibus justo ante eu dolor. Quisque semper aliquam urna eu cursus. In consequat sed vel convallis dapibus. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Donec aliquet rutrum dolor, eu finibus mi imperdiet at. Praesent nec sollicitudin diam, nec porttitor elit.",
+			"Duis efficitur sem a diam pretium, eget egestas arcu malesuada. Integer sapien lectus, congue sit amet quam non, congue finibus ante. Fusce vitae leo id mi aliquet sagittis. Suspendisse placerat sagittis velit, vestibulum consequat orci vehicula non. Nam porta, lacus eget placerat bibendum, eros purus condimentum nunc, id dictum ligula nulla blandit eros. Nunc ornare sed leo quis condimentum. Donec non sapien luctus, maximus felis ut, sagittis turpis. Etiam posuere nulla sed vehicula rutrum. Phasellus cursus lacinia orci, convallis posuere lectus molestie non. Nunc eleifend efficitur enim ac molestie. Aliquam placerat, lectus in eleifend congue, ligula odio mollis justo, eget egestas metus lectus sed sem. Fusce semper sem id sem posuere facilisis.",
+			"In eget semper velit. Donec aliquam venenatis placerat. Nam et ipsum vitae orci auctor mattis. Duis nec libero vulputate, condimentum mauris sit amet, imperdiet tellus. Nullam justo sem, eleifend non urna quis, tempor lacinia lacus. Nullam a rutrum tortor, in eleifend leo. Nullam mattis sollicitudin tempus. In vel sem massa. Pellentesque tristique congue molestie. Nulla facilisi. Sed odio ex, lobortis sit amet molestie aliquet, ullamcorper vitae massa. Ut pharetra ante eu iaculis feugiat. Maecenas sodales vel mi vitae commodo. Nulla et sapien rhoncus, blandit tortor eu, pulvinar augue."
+		],
+		"nutricion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus."
+		],
+		"referencias": [
+			{
+				"texto": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+				"url": null
+			},
+			{
+				"texto": "Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+				"url": null
+			},
+			{
+				"texto": "Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+				"url": null
+			},
+			{
+				"texto": "Duis mattis ante a ullamcorper tincidunt.",
+				"url": null
+			},
+			{
+				"texto": "Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+				"url": null
+			},
+			{
+				"texto": "Vestibulum at erat a sem tempor fermentum.",
+				"url": null
+			}
+		]
 	},
 	"penicillin": {
 		"glass": "old fashioned",
@@ -155,7 +395,67 @@
 			"calories": 220,
 			"alcVol": 17.91
 		},
-		"mix_color": "#B6A269"
+		"mix_color": "#B6A269",
+		"preparacion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"servir": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"adorno": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"historia": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus.",
+			"Nullam sodales ligula diam, a vulputate lectus malesuada id. Praesent vulputate urna eget ex vehicula, vitae auctor velit semper. Cras accumsan tristique augue, at facilisis sapien interdum quis. Curabitur id finibus massa, at bibendum nulla. Quisque lectus ex, malesuada vel ultrices vel, vehicula in libero. Nunc sed fermentum velit, sed congue ipsum. Maecenas porta ipsum eget ornare bibendum. Ut sit amet arcu et urna sollicitudin posuere ut quis turpis. Proin laoreet tincidunt finibus. Etiam et scelerisque lectus, a maximus lorem. Sed in tellus nisi. Nulla scelerisque vulputate volutpat. Quisque vulputate ultricies sodales. Ut cursus, neque mattis aliquet varius, tellus elit efficitur nisi, in suscipit sem dui quis ipsum. Fusce condimentum, justo mi lobortis sapien, a tincidunt mattis tellus at lectus.",
+			"Praesent finibus arcu est, sed tempus nisi suscipit sit amet. Donec consectetur, risus et tincidunt interdum, est magna mattis neque, eu faucibus justo ante eu dolor. Quisque semper aliquam urna eu cursus. In consequat sed vel convallis dapibus. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Donec aliquet rutrum dolor, eu finibus mi imperdiet at. Praesent nec sollicitudin diam, nec porttitor elit.",
+			"Duis efficitur sem a diam pretium, eget egestas arcu malesuada. Integer sapien lectus, congue sit amet quam non, congue finibus ante. Fusce vitae leo id mi aliquet sagittis. Suspendisse placerat sagittis velit, vestibulum consequat orci vehicula non. Nam porta, lacus eget placerat bibendum, eros purus condimentum nunc, id dictum ligula nulla blandit eros. Nunc ornare sed leo quis condimentum. Donec non sapien luctus, maximus felis ut, sagittis turpis. Etiam posuere nulla sed vehicula rutrum. Phasellus cursus lacinia orci, convallis posuere lectus molestie non. Nunc eleifend efficitur enim ac molestie. Aliquam placerat, lectus in eleifend congue, ligula odio mollis justo, eget egestas metus lectus sed sem. Fusce semper sem id sem posuere facilisis.",
+			"In eget semper velit. Donec aliquam venenatis placerat. Nam et ipsum vitae orci auctor mattis. Duis nec libero vulputate, condimentum mauris sit amet, imperdiet tellus. Nullam justo sem, eleifend non urna quis, tempor lacinia lacus. Nullam a rutrum tortor, in eleifend leo. Nullam mattis sollicitudin tempus. In vel sem massa. Pellentesque tristique congue molestie. Nulla facilisi. Sed odio ex, lobortis sit amet molestie aliquet, ullamcorper vitae massa. Ut pharetra ante eu iaculis feugiat. Maecenas sodales vel mi vitae commodo. Nulla et sapien rhoncus, blandit tortor eu, pulvinar augue."
+		],
+		"nutricion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus."
+		],
+		"referencias": [
+			{
+				"texto": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+				"url": null
+			},
+			{
+				"texto": "Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+				"url": null
+			},
+			{
+				"texto": "Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+				"url": null
+			},
+			{
+				"texto": "Duis mattis ante a ullamcorper tincidunt.",
+				"url": null
+			},
+			{
+				"texto": "Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+				"url": null
+			},
+			{
+				"texto": "Vestibulum at erat a sem tempor fermentum.",
+				"url": null
+			}
+		]
 	},
 	"margarita en las rocas": {
 		"glass": "rocks",
@@ -186,7 +486,67 @@
 			"calories": 167,
 			"alcVol": 20.9
 		},
-		"mix_color": "#C8C0AA"
+		"mix_color": "#C8C0AA",
+		"preparacion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"servir": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"adorno": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"historia": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus.",
+			"Nullam sodales ligula diam, a vulputate lectus malesuada id. Praesent vulputate urna eget ex vehicula, vitae auctor velit semper. Cras accumsan tristique augue, at facilisis sapien interdum quis. Curabitur id finibus massa, at bibendum nulla. Quisque lectus ex, malesuada vel ultrices vel, vehicula in libero. Nunc sed fermentum velit, sed congue ipsum. Maecenas porta ipsum eget ornare bibendum. Ut sit amet arcu et urna sollicitudin posuere ut quis turpis. Proin laoreet tincidunt finibus. Etiam et scelerisque lectus, a maximus lorem. Sed in tellus nisi. Nulla scelerisque vulputate volutpat. Quisque vulputate ultricies sodales. Ut cursus, neque mattis aliquet varius, tellus elit efficitur nisi, in suscipit sem dui quis ipsum. Fusce condimentum, justo mi lobortis sapien, a tincidunt mattis tellus at lectus.",
+			"Praesent finibus arcu est, sed tempus nisi suscipit sit amet. Donec consectetur, risus et tincidunt interdum, est magna mattis neque, eu faucibus justo ante eu dolor. Quisque semper aliquam urna eu cursus. In consequat sed vel convallis dapibus. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Donec aliquet rutrum dolor, eu finibus mi imperdiet at. Praesent nec sollicitudin diam, nec porttitor elit.",
+			"Duis efficitur sem a diam pretium, eget egestas arcu malesuada. Integer sapien lectus, congue sit amet quam non, congue finibus ante. Fusce vitae leo id mi aliquet sagittis. Suspendisse placerat sagittis velit, vestibulum consequat orci vehicula non. Nam porta, lacus eget placerat bibendum, eros purus condimentum nunc, id dictum ligula nulla blandit eros. Nunc ornare sed leo quis condimentum. Donec non sapien luctus, maximus felis ut, sagittis turpis. Etiam posuere nulla sed vehicula rutrum. Phasellus cursus lacinia orci, convallis posuere lectus molestie non. Nunc eleifend efficitur enim ac molestie. Aliquam placerat, lectus in eleifend congue, ligula odio mollis justo, eget egestas metus lectus sed sem. Fusce semper sem id sem posuere facilisis.",
+			"In eget semper velit. Donec aliquam venenatis placerat. Nam et ipsum vitae orci auctor mattis. Duis nec libero vulputate, condimentum mauris sit amet, imperdiet tellus. Nullam justo sem, eleifend non urna quis, tempor lacinia lacus. Nullam a rutrum tortor, in eleifend leo. Nullam mattis sollicitudin tempus. In vel sem massa. Pellentesque tristique congue molestie. Nulla facilisi. Sed odio ex, lobortis sit amet molestie aliquet, ullamcorper vitae massa. Ut pharetra ante eu iaculis feugiat. Maecenas sodales vel mi vitae commodo. Nulla et sapien rhoncus, blandit tortor eu, pulvinar augue."
+		],
+		"nutricion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus."
+		],
+		"referencias": [
+			{
+				"texto": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+				"url": null
+			},
+			{
+				"texto": "Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+				"url": null
+			},
+			{
+				"texto": "Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+				"url": null
+			},
+			{
+				"texto": "Duis mattis ante a ullamcorper tincidunt.",
+				"url": null
+			},
+			{
+				"texto": "Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+				"url": null
+			},
+			{
+				"texto": "Vestibulum at erat a sem tempor fermentum.",
+				"url": null
+			}
+		]
 	},
 	"south side rickey": {
 		"glass": "collins",
@@ -215,7 +575,67 @@
 		],
 		"unity": "ml",
 		"infoAli": null,
-		"mix_color": "#E8E2C3"
+		"mix_color": "#E8E2C3",
+		"preparacion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"servir": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"adorno": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"historia": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus.",
+			"Nullam sodales ligula diam, a vulputate lectus malesuada id. Praesent vulputate urna eget ex vehicula, vitae auctor velit semper. Cras accumsan tristique augue, at facilisis sapien interdum quis. Curabitur id finibus massa, at bibendum nulla. Quisque lectus ex, malesuada vel ultrices vel, vehicula in libero. Nunc sed fermentum velit, sed congue ipsum. Maecenas porta ipsum eget ornare bibendum. Ut sit amet arcu et urna sollicitudin posuere ut quis turpis. Proin laoreet tincidunt finibus. Etiam et scelerisque lectus, a maximus lorem. Sed in tellus nisi. Nulla scelerisque vulputate volutpat. Quisque vulputate ultricies sodales. Ut cursus, neque mattis aliquet varius, tellus elit efficitur nisi, in suscipit sem dui quis ipsum. Fusce condimentum, justo mi lobortis sapien, a tincidunt mattis tellus at lectus.",
+			"Praesent finibus arcu est, sed tempus nisi suscipit sit amet. Donec consectetur, risus et tincidunt interdum, est magna mattis neque, eu faucibus justo ante eu dolor. Quisque semper aliquam urna eu cursus. In consequat sed vel convallis dapibus. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Donec aliquet rutrum dolor, eu finibus mi imperdiet at. Praesent nec sollicitudin diam, nec porttitor elit.",
+			"Duis efficitur sem a diam pretium, eget egestas arcu malesuada. Integer sapien lectus, congue sit amet quam non, congue finibus ante. Fusce vitae leo id mi aliquet sagittis. Suspendisse placerat sagittis velit, vestibulum consequat orci vehicula non. Nam porta, lacus eget placerat bibendum, eros purus condimentum nunc, id dictum ligula nulla blandit eros. Nunc ornare sed leo quis condimentum. Donec non sapien luctus, maximus felis ut, sagittis turpis. Etiam posuere nulla sed vehicula rutrum. Phasellus cursus lacinia orci, convallis posuere lectus molestie non. Nunc eleifend efficitur enim ac molestie. Aliquam placerat, lectus in eleifend congue, ligula odio mollis justo, eget egestas metus lectus sed sem. Fusce semper sem id sem posuere facilisis.",
+			"In eget semper velit. Donec aliquam venenatis placerat. Nam et ipsum vitae orci auctor mattis. Duis nec libero vulputate, condimentum mauris sit amet, imperdiet tellus. Nullam justo sem, eleifend non urna quis, tempor lacinia lacus. Nullam a rutrum tortor, in eleifend leo. Nullam mattis sollicitudin tempus. In vel sem massa. Pellentesque tristique congue molestie. Nulla facilisi. Sed odio ex, lobortis sit amet molestie aliquet, ullamcorper vitae massa. Ut pharetra ante eu iaculis feugiat. Maecenas sodales vel mi vitae commodo. Nulla et sapien rhoncus, blandit tortor eu, pulvinar augue."
+		],
+		"nutricion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus."
+		],
+		"referencias": [
+			{
+				"texto": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+				"url": null
+			},
+			{
+				"texto": "Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+				"url": null
+			},
+			{
+				"texto": "Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+				"url": null
+			},
+			{
+				"texto": "Duis mattis ante a ullamcorper tincidunt.",
+				"url": null
+			},
+			{
+				"texto": "Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+				"url": null
+			},
+			{
+				"texto": "Vestibulum at erat a sem tempor fermentum.",
+				"url": null
+			}
+		]
 	},
 	"mezcal margarita": {
 		"glass": "rocks",
@@ -246,7 +666,67 @@
 			"calories": 163,
 			"alcVol": 21.59
 		},
-		"mix_color": "#DDDCC8"
+		"mix_color": "#DDDCC8",
+		"preparacion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"servir": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"adorno": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"historia": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus.",
+			"Nullam sodales ligula diam, a vulputate lectus malesuada id. Praesent vulputate urna eget ex vehicula, vitae auctor velit semper. Cras accumsan tristique augue, at facilisis sapien interdum quis. Curabitur id finibus massa, at bibendum nulla. Quisque lectus ex, malesuada vel ultrices vel, vehicula in libero. Nunc sed fermentum velit, sed congue ipsum. Maecenas porta ipsum eget ornare bibendum. Ut sit amet arcu et urna sollicitudin posuere ut quis turpis. Proin laoreet tincidunt finibus. Etiam et scelerisque lectus, a maximus lorem. Sed in tellus nisi. Nulla scelerisque vulputate volutpat. Quisque vulputate ultricies sodales. Ut cursus, neque mattis aliquet varius, tellus elit efficitur nisi, in suscipit sem dui quis ipsum. Fusce condimentum, justo mi lobortis sapien, a tincidunt mattis tellus at lectus.",
+			"Praesent finibus arcu est, sed tempus nisi suscipit sit amet. Donec consectetur, risus et tincidunt interdum, est magna mattis neque, eu faucibus justo ante eu dolor. Quisque semper aliquam urna eu cursus. In consequat sed vel convallis dapibus. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Donec aliquet rutrum dolor, eu finibus mi imperdiet at. Praesent nec sollicitudin diam, nec porttitor elit.",
+			"Duis efficitur sem a diam pretium, eget egestas arcu malesuada. Integer sapien lectus, congue sit amet quam non, congue finibus ante. Fusce vitae leo id mi aliquet sagittis. Suspendisse placerat sagittis velit, vestibulum consequat orci vehicula non. Nam porta, lacus eget placerat bibendum, eros purus condimentum nunc, id dictum ligula nulla blandit eros. Nunc ornare sed leo quis condimentum. Donec non sapien luctus, maximus felis ut, sagittis turpis. Etiam posuere nulla sed vehicula rutrum. Phasellus cursus lacinia orci, convallis posuere lectus molestie non. Nunc eleifend efficitur enim ac molestie. Aliquam placerat, lectus in eleifend congue, ligula odio mollis justo, eget egestas metus lectus sed sem. Fusce semper sem id sem posuere facilisis.",
+			"In eget semper velit. Donec aliquam venenatis placerat. Nam et ipsum vitae orci auctor mattis. Duis nec libero vulputate, condimentum mauris sit amet, imperdiet tellus. Nullam justo sem, eleifend non urna quis, tempor lacinia lacus. Nullam a rutrum tortor, in eleifend leo. Nullam mattis sollicitudin tempus. In vel sem massa. Pellentesque tristique congue molestie. Nulla facilisi. Sed odio ex, lobortis sit amet molestie aliquet, ullamcorper vitae massa. Ut pharetra ante eu iaculis feugiat. Maecenas sodales vel mi vitae commodo. Nulla et sapien rhoncus, blandit tortor eu, pulvinar augue."
+		],
+		"nutricion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus."
+		],
+		"referencias": [
+			{
+				"texto": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+				"url": null
+			},
+			{
+				"texto": "Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+				"url": null
+			},
+			{
+				"texto": "Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+				"url": null
+			},
+			{
+				"texto": "Duis mattis ante a ullamcorper tincidunt.",
+				"url": null
+			},
+			{
+				"texto": "Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+				"url": null
+			},
+			{
+				"texto": "Vestibulum at erat a sem tempor fermentum.",
+				"url": null
+			}
+		]
 	},
 	"sabot": {
 		"glass": "coupe - coupette - champagne",
@@ -284,7 +764,67 @@
 			"calories": 209,
 			"alcVol": 16.17
 		},
-		"mix_color": "#CFC9B9"
+		"mix_color": "#CFC9B9",
+		"preparacion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"servir": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"adorno": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"historia": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus.",
+			"Nullam sodales ligula diam, a vulputate lectus malesuada id. Praesent vulputate urna eget ex vehicula, vitae auctor velit semper. Cras accumsan tristique augue, at facilisis sapien interdum quis. Curabitur id finibus massa, at bibendum nulla. Quisque lectus ex, malesuada vel ultrices vel, vehicula in libero. Nunc sed fermentum velit, sed congue ipsum. Maecenas porta ipsum eget ornare bibendum. Ut sit amet arcu et urna sollicitudin posuere ut quis turpis. Proin laoreet tincidunt finibus. Etiam et scelerisque lectus, a maximus lorem. Sed in tellus nisi. Nulla scelerisque vulputate volutpat. Quisque vulputate ultricies sodales. Ut cursus, neque mattis aliquet varius, tellus elit efficitur nisi, in suscipit sem dui quis ipsum. Fusce condimentum, justo mi lobortis sapien, a tincidunt mattis tellus at lectus.",
+			"Praesent finibus arcu est, sed tempus nisi suscipit sit amet. Donec consectetur, risus et tincidunt interdum, est magna mattis neque, eu faucibus justo ante eu dolor. Quisque semper aliquam urna eu cursus. In consequat sed vel convallis dapibus. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Donec aliquet rutrum dolor, eu finibus mi imperdiet at. Praesent nec sollicitudin diam, nec porttitor elit.",
+			"Duis efficitur sem a diam pretium, eget egestas arcu malesuada. Integer sapien lectus, congue sit amet quam non, congue finibus ante. Fusce vitae leo id mi aliquet sagittis. Suspendisse placerat sagittis velit, vestibulum consequat orci vehicula non. Nam porta, lacus eget placerat bibendum, eros purus condimentum nunc, id dictum ligula nulla blandit eros. Nunc ornare sed leo quis condimentum. Donec non sapien luctus, maximus felis ut, sagittis turpis. Etiam posuere nulla sed vehicula rutrum. Phasellus cursus lacinia orci, convallis posuere lectus molestie non. Nunc eleifend efficitur enim ac molestie. Aliquam placerat, lectus in eleifend congue, ligula odio mollis justo, eget egestas metus lectus sed sem. Fusce semper sem id sem posuere facilisis.",
+			"In eget semper velit. Donec aliquam venenatis placerat. Nam et ipsum vitae orci auctor mattis. Duis nec libero vulputate, condimentum mauris sit amet, imperdiet tellus. Nullam justo sem, eleifend non urna quis, tempor lacinia lacus. Nullam a rutrum tortor, in eleifend leo. Nullam mattis sollicitudin tempus. In vel sem massa. Pellentesque tristique congue molestie. Nulla facilisi. Sed odio ex, lobortis sit amet molestie aliquet, ullamcorper vitae massa. Ut pharetra ante eu iaculis feugiat. Maecenas sodales vel mi vitae commodo. Nulla et sapien rhoncus, blandit tortor eu, pulvinar augue."
+		],
+		"nutricion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus."
+		],
+		"referencias": [
+			{
+				"texto": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+				"url": null
+			},
+			{
+				"texto": "Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+				"url": null
+			},
+			{
+				"texto": "Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+				"url": null
+			},
+			{
+				"texto": "Duis mattis ante a ullamcorper tincidunt.",
+				"url": null
+			},
+			{
+				"texto": "Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+				"url": null
+			},
+			{
+				"texto": "Vestibulum at erat a sem tempor fermentum.",
+				"url": null
+			}
+		]
 	},
 	"left bank martini": {
 		"glass": "coupe - coupette - champagne",
@@ -314,7 +854,67 @@
 			"calories": 190,
 			"alcVol": 24.93
 		},
-		"mix_color": "#D5CAB8"
+		"mix_color": "#D5CAB8",
+		"preparacion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"servir": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"adorno": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"historia": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus.",
+			"Nullam sodales ligula diam, a vulputate lectus malesuada id. Praesent vulputate urna eget ex vehicula, vitae auctor velit semper. Cras accumsan tristique augue, at facilisis sapien interdum quis. Curabitur id finibus massa, at bibendum nulla. Quisque lectus ex, malesuada vel ultrices vel, vehicula in libero. Nunc sed fermentum velit, sed congue ipsum. Maecenas porta ipsum eget ornare bibendum. Ut sit amet arcu et urna sollicitudin posuere ut quis turpis. Proin laoreet tincidunt finibus. Etiam et scelerisque lectus, a maximus lorem. Sed in tellus nisi. Nulla scelerisque vulputate volutpat. Quisque vulputate ultricies sodales. Ut cursus, neque mattis aliquet varius, tellus elit efficitur nisi, in suscipit sem dui quis ipsum. Fusce condimentum, justo mi lobortis sapien, a tincidunt mattis tellus at lectus.",
+			"Praesent finibus arcu est, sed tempus nisi suscipit sit amet. Donec consectetur, risus et tincidunt interdum, est magna mattis neque, eu faucibus justo ante eu dolor. Quisque semper aliquam urna eu cursus. In consequat sed vel convallis dapibus. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Donec aliquet rutrum dolor, eu finibus mi imperdiet at. Praesent nec sollicitudin diam, nec porttitor elit.",
+			"Duis efficitur sem a diam pretium, eget egestas arcu malesuada. Integer sapien lectus, congue sit amet quam non, congue finibus ante. Fusce vitae leo id mi aliquet sagittis. Suspendisse placerat sagittis velit, vestibulum consequat orci vehicula non. Nam porta, lacus eget placerat bibendum, eros purus condimentum nunc, id dictum ligula nulla blandit eros. Nunc ornare sed leo quis condimentum. Donec non sapien luctus, maximus felis ut, sagittis turpis. Etiam posuere nulla sed vehicula rutrum. Phasellus cursus lacinia orci, convallis posuere lectus molestie non. Nunc eleifend efficitur enim ac molestie. Aliquam placerat, lectus in eleifend congue, ligula odio mollis justo, eget egestas metus lectus sed sem. Fusce semper sem id sem posuere facilisis.",
+			"In eget semper velit. Donec aliquam venenatis placerat. Nam et ipsum vitae orci auctor mattis. Duis nec libero vulputate, condimentum mauris sit amet, imperdiet tellus. Nullam justo sem, eleifend non urna quis, tempor lacinia lacus. Nullam a rutrum tortor, in eleifend leo. Nullam mattis sollicitudin tempus. In vel sem massa. Pellentesque tristique congue molestie. Nulla facilisi. Sed odio ex, lobortis sit amet molestie aliquet, ullamcorper vitae massa. Ut pharetra ante eu iaculis feugiat. Maecenas sodales vel mi vitae commodo. Nulla et sapien rhoncus, blandit tortor eu, pulvinar augue."
+		],
+		"nutricion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus."
+		],
+		"referencias": [
+			{
+				"texto": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+				"url": null
+			},
+			{
+				"texto": "Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+				"url": null
+			},
+			{
+				"texto": "Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+				"url": null
+			},
+			{
+				"texto": "Duis mattis ante a ullamcorper tincidunt.",
+				"url": null
+			},
+			{
+				"texto": "Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+				"url": null
+			},
+			{
+				"texto": "Vestibulum at erat a sem tempor fermentum.",
+				"url": null
+			}
+		]
 	},
 	"new york minute": {
 		"glass": "coupe - coupette - champagne",
@@ -344,7 +944,67 @@
 			"calories": 201,
 			"alcVol": 24.74
 		},
-		"mix_color": "#C73A02"
+		"mix_color": "#C73A02",
+		"preparacion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"servir": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"adorno": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"historia": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus.",
+			"Nullam sodales ligula diam, a vulputate lectus malesuada id. Praesent vulputate urna eget ex vehicula, vitae auctor velit semper. Cras accumsan tristique augue, at facilisis sapien interdum quis. Curabitur id finibus massa, at bibendum nulla. Quisque lectus ex, malesuada vel ultrices vel, vehicula in libero. Nunc sed fermentum velit, sed congue ipsum. Maecenas porta ipsum eget ornare bibendum. Ut sit amet arcu et urna sollicitudin posuere ut quis turpis. Proin laoreet tincidunt finibus. Etiam et scelerisque lectus, a maximus lorem. Sed in tellus nisi. Nulla scelerisque vulputate volutpat. Quisque vulputate ultricies sodales. Ut cursus, neque mattis aliquet varius, tellus elit efficitur nisi, in suscipit sem dui quis ipsum. Fusce condimentum, justo mi lobortis sapien, a tincidunt mattis tellus at lectus.",
+			"Praesent finibus arcu est, sed tempus nisi suscipit sit amet. Donec consectetur, risus et tincidunt interdum, est magna mattis neque, eu faucibus justo ante eu dolor. Quisque semper aliquam urna eu cursus. In consequat sed vel convallis dapibus. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Donec aliquet rutrum dolor, eu finibus mi imperdiet at. Praesent nec sollicitudin diam, nec porttitor elit.",
+			"Duis efficitur sem a diam pretium, eget egestas arcu malesuada. Integer sapien lectus, congue sit amet quam non, congue finibus ante. Fusce vitae leo id mi aliquet sagittis. Suspendisse placerat sagittis velit, vestibulum consequat orci vehicula non. Nam porta, lacus eget placerat bibendum, eros purus condimentum nunc, id dictum ligula nulla blandit eros. Nunc ornare sed leo quis condimentum. Donec non sapien luctus, maximus felis ut, sagittis turpis. Etiam posuere nulla sed vehicula rutrum. Phasellus cursus lacinia orci, convallis posuere lectus molestie non. Nunc eleifend efficitur enim ac molestie. Aliquam placerat, lectus in eleifend congue, ligula odio mollis justo, eget egestas metus lectus sed sem. Fusce semper sem id sem posuere facilisis.",
+			"In eget semper velit. Donec aliquam venenatis placerat. Nam et ipsum vitae orci auctor mattis. Duis nec libero vulputate, condimentum mauris sit amet, imperdiet tellus. Nullam justo sem, eleifend non urna quis, tempor lacinia lacus. Nullam a rutrum tortor, in eleifend leo. Nullam mattis sollicitudin tempus. In vel sem massa. Pellentesque tristique congue molestie. Nulla facilisi. Sed odio ex, lobortis sit amet molestie aliquet, ullamcorper vitae massa. Ut pharetra ante eu iaculis feugiat. Maecenas sodales vel mi vitae commodo. Nulla et sapien rhoncus, blandit tortor eu, pulvinar augue."
+		],
+		"nutricion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus."
+		],
+		"referencias": [
+			{
+				"texto": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+				"url": null
+			},
+			{
+				"texto": "Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+				"url": null
+			},
+			{
+				"texto": "Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+				"url": null
+			},
+			{
+				"texto": "Duis mattis ante a ullamcorper tincidunt.",
+				"url": null
+			},
+			{
+				"texto": "Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+				"url": null
+			},
+			{
+				"texto": "Vestibulum at erat a sem tempor fermentum.",
+				"url": null
+			}
+		]
 	},
 	"brooklyn": {
 		"glass": "coupe - coupette - champagne",
@@ -383,7 +1043,67 @@
 			"calories": 199,
 			"alcVol": 24.71
 		},
-		"mix_color": "#890B08"
+		"mix_color": "#890B08",
+		"preparacion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"servir": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"adorno": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"historia": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus.",
+			"Nullam sodales ligula diam, a vulputate lectus malesuada id. Praesent vulputate urna eget ex vehicula, vitae auctor velit semper. Cras accumsan tristique augue, at facilisis sapien interdum quis. Curabitur id finibus massa, at bibendum nulla. Quisque lectus ex, malesuada vel ultrices vel, vehicula in libero. Nunc sed fermentum velit, sed congue ipsum. Maecenas porta ipsum eget ornare bibendum. Ut sit amet arcu et urna sollicitudin posuere ut quis turpis. Proin laoreet tincidunt finibus. Etiam et scelerisque lectus, a maximus lorem. Sed in tellus nisi. Nulla scelerisque vulputate volutpat. Quisque vulputate ultricies sodales. Ut cursus, neque mattis aliquet varius, tellus elit efficitur nisi, in suscipit sem dui quis ipsum. Fusce condimentum, justo mi lobortis sapien, a tincidunt mattis tellus at lectus.",
+			"Praesent finibus arcu est, sed tempus nisi suscipit sit amet. Donec consectetur, risus et tincidunt interdum, est magna mattis neque, eu faucibus justo ante eu dolor. Quisque semper aliquam urna eu cursus. In consequat sed vel convallis dapibus. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Donec aliquet rutrum dolor, eu finibus mi imperdiet at. Praesent nec sollicitudin diam, nec porttitor elit.",
+			"Duis efficitur sem a diam pretium, eget egestas arcu malesuada. Integer sapien lectus, congue sit amet quam non, congue finibus ante. Fusce vitae leo id mi aliquet sagittis. Suspendisse placerat sagittis velit, vestibulum consequat orci vehicula non. Nam porta, lacus eget placerat bibendum, eros purus condimentum nunc, id dictum ligula nulla blandit eros. Nunc ornare sed leo quis condimentum. Donec non sapien luctus, maximus felis ut, sagittis turpis. Etiam posuere nulla sed vehicula rutrum. Phasellus cursus lacinia orci, convallis posuere lectus molestie non. Nunc eleifend efficitur enim ac molestie. Aliquam placerat, lectus in eleifend congue, ligula odio mollis justo, eget egestas metus lectus sed sem. Fusce semper sem id sem posuere facilisis.",
+			"In eget semper velit. Donec aliquam venenatis placerat. Nam et ipsum vitae orci auctor mattis. Duis nec libero vulputate, condimentum mauris sit amet, imperdiet tellus. Nullam justo sem, eleifend non urna quis, tempor lacinia lacus. Nullam a rutrum tortor, in eleifend leo. Nullam mattis sollicitudin tempus. In vel sem massa. Pellentesque tristique congue molestie. Nulla facilisi. Sed odio ex, lobortis sit amet molestie aliquet, ullamcorper vitae massa. Ut pharetra ante eu iaculis feugiat. Maecenas sodales vel mi vitae commodo. Nulla et sapien rhoncus, blandit tortor eu, pulvinar augue."
+		],
+		"nutricion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus."
+		],
+		"referencias": [
+			{
+				"texto": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+				"url": null
+			},
+			{
+				"texto": "Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+				"url": null
+			},
+			{
+				"texto": "Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+				"url": null
+			},
+			{
+				"texto": "Duis mattis ante a ullamcorper tincidunt.",
+				"url": null
+			},
+			{
+				"texto": "Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+				"url": null
+			},
+			{
+				"texto": "Vestibulum at erat a sem tempor fermentum.",
+				"url": null
+			}
+		]
 	},
 	"dam it jimmy": {
 		"glass": "martini",
@@ -417,7 +1137,67 @@
 			"calories": 175,
 			"alcVol": 19.81
 		},
-		"mix_color": "#D1C4A6"
+		"mix_color": "#D1C4A6",
+		"preparacion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"servir": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"adorno": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"historia": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus.",
+			"Nullam sodales ligula diam, a vulputate lectus malesuada id. Praesent vulputate urna eget ex vehicula, vitae auctor velit semper. Cras accumsan tristique augue, at facilisis sapien interdum quis. Curabitur id finibus massa, at bibendum nulla. Quisque lectus ex, malesuada vel ultrices vel, vehicula in libero. Nunc sed fermentum velit, sed congue ipsum. Maecenas porta ipsum eget ornare bibendum. Ut sit amet arcu et urna sollicitudin posuere ut quis turpis. Proin laoreet tincidunt finibus. Etiam et scelerisque lectus, a maximus lorem. Sed in tellus nisi. Nulla scelerisque vulputate volutpat. Quisque vulputate ultricies sodales. Ut cursus, neque mattis aliquet varius, tellus elit efficitur nisi, in suscipit sem dui quis ipsum. Fusce condimentum, justo mi lobortis sapien, a tincidunt mattis tellus at lectus.",
+			"Praesent finibus arcu est, sed tempus nisi suscipit sit amet. Donec consectetur, risus et tincidunt interdum, est magna mattis neque, eu faucibus justo ante eu dolor. Quisque semper aliquam urna eu cursus. In consequat sed vel convallis dapibus. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Donec aliquet rutrum dolor, eu finibus mi imperdiet at. Praesent nec sollicitudin diam, nec porttitor elit.",
+			"Duis efficitur sem a diam pretium, eget egestas arcu malesuada. Integer sapien lectus, congue sit amet quam non, congue finibus ante. Fusce vitae leo id mi aliquet sagittis. Suspendisse placerat sagittis velit, vestibulum consequat orci vehicula non. Nam porta, lacus eget placerat bibendum, eros purus condimentum nunc, id dictum ligula nulla blandit eros. Nunc ornare sed leo quis condimentum. Donec non sapien luctus, maximus felis ut, sagittis turpis. Etiam posuere nulla sed vehicula rutrum. Phasellus cursus lacinia orci, convallis posuere lectus molestie non. Nunc eleifend efficitur enim ac molestie. Aliquam placerat, lectus in eleifend congue, ligula odio mollis justo, eget egestas metus lectus sed sem. Fusce semper sem id sem posuere facilisis.",
+			"In eget semper velit. Donec aliquam venenatis placerat. Nam et ipsum vitae orci auctor mattis. Duis nec libero vulputate, condimentum mauris sit amet, imperdiet tellus. Nullam justo sem, eleifend non urna quis, tempor lacinia lacus. Nullam a rutrum tortor, in eleifend leo. Nullam mattis sollicitudin tempus. In vel sem massa. Pellentesque tristique congue molestie. Nulla facilisi. Sed odio ex, lobortis sit amet molestie aliquet, ullamcorper vitae massa. Ut pharetra ante eu iaculis feugiat. Maecenas sodales vel mi vitae commodo. Nulla et sapien rhoncus, blandit tortor eu, pulvinar augue."
+		],
+		"nutricion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus."
+		],
+		"referencias": [
+			{
+				"texto": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+				"url": null
+			},
+			{
+				"texto": "Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+				"url": null
+			},
+			{
+				"texto": "Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+				"url": null
+			},
+			{
+				"texto": "Duis mattis ante a ullamcorper tincidunt.",
+				"url": null
+			},
+			{
+				"texto": "Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+				"url": null
+			},
+			{
+				"texto": "Vestibulum at erat a sem tempor fermentum.",
+				"url": null
+			}
+		]
 	},
 	"maduraised old fashioned godfather": {
 		"glass": "old fashioned",
@@ -452,7 +1232,67 @@
 			"calories": 180,
 			"alcVol": 28.52
 		},
-		"mix_color": "#CB7802"
+		"mix_color": "#CB7802",
+		"preparacion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"servir": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"adorno": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"historia": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus.",
+			"Nullam sodales ligula diam, a vulputate lectus malesuada id. Praesent vulputate urna eget ex vehicula, vitae auctor velit semper. Cras accumsan tristique augue, at facilisis sapien interdum quis. Curabitur id finibus massa, at bibendum nulla. Quisque lectus ex, malesuada vel ultrices vel, vehicula in libero. Nunc sed fermentum velit, sed congue ipsum. Maecenas porta ipsum eget ornare bibendum. Ut sit amet arcu et urna sollicitudin posuere ut quis turpis. Proin laoreet tincidunt finibus. Etiam et scelerisque lectus, a maximus lorem. Sed in tellus nisi. Nulla scelerisque vulputate volutpat. Quisque vulputate ultricies sodales. Ut cursus, neque mattis aliquet varius, tellus elit efficitur nisi, in suscipit sem dui quis ipsum. Fusce condimentum, justo mi lobortis sapien, a tincidunt mattis tellus at lectus.",
+			"Praesent finibus arcu est, sed tempus nisi suscipit sit amet. Donec consectetur, risus et tincidunt interdum, est magna mattis neque, eu faucibus justo ante eu dolor. Quisque semper aliquam urna eu cursus. In consequat sed vel convallis dapibus. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Donec aliquet rutrum dolor, eu finibus mi imperdiet at. Praesent nec sollicitudin diam, nec porttitor elit.",
+			"Duis efficitur sem a diam pretium, eget egestas arcu malesuada. Integer sapien lectus, congue sit amet quam non, congue finibus ante. Fusce vitae leo id mi aliquet sagittis. Suspendisse placerat sagittis velit, vestibulum consequat orci vehicula non. Nam porta, lacus eget placerat bibendum, eros purus condimentum nunc, id dictum ligula nulla blandit eros. Nunc ornare sed leo quis condimentum. Donec non sapien luctus, maximus felis ut, sagittis turpis. Etiam posuere nulla sed vehicula rutrum. Phasellus cursus lacinia orci, convallis posuere lectus molestie non. Nunc eleifend efficitur enim ac molestie. Aliquam placerat, lectus in eleifend congue, ligula odio mollis justo, eget egestas metus lectus sed sem. Fusce semper sem id sem posuere facilisis.",
+			"In eget semper velit. Donec aliquam venenatis placerat. Nam et ipsum vitae orci auctor mattis. Duis nec libero vulputate, condimentum mauris sit amet, imperdiet tellus. Nullam justo sem, eleifend non urna quis, tempor lacinia lacus. Nullam a rutrum tortor, in eleifend leo. Nullam mattis sollicitudin tempus. In vel sem massa. Pellentesque tristique congue molestie. Nulla facilisi. Sed odio ex, lobortis sit amet molestie aliquet, ullamcorper vitae massa. Ut pharetra ante eu iaculis feugiat. Maecenas sodales vel mi vitae commodo. Nulla et sapien rhoncus, blandit tortor eu, pulvinar augue."
+		],
+		"nutricion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus."
+		],
+		"referencias": [
+			{
+				"texto": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+				"url": null
+			},
+			{
+				"texto": "Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+				"url": null
+			},
+			{
+				"texto": "Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+				"url": null
+			},
+			{
+				"texto": "Duis mattis ante a ullamcorper tincidunt.",
+				"url": null
+			},
+			{
+				"texto": "Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+				"url": null
+			},
+			{
+				"texto": "Vestibulum at erat a sem tempor fermentum.",
+				"url": null
+			}
+		]
 	},
 	"the dante": {
 		"glass": "coupe - coupette - champagne",
@@ -486,7 +1326,67 @@
 			"calories": 186,
 			"alcVol": 20.67
 		},
-		"mix_color": "#AAAA81"
+		"mix_color": "#AAAA81",
+		"preparacion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"servir": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"adorno": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"historia": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus.",
+			"Nullam sodales ligula diam, a vulputate lectus malesuada id. Praesent vulputate urna eget ex vehicula, vitae auctor velit semper. Cras accumsan tristique augue, at facilisis sapien interdum quis. Curabitur id finibus massa, at bibendum nulla. Quisque lectus ex, malesuada vel ultrices vel, vehicula in libero. Nunc sed fermentum velit, sed congue ipsum. Maecenas porta ipsum eget ornare bibendum. Ut sit amet arcu et urna sollicitudin posuere ut quis turpis. Proin laoreet tincidunt finibus. Etiam et scelerisque lectus, a maximus lorem. Sed in tellus nisi. Nulla scelerisque vulputate volutpat. Quisque vulputate ultricies sodales. Ut cursus, neque mattis aliquet varius, tellus elit efficitur nisi, in suscipit sem dui quis ipsum. Fusce condimentum, justo mi lobortis sapien, a tincidunt mattis tellus at lectus.",
+			"Praesent finibus arcu est, sed tempus nisi suscipit sit amet. Donec consectetur, risus et tincidunt interdum, est magna mattis neque, eu faucibus justo ante eu dolor. Quisque semper aliquam urna eu cursus. In consequat sed vel convallis dapibus. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Donec aliquet rutrum dolor, eu finibus mi imperdiet at. Praesent nec sollicitudin diam, nec porttitor elit.",
+			"Duis efficitur sem a diam pretium, eget egestas arcu malesuada. Integer sapien lectus, congue sit amet quam non, congue finibus ante. Fusce vitae leo id mi aliquet sagittis. Suspendisse placerat sagittis velit, vestibulum consequat orci vehicula non. Nam porta, lacus eget placerat bibendum, eros purus condimentum nunc, id dictum ligula nulla blandit eros. Nunc ornare sed leo quis condimentum. Donec non sapien luctus, maximus felis ut, sagittis turpis. Etiam posuere nulla sed vehicula rutrum. Phasellus cursus lacinia orci, convallis posuere lectus molestie non. Nunc eleifend efficitur enim ac molestie. Aliquam placerat, lectus in eleifend congue, ligula odio mollis justo, eget egestas metus lectus sed sem. Fusce semper sem id sem posuere facilisis.",
+			"In eget semper velit. Donec aliquam venenatis placerat. Nam et ipsum vitae orci auctor mattis. Duis nec libero vulputate, condimentum mauris sit amet, imperdiet tellus. Nullam justo sem, eleifend non urna quis, tempor lacinia lacus. Nullam a rutrum tortor, in eleifend leo. Nullam mattis sollicitudin tempus. In vel sem massa. Pellentesque tristique congue molestie. Nulla facilisi. Sed odio ex, lobortis sit amet molestie aliquet, ullamcorper vitae massa. Ut pharetra ante eu iaculis feugiat. Maecenas sodales vel mi vitae commodo. Nulla et sapien rhoncus, blandit tortor eu, pulvinar augue."
+		],
+		"nutricion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus."
+		],
+		"referencias": [
+			{
+				"texto": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+				"url": null
+			},
+			{
+				"texto": "Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+				"url": null
+			},
+			{
+				"texto": "Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+				"url": null
+			},
+			{
+				"texto": "Duis mattis ante a ullamcorper tincidunt.",
+				"url": null
+			},
+			{
+				"texto": "Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+				"url": null
+			},
+			{
+				"texto": "Vestibulum at erat a sem tempor fermentum.",
+				"url": null
+			}
+		]
 	},
 	"mezcal dante": {
 		"glass": "coupe - coupette - champagne",
@@ -524,7 +1424,67 @@
 			"calories": null,
 			"alcVol": 21.42
 		},
-		"mix_color": "#C3BD8C"
+		"mix_color": "#C3BD8C",
+		"preparacion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"servir": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"adorno": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"historia": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus.",
+			"Nullam sodales ligula diam, a vulputate lectus malesuada id. Praesent vulputate urna eget ex vehicula, vitae auctor velit semper. Cras accumsan tristique augue, at facilisis sapien interdum quis. Curabitur id finibus massa, at bibendum nulla. Quisque lectus ex, malesuada vel ultrices vel, vehicula in libero. Nunc sed fermentum velit, sed congue ipsum. Maecenas porta ipsum eget ornare bibendum. Ut sit amet arcu et urna sollicitudin posuere ut quis turpis. Proin laoreet tincidunt finibus. Etiam et scelerisque lectus, a maximus lorem. Sed in tellus nisi. Nulla scelerisque vulputate volutpat. Quisque vulputate ultricies sodales. Ut cursus, neque mattis aliquet varius, tellus elit efficitur nisi, in suscipit sem dui quis ipsum. Fusce condimentum, justo mi lobortis sapien, a tincidunt mattis tellus at lectus.",
+			"Praesent finibus arcu est, sed tempus nisi suscipit sit amet. Donec consectetur, risus et tincidunt interdum, est magna mattis neque, eu faucibus justo ante eu dolor. Quisque semper aliquam urna eu cursus. In consequat sed vel convallis dapibus. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Donec aliquet rutrum dolor, eu finibus mi imperdiet at. Praesent nec sollicitudin diam, nec porttitor elit.",
+			"Duis efficitur sem a diam pretium, eget egestas arcu malesuada. Integer sapien lectus, congue sit amet quam non, congue finibus ante. Fusce vitae leo id mi aliquet sagittis. Suspendisse placerat sagittis velit, vestibulum consequat orci vehicula non. Nam porta, lacus eget placerat bibendum, eros purus condimentum nunc, id dictum ligula nulla blandit eros. Nunc ornare sed leo quis condimentum. Donec non sapien luctus, maximus felis ut, sagittis turpis. Etiam posuere nulla sed vehicula rutrum. Phasellus cursus lacinia orci, convallis posuere lectus molestie non. Nunc eleifend efficitur enim ac molestie. Aliquam placerat, lectus in eleifend congue, ligula odio mollis justo, eget egestas metus lectus sed sem. Fusce semper sem id sem posuere facilisis.",
+			"In eget semper velit. Donec aliquam venenatis placerat. Nam et ipsum vitae orci auctor mattis. Duis nec libero vulputate, condimentum mauris sit amet, imperdiet tellus. Nullam justo sem, eleifend non urna quis, tempor lacinia lacus. Nullam a rutrum tortor, in eleifend leo. Nullam mattis sollicitudin tempus. In vel sem massa. Pellentesque tristique congue molestie. Nulla facilisi. Sed odio ex, lobortis sit amet molestie aliquet, ullamcorper vitae massa. Ut pharetra ante eu iaculis feugiat. Maecenas sodales vel mi vitae commodo. Nulla et sapien rhoncus, blandit tortor eu, pulvinar augue."
+		],
+		"nutricion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus."
+		],
+		"referencias": [
+			{
+				"texto": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+				"url": null
+			},
+			{
+				"texto": "Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+				"url": null
+			},
+			{
+				"texto": "Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+				"url": null
+			},
+			{
+				"texto": "Duis mattis ante a ullamcorper tincidunt.",
+				"url": null
+			},
+			{
+				"texto": "Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+				"url": null
+			},
+			{
+				"texto": "Vestibulum at erat a sem tempor fermentum.",
+				"url": null
+			}
+		]
 	},
 	"martini de un trago": {
 		"glass": "shot",
@@ -550,7 +1510,67 @@
 			"calories": 91,
 			"alcVol": 24.34
 		},
-		"mix_color": "#BFB9BF"
+		"mix_color": "#BFB9BF",
+		"preparacion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"servir": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"adorno": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"historia": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus.",
+			"Nullam sodales ligula diam, a vulputate lectus malesuada id. Praesent vulputate urna eget ex vehicula, vitae auctor velit semper. Cras accumsan tristique augue, at facilisis sapien interdum quis. Curabitur id finibus massa, at bibendum nulla. Quisque lectus ex, malesuada vel ultrices vel, vehicula in libero. Nunc sed fermentum velit, sed congue ipsum. Maecenas porta ipsum eget ornare bibendum. Ut sit amet arcu et urna sollicitudin posuere ut quis turpis. Proin laoreet tincidunt finibus. Etiam et scelerisque lectus, a maximus lorem. Sed in tellus nisi. Nulla scelerisque vulputate volutpat. Quisque vulputate ultricies sodales. Ut cursus, neque mattis aliquet varius, tellus elit efficitur nisi, in suscipit sem dui quis ipsum. Fusce condimentum, justo mi lobortis sapien, a tincidunt mattis tellus at lectus.",
+			"Praesent finibus arcu est, sed tempus nisi suscipit sit amet. Donec consectetur, risus et tincidunt interdum, est magna mattis neque, eu faucibus justo ante eu dolor. Quisque semper aliquam urna eu cursus. In consequat sed vel convallis dapibus. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Donec aliquet rutrum dolor, eu finibus mi imperdiet at. Praesent nec sollicitudin diam, nec porttitor elit.",
+			"Duis efficitur sem a diam pretium, eget egestas arcu malesuada. Integer sapien lectus, congue sit amet quam non, congue finibus ante. Fusce vitae leo id mi aliquet sagittis. Suspendisse placerat sagittis velit, vestibulum consequat orci vehicula non. Nam porta, lacus eget placerat bibendum, eros purus condimentum nunc, id dictum ligula nulla blandit eros. Nunc ornare sed leo quis condimentum. Donec non sapien luctus, maximus felis ut, sagittis turpis. Etiam posuere nulla sed vehicula rutrum. Phasellus cursus lacinia orci, convallis posuere lectus molestie non. Nunc eleifend efficitur enim ac molestie. Aliquam placerat, lectus in eleifend congue, ligula odio mollis justo, eget egestas metus lectus sed sem. Fusce semper sem id sem posuere facilisis.",
+			"In eget semper velit. Donec aliquam venenatis placerat. Nam et ipsum vitae orci auctor mattis. Duis nec libero vulputate, condimentum mauris sit amet, imperdiet tellus. Nullam justo sem, eleifend non urna quis, tempor lacinia lacus. Nullam a rutrum tortor, in eleifend leo. Nullam mattis sollicitudin tempus. In vel sem massa. Pellentesque tristique congue molestie. Nulla facilisi. Sed odio ex, lobortis sit amet molestie aliquet, ullamcorper vitae massa. Ut pharetra ante eu iaculis feugiat. Maecenas sodales vel mi vitae commodo. Nulla et sapien rhoncus, blandit tortor eu, pulvinar augue."
+		],
+		"nutricion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus."
+		],
+		"referencias": [
+			{
+				"texto": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+				"url": null
+			},
+			{
+				"texto": "Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+				"url": null
+			},
+			{
+				"texto": "Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+				"url": null
+			},
+			{
+				"texto": "Duis mattis ante a ullamcorper tincidunt.",
+				"url": null
+			},
+			{
+				"texto": "Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+				"url": null
+			},
+			{
+				"texto": "Vestibulum at erat a sem tempor fermentum.",
+				"url": null
+			}
+		]
 	},
 	"daiquiri No.1": {
 		"glass": "coupe - coupette - champagne",
@@ -576,6 +1596,66 @@
 			"calories": 139,
 			"alcVol": 17.84
 		},
-		"mix_color": "#E9E0C3"
+		"mix_color": "#E9E0C3",
+		"preparacion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"servir": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"adorno": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+			"Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+			"Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+			"Duis mattis ante a ullamcorper tincidunt.",
+			"Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+			"Vestibulum at erat a sem tempor fermentum."
+		],
+		"historia": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus.",
+			"Nullam sodales ligula diam, a vulputate lectus malesuada id. Praesent vulputate urna eget ex vehicula, vitae auctor velit semper. Cras accumsan tristique augue, at facilisis sapien interdum quis. Curabitur id finibus massa, at bibendum nulla. Quisque lectus ex, malesuada vel ultrices vel, vehicula in libero. Nunc sed fermentum velit, sed congue ipsum. Maecenas porta ipsum eget ornare bibendum. Ut sit amet arcu et urna sollicitudin posuere ut quis turpis. Proin laoreet tincidunt finibus. Etiam et scelerisque lectus, a maximus lorem. Sed in tellus nisi. Nulla scelerisque vulputate volutpat. Quisque vulputate ultricies sodales. Ut cursus, neque mattis aliquet varius, tellus elit efficitur nisi, in suscipit sem dui quis ipsum. Fusce condimentum, justo mi lobortis sapien, a tincidunt mattis tellus at lectus.",
+			"Praesent finibus arcu est, sed tempus nisi suscipit sit amet. Donec consectetur, risus et tincidunt interdum, est magna mattis neque, eu faucibus justo ante eu dolor. Quisque semper aliquam urna eu cursus. In consequat sed vel convallis dapibus. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Donec aliquet rutrum dolor, eu finibus mi imperdiet at. Praesent nec sollicitudin diam, nec porttitor elit.",
+			"Duis efficitur sem a diam pretium, eget egestas arcu malesuada. Integer sapien lectus, congue sit amet quam non, congue finibus ante. Fusce vitae leo id mi aliquet sagittis. Suspendisse placerat sagittis velit, vestibulum consequat orci vehicula non. Nam porta, lacus eget placerat bibendum, eros purus condimentum nunc, id dictum ligula nulla blandit eros. Nunc ornare sed leo quis condimentum. Donec non sapien luctus, maximus felis ut, sagittis turpis. Etiam posuere nulla sed vehicula rutrum. Phasellus cursus lacinia orci, convallis posuere lectus molestie non. Nunc eleifend efficitur enim ac molestie. Aliquam placerat, lectus in eleifend congue, ligula odio mollis justo, eget egestas metus lectus sed sem. Fusce semper sem id sem posuere facilisis.",
+			"In eget semper velit. Donec aliquam venenatis placerat. Nam et ipsum vitae orci auctor mattis. Duis nec libero vulputate, condimentum mauris sit amet, imperdiet tellus. Nullam justo sem, eleifend non urna quis, tempor lacinia lacus. Nullam a rutrum tortor, in eleifend leo. Nullam mattis sollicitudin tempus. In vel sem massa. Pellentesque tristique congue molestie. Nulla facilisi. Sed odio ex, lobortis sit amet molestie aliquet, ullamcorper vitae massa. Ut pharetra ante eu iaculis feugiat. Maecenas sodales vel mi vitae commodo. Nulla et sapien rhoncus, blandit tortor eu, pulvinar augue."
+		],
+		"nutricion": [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus."
+		],
+		"referencias": [
+			{
+				"texto": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+				"url": null
+			},
+			{
+				"texto": "Nam facilisis odio a mauris elementum, non sagittis nulla commodo.",
+				"url": null
+			},
+			{
+				"texto": "Praesent id quam sed arcu posuere sollicitudin sit amet vitae tortor.",
+				"url": null
+			},
+			{
+				"texto": "Duis mattis ante a ullamcorper tincidunt.",
+				"url": null
+			},
+			{
+				"texto": "Fusce sollicitudin leo eu augue mattis, et dignissim felis rhoncus.",
+				"url": null
+			},
+			{
+				"texto": "Vestibulum at erat a sem tempor fermentum.",
+				"url": null
+			}
+		]
 	}
 }

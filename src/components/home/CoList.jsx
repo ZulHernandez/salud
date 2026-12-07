@@ -2,23 +2,34 @@ import { memo } from "react";
 
 import "../../styles/pages/home/list.scss";
 import { useLanguage } from "../context/LanguageContext";
-import { useCatalogNumbers } from "../../hooks/useCatalogNumbers";
+import { useAbrirTrago } from "../../hooks/useAbrirTrago";
 
 import CoViewer from "./CoViewer";
+import CoFavoritoBoton from "./CoFavoritoBoton";
 
 import chill from "../../assets/icons/chill.svg";
 
 const CoList = memo(({ drink }) => {
 	const { t, language } = useLanguage();
-	const numerosDeCatalogo = useCatalogNumbers();
+	const abrirTrago = useAbrirTrago();
 
 	return (
-		<div className="list" tabIndex={0}>
+		<div
+			className="list"
+			tabIndex={0}
+			role="button"
+			aria-label={t(drink.name)}
+			onClick={() => abrirTrago(drink)}
+			onKeyDown={(evento) => {
+				if (evento.key === "Enter" || evento.key === " ") {
+					evento.preventDefault();
+					abrirTrago(drink);
+				}
+			}}
+		>
+			<CoFavoritoBoton drinkKey={drink.key} className="list-favorito" />
 			<CoViewer drink={drink} kind={"list"} />
 			<div className="list-info">
-				<p className="list-info-numero">
-					N.{String(numerosDeCatalogo.get(drink.key) ?? 0).padStart(2, "0")}
-				</p>
 				<h3>{t(drink.name)}</h3>
 				<div className="list-info-ingredients">
 					{drink.ingredients.map((ingredient, index) => (
@@ -32,7 +43,13 @@ const CoList = memo(({ drink }) => {
 									{ingredient.quantity} {drink.unity}
 								</p>
 								<p className="list-info-ingredients-element-text-name">
-									{ingredient.chill && <img style={{width: "1rem"}} src={chill} alt="chill icon" />}
+									{ingredient.chill && (
+										<img
+											style={{ width: "1rem" }}
+											src={chill}
+											alt="chill icon"
+										/>
+									)}
 									&nbsp;{t(ingredient.alcohol.name)}
 								</p>
 							</div>

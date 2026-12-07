@@ -1,0 +1,327 @@
+@use "../../tokens/tokens.scss" as *;
+
+.trago-detalle {
+    position: relative;
+    @include fnFlex(row, flex-start, flex-start, 3rem);
+    width: 100%;
+    min-width: 0;
+
+    @media (max-width: 900px) {
+        @include fnFlex(column, flex-start, center, 3rem);
+    }
+
+    &-cerrar {
+        position: absolute;
+        top: -1.5rem;
+        right: -1.5rem;
+        z-index: 2;
+        width: 3.6rem;
+        height: 3.6rem;
+        @include fnFlex(row, center, center, 0rem);
+        background-color: white;
+        border: none;
+        cursor: pointer;
+        img {
+            width: 1.6rem;
+            height: 1.6rem;
+        }
+        &:hover {
+            opacity: 0.7;
+        }
+    }
+
+    &-compartir {
+        position: absolute;
+        top: -1.5rem;
+        right: 5.4rem;
+        z-index: 2;
+        width: 3.6rem;
+        height: 3.6rem;
+        @include fnFlex(row, center, center, 0rem);
+        background-color: white;
+        border: none;
+        border-radius: 50%;
+        cursor: pointer;
+        img {
+            width: 1.6rem;
+            height: 1.6rem;
+        }
+        &:hover {
+            opacity: 0.7;
+        }
+
+        &--sola {
+            right: -1.5rem;
+        }
+
+        &-aviso {
+            position: absolute;
+            top: 4.4rem;
+            right: 0;
+            white-space: nowrap;
+            background-color: $negro;
+            color: white;
+            @include fnFont(1.2rem, 600, normal, normal, white);
+            padding: 0.6rem 1.2rem;
+            border-radius: 1rem;
+        }
+    }
+
+    &-visor {
+        position: sticky;
+        top: 3rem;
+        flex: 0 0 34rem;
+        width: 34rem;
+        min-width: 0;
+        height: calc(80vh - 10rem);
+        @include fnFlex(column, space-between, center, 2.5rem);
+        border-radius: 3rem;
+        padding: 4rem 3rem 3.5rem;
+        box-shadow:
+            1px 1px 2px 0 rgba(255, 255, 255, 0.075),
+            -1px -1px 2px 0 rgba(230, 230, 230, 0.125),
+            -15px 15px 30px 0 rgba(230, 230, 230, 0.05) inset,
+            15px -15px 30px 0 rgba(230, 230, 230, 0.05) inset,
+            -15px -15px 30px 0 rgba(255, 255, 255, 0.225) inset,
+            15px 15px 38px 0 rgba(230, 230, 230, 0.225) inset;
+
+        @media (max-width: 900px) {
+            position: relative;
+            top: 0;
+            width: 100%;
+            flex: initial;
+            // Alto propio y moderado en vez de heredar el calc(80vh-10rem)
+            // de la columna sticky de escritorio: el visor 3D se
+            // redimensiona solo (ver CoTragoViewer3D, usa el tamaño real
+            // de su contenedor), así que cualquier alto razonable sirve.
+            height: 42vh;
+        }
+
+        h1 {
+            @include fnFont(3rem, 900, normal, -0.12rem, $negro);
+            text-align: center;
+        }
+
+        &-favorito {
+            position: absolute;
+            top: 1.2rem;
+            right: 1.2rem;
+            z-index: 2;
+        }
+    }
+
+    .detalle-viewer-3d {
+        @include fnFlex(column, flex-start, center, 1.2rem);
+
+        &--cargando {
+            @include fnFlex(row, center, center, 0rem);
+            &::after {
+                content: "";
+                width: 3rem;
+                height: 3rem;
+                border-radius: 50%;
+                border: 3px solid rgba($negro, 0.15);
+                border-top-color: $rojo;
+                animation: trago-detalle-girar 0.8s linear infinite;
+            }
+        }
+
+        // Ocupa todo el ancho Y todo el alto que el contenedor
+        // (.trago-detalle-visor, ya con su propio padding) le deje
+        // disponible, en vez de quedarse en un cuadro chico de ancho fijo
+        // (22rem) que dejaba aire sin usar a los lados cuando el visor es
+        // más ancho que eso -que es el caso normal, ver "width: 34rem" en
+        // .trago-detalle-visor-.
+        width: 100%;
+        flex: 1 1 auto;
+        min-width: 0;
+        min-height: 0;
+        &-lienzo {
+            width: 100%;
+            flex: 1 1 auto;
+            min-height: 0;
+            canvas {
+                touch-action: none;
+                cursor: grab;
+                &:active {
+                    cursor: grabbing;
+                }
+            }
+        }
+        &-explotar {
+            @include fnFont(1.2rem, 600, normal, normal, rgba($negro, 0.6));
+            background-color: transparent;
+            border: rgba($negro, 0.2) solid 1px;
+            border-radius: 2rem;
+            padding: 0.6rem 1.6rem;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            &:hover {
+                border-color: $rojo;
+                color: $rojo;
+            }
+            &.activo {
+                background-color: $rojo;
+                border-color: $rojo;
+                color: white;
+            }
+        }
+    }
+
+    // Columna propia del flex row (nav | visor | contenido), no un elemento
+    // flotando afuera: así respeta el padding del contenedor y no se
+    // despega de la card cuando el viewport es angosto.
+    &-nav {
+        position: sticky;
+        @include fnFlex(column, center, center, 2.2rem);
+        height: 80vh;
+        @media (max-width: 900px) {
+            // Barra de pestañas (icono + label) fija arriba mientras el
+            // contenido larga se desplaza debajo, y con scroll horizontal
+            // propio si los tabs no caben en una sola fila.
+            position: sticky;
+            top: 0;
+            z-index: 3;
+            flex: initial;
+            width: 100%;
+            height: auto;
+            padding: 1rem 0;
+            background-color: white;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        a {
+            @include fnFlex(row, center, center, 0rem);
+            width: 3.2rem;
+            height: 3.2rem;
+            opacity: 0.35;
+            transition: opacity 0.2s ease;
+            img {
+                width: 2.2rem;
+                height: 2.2rem;
+            }
+            span {
+                display: none;
+            }
+            &:hover,
+            &.activo {
+                opacity: 1;
+            }
+
+            @media (max-width: 900px) {
+                @include fnFlex(column, center, center, 0.4rem);
+                width: auto;
+                height: auto;
+                flex: 0 0 auto;
+                padding: 0.4rem 1.2rem;
+                span {
+                    display: block;
+                    @include fnFont(1.1rem, 600, normal, normal, $negro);
+                    white-space: nowrap;
+                }
+            }
+        }
+    }
+
+    &-contenido {
+        flex: 1 1 0;
+        min-width: 0;
+        width: 100%;
+        height: calc(80vh - 10rem);
+        @include fnFlex(column, flex-start, flex-start, 5rem);
+        overflow-y: auto;
+        padding: 5rem 5rem 5rem 0rem;
+
+        @media (max-width: 900px) {
+            height: auto;
+            overflow-y: visible;
+            padding: 3rem 0rem;
+        }
+
+        section {
+            width: 100%;
+            scroll-margin-top: 3rem;
+
+            h2 {
+                @include fnFlex(row, flex-start, center, 1rem);
+                @include fnFont(2.2rem, 700, normal, normal, $negro);
+                margin-bottom: 1.6rem;
+                img {
+                    width: 2rem;
+                    height: 2rem;
+                    flex-shrink: 0;
+                }
+            }
+
+            p {
+                @include fnFont(1.5rem, 400, 1.6, normal, rgba($negro, 0.75));
+                margin-bottom: 1.2rem;
+                &:last-child {
+                    margin-bottom: 0;
+                }
+            }
+
+            ol,
+            ul {
+                margin: 0;
+                padding-left: 2.2rem;
+                li {
+                    @include fnFont(1.5rem, 400, 1.6, normal, rgba($negro, 0.75));
+                    margin-bottom: 0.8rem;
+                    &:last-child {
+                        margin-bottom: 0;
+                    }
+                }
+            }
+        }
+    }
+
+    &-ingredientes {
+        width: 100%;
+        @include fnFlex(row, flex-start, flex-start, 2rem);
+
+        &-columna {
+            flex: 1 1 0;
+            min-width: 0;
+            list-style: none;
+            padding: 0 !important;
+            margin: 0;
+        }
+
+        li {
+            @include fnFlex(row, flex-start, center, 1rem);
+        }
+        &-color {
+            width: 1.3rem;
+            height: 1.3rem;
+            aspect-ratio: 1/1;
+            border-radius: 50%;
+            border: $negro dashed 2px;
+            flex-shrink: 0;
+        }
+        &-icono {
+            width: 1.6rem;
+            height: 1.6rem;
+            object-fit: contain;
+            flex-shrink: 0;
+        }
+        &-separador {
+            opacity: 0.3;
+        }
+    }
+
+    &-referencias {
+        li a {
+            color: $rojo;
+            text-decoration: underline;
+        }
+    }
+}
+
+@keyframes trago-detalle-girar {
+    to {
+        transform: rotate(360deg);
+    }
+}

@@ -1,6 +1,7 @@
 @use "../../tokens/tokens.scss" as *;
 
 .list {
+    position: relative;
     @include fnFlex(row, flex-start, center, 5rem);
     @include fnWidth(5rem, 5rem, 5rem, 5rem, 100%);
     background-color: #fff;
@@ -8,6 +9,13 @@
     transition: all 0.3s ease;
     cursor: pointer;
     margin-top: 2rem;
+
+    &-favorito {
+        position: absolute;
+        top: 2rem;
+        right: 2.2rem;
+        z-index: 2;
+    }
     box-shadow:
         1px 1px 2px 0 rgba(255, 255, 255, 0.075),
         -1px -1px 2px 0 rgba(230, 230, 230, 0.125),
@@ -40,18 +48,27 @@
                 @include fnFont(4.8rem, 900, normal, -0.24rem, $negro);
             }
             &-ingredients-text {
+                // Ver la nota equivalente en card.scss: este crecimiento
+                // (1.4rem -> 1.6rem) es justo lo que hacía que una fila
+                // de la lista virtualizada cambiara de alto al pasar el
+                // mouse, y con eso el virtualizador reacomoda TODAS las
+                // filas de abajo -el salto grande que se siente como que
+                // 'se mueve toda la interfaz'-.
                 &-quantity {
-                    @include fnFont(1.6rem, 900, normal, normal, $negro);
+                    @include fnFont(1.4rem, 900, normal, normal, $negro);
                 }
                 &-name {
-                    @include fnFont(1.6rem, 400, normal, normal, $negro);
+                    @include fnFont(1.4rem, 400, normal, normal, $negro);
                     text-transform: capitalize;
                 }
             }
             &-ali span {
-                @include fnFont(4.4rem, 900, normal, normal, $negro);
+                // Mismo motivo: 4rem -> 4.4rem (y el anidado, 2.4rem ->
+                // 2.6rem) hacía crecer el renglón de kcal/alc.vol. y, con
+                // él, el alto de toda la fila -ver la nota de arriba-.
+                @include fnFont(4rem, 900, normal, normal, $negro);
                 span {
-                    @include fnFont(2.6rem, 400, normal, normal, $negro);
+                    @include fnFont(2.4rem, 400, normal, normal, $negro);
                 }
             }
         }
@@ -84,10 +101,6 @@
     &-info {
         @include fnFlex(column, flex-start, flex-start, 5rem);
         width: 100%;
-        // Número de catálogo estable del trago (ver useCatalogNumbers).
-        &-numero {
-            @include fnFont(1.2rem, 600, normal, normal, rgba($negro, 0.4));
-        }
         h3 {
             @include fnFont(4.8rem, 700, normal, -0.24rem, $negro);
             transition: all 0.3s ease;

@@ -139,3 +139,12 @@
     translate: 0 -100%;
     filter: blur(50px);
 }
+// Estado "activo" genérico para un link del header (hoy solo lo usa
+// favoritos, ver CoNav.jsx/CoNavLink): una píldora tenue con el color de
+// acento en vez de recolorear el ícono (son <img src=.svg>, no se puede
+// cambiar su color por CSS sin trucos de filter() frágiles).
+.nav-link-container--activo .navbar-head-links-element-info {
+    background-color: rgba($rojo, 0.15);
+    border-radius: 999px;
+    padding: 0.3rem 0.8rem;
+}

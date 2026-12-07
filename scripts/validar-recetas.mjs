@@ -46,6 +46,33 @@ export function validarRecetas(recetas, { glassware }) {
 		if (typeof trago.mix_color !== "string" || !HEX_COLOR.test(trago.mix_color)) {
 			errores.push(`${prefijo}: mix_color debe ser un hex de 6 dígitos (ej. "#AABBCC")`);
 		}
+
+		// Secciones de la vista de detalle: opcionales (un trago nuevo puede
+		// no tenerlas todavía), pero si están presentes deben tener la forma
+		// esperada, para no romper CoTragoDetalle en silencio.
+		["preparacion", "servir", "adorno", "historia", "nutricion"].forEach((campo) => {
+			const valor = trago[campo];
+			if (valor == null) return;
+			if (!Array.isArray(valor) || valor.some((parrafo) => typeof parrafo !== "string")) {
+				errores.push(`${prefijo}: ${campo} debe ser un arreglo de strings (o null/ausente)`);
+			}
+		});
+		if (trago.referencias != null) {
+			if (
+				!Array.isArray(trago.referencias) ||
+				trago.referencias.some(
+					(ref) =>
+						typeof ref !== "object" ||
+						ref == null ||
+						typeof ref.texto !== "string" ||
+						(ref.url != null && typeof ref.url !== "string"),
+				)
+			) {
+				errores.push(
+					`${prefijo}: referencias debe ser un arreglo de { texto, url } (o null/ausente)`,
+				);
+			}
+		}
 	}
 
 	if (errores.length > 0) {

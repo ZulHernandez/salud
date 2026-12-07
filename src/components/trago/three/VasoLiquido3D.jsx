@@ -1,0 +1,364 @@
+import { useEffect, useMemo, useRef } from "react";
+import { useFrame } from "@react-three/fiber";
+import * as THREE from "three";
+
+import { radioInteriorEnAltura } from "../../../utils/vasos3d/perfilesVasos3d";
+import { calcularExplosion, VELOCIDAD_ANIMACION } from "../../../utils/vasos3d/animacionExplosion";
+
+// Opacidad máxima de cada capa ya explotada: menor que 1 a propósito, para
+// que se sienta de vidrio/líquido translúcido (se alcanza a ver el vaso y
+// lo que queda detrás) en vez de un color sólido y plano. Se bajó de 0.88 a
+// este valor porque, en los ángulos de cámara donde dos capas vecinas sí
+// llegan a encimarse en pantalla (ver animacionExplosion.js), a 0.88 la de
+// enfrente casi tapaba a la de atrás; a esta opacidad el traslape se lee
+// como dos láminas de vidrio de color superpuestas, mezclándose de verdad.
+const OPACIDAD_MAXIMA_CAPA = 0.7;
+
+// Fresnel de cada capa de líquido (mismo truco que ya usa el cascarón del
+// vaso, ver crearMaterialVidrioFresnel más abajo): el borde se ve un poco
+// más claro/menos saturado y más opaco que el centro, como el filo de una
+// lámina de vidrio de color agarrando luz -esto es lo que hace que cada
+// capa lea como vidrio/líquido de verdad y no como un disco de color
+// totalmente plano-. Es un FACTOR (no una resta fija) para que a opacidad
+// base 0 (capa todavía invisible, sin explotar) el borde también quede en
+// 0 -si fuera una resta fija se vería un filo fantasma incluso mezclado-.
+const FACTOR_OPACIDAD_BORDE_LIQUIDO = 1.3;
+const POTENCIA_FRESNEL_LIQUIDO = 4.5;
+
+function construirCascaronVasoDelgado(perfil) {
+	const puntos = perfil.perfil.map(([r, y]) => new THREE.Vector2(r, y));
+	return new THREE.LatheGeometry(puntos, 48);
+}
+
+// Vaso de vidrio con grosor real: cascarón exterior + pared interior de la
+// copa (donde exista, ver perfilesVasos3d.js) + un anillo en el borde que
+// conecta ambos radios, para que el grosor se vea tal cual lo dibujó el
+// svg en vez de ser una cáscara de un solo grosor cero.
+function construirCascaronGrosorReal(perfil) {
+	const exterior = new THREE.LatheGeometry(
+		perfil.perfil.map(([r, y]) => new THREE.Vector2(r, y)),
+		64,
+	);
+	const interior = new THREE.LatheGeometry(
+		perfil.perfilInterior.map(([r, y]) => new THREE.Vector2(r, y)),
+		64,
+	);
+
+	const rimY = perfil.perfil[perfil.perfil.length - 1][1];
+	const radioExteriorBorde = perfil.perfil[perfil.perfil.length - 1][0];
+	const radioInteriorBorde = perfil.perfilInterior[perfil.perfilInterior.length - 1][0];
+	const anillo = new THREE.RingGeometry(radioInteriorBorde, radioExteriorBorde, 64);
+	anillo.rotateX(-Math.PI / 2);
+	anillo.translate(0, rimY, 0);
+
+	return [exterior, interior, anillo];
+}
+
+// Asa (mango) de vasos no axisimétricos (mule-mug, tea cup, toddy): a
+// diferencia del resto del vaso -una sola revolución sobre el eje Y-, un
+// asa sobresale de un solo lado, así que no puede vivir en `perfil`. Se
+// modela aparte como un tubo (TubeGeometry) que recorre una curva D -desde
+// el punto donde se pega a la pared, hacia afuera hasta el ápice, y de
+// vuelta a la pared más arriba- construida con los mismos 5 números que
+// ya describen el asa real del svg (ver perfilesVasos3d.js): el radio de
+// la pared donde se pega, las dos alturas de anclaje, cuánto sobresale
+// (bulto) y el grosor del propio tubo. Vive en el plano X-Y (Z=0), que es
+// justo el ángulo 0 de la revolución del cuerpo -el "costado" del vaso-,
+// así que queda pegada a la pared sin ningún cálculo extra de rotación.
+function construirAsa(asa) {
+	const { radioPared, alturaInferior, alturaSuperior, bulto, grosor } = asa;
+	const alturaMedia = (alturaInferior + alturaSuperior) / 2;
+	const salida = bulto * 0.55;
+	const control = (alturaSuperior - alturaInferior) * 0.18;
+	const curva = new THREE.CatmullRomCurve3([
+		new THREE.Vector3(radioPared, alturaInferior, 0),
+		new THREE.Vector3(radioPared + salida, alturaInferior + control, 0),
+		new THREE.Vector3(radioPared + bulto, alturaMedia, 0),
+		new THREE.Vector3(radioPared + salida, alturaSuperior - control, 0),
+		new THREE.Vector3(radioPared, alturaSuperior, 0),
+	]);
+	return new THREE.TubeGeometry(curva, 32, grosor / 2, 12, false);
+}
+
+// Shader del vidrio: no busca ser vidrio realista (transmisión/refracción
+// física), busca sentirse de juguete -relleno plano casi blanco que se
+// oscurece un poco hacia el borde (efecto fresnel) y deja ver el color del
+// líquido de adentro a través de la transparencia. Esto reemplaza tanto el
+// "contorno" de un mesh extra como el material de vidrio realista: el
+// shader resuelve los dos a la vez.
+function crearMaterialVidrioFresnel({ colorBase, colorBorde, opacidadBase, opacidadBorde, potenciaFresnel, side = THREE.DoubleSide }) {
+	return new THREE.ShaderMaterial({
+		uniforms: {
+			colorBase: { value: new THREE.Color(colorBase) },
+			colorBorde: { value: new THREE.Color(colorBorde) },
+			opacidadBase: { value: opacidadBase },
+			opacidadBorde: { value: opacidadBorde },
+			potenciaFresnel: { value: potenciaFresnel },
+		},
+		vertexShader: `
+			varying vec3 vNormalV;
+			varying vec3 vViewPosition;
+			void main() {
+				vNormalV = normalize(normalMatrix * normal);
+				vec4 mvPosition = modelViewMatrix * vec4(position, 1.0);
+				vViewPosition = -mvPosition.xyz;
+				gl_Position = projectionMatrix * mvPosition;
+			}
+		`,
+		fragmentShader: `
+			uniform vec3 colorBase;
+			uniform vec3 colorBorde;
+			uniform float opacidadBase;
+			uniform float opacidadBorde;
+			uniform float potenciaFresnel;
+			varying vec3 vNormalV;
+			varying vec3 vViewPosition;
+			void main() {
+				vec3 direccionVista = normalize(vViewPosition);
+				float fresnel = pow(1.0 - abs(dot(normalize(vNormalV), direccionVista)), potenciaFresnel);
+				vec3 color = mix(colorBase, colorBorde, fresnel);
+				float alpha = mix(opacidadBase, opacidadBorde, fresnel);
+				gl_FragColor = vec4(color, alpha);
+			}
+		`,
+		transparent: true,
+		depthWrite: false,
+		side,
+	});
+}
+
+// Una banda de líquido: la pared lateral (abrazando la pared INTERIOR real
+// del vaso cuando existe -si no, la exterior, ver radioInteriorEnAltura-
+// con el radio un poco recortado hacia adentro para no atravesar el
+// vidrio) más sus dos tapas planas, para que la superficie del líquido se
+// vea sólida y no como un tubo hueco. Se usa tanto para la mezcla como
+// para cada capa de ingrediente explotada: la forma y el tamaño de cada
+// capa tienen que ser los reales (su propia porción del líquido), nunca
+// una figura genérica (esfera/óvalo) del mismo tamaño para todas.
+function construirBandaLiquido(perfil, yBottom, yTop, segmentos = 14, inset = 0.94) {
+	const puntos = [];
+	for (let i = 0; i <= segmentos; i++) {
+		const y = yBottom + ((yTop - yBottom) * i) / segmentos;
+		const r = radioInteriorEnAltura(perfil, y) * inset;
+		puntos.push(new THREE.Vector2(r, y));
+	}
+	const lateral = new THREE.LatheGeometry(puntos, 48);
+
+	const radioSuperior = radioInteriorEnAltura(perfil, yTop) * inset;
+	const tapaSuperior = new THREE.CircleGeometry(radioSuperior, 48);
+	tapaSuperior.rotateX(-Math.PI / 2);
+	tapaSuperior.translate(0, yTop, 0);
+
+	const radioInferior = radioInteriorEnAltura(perfil, yBottom) * inset;
+	const tapaInferior = new THREE.CircleGeometry(radioInferior, 48);
+	tapaInferior.rotateX(Math.PI / 2);
+	tapaInferior.translate(0, yBottom, 0);
+
+	return [lateral, tapaSuperior, tapaInferior];
+}
+
+// Líquido de "vidrio de color": reusa el mismo shader fresnel del
+// cascarón del vaso (crearMaterialVidrioFresnel) en vez de un
+// MeshBasicMaterial plano -se probó blending "multiply" primero para la
+// mezcla de colores en el traslape, pero en este pipeline no se ve como
+// una mezcla real de colores, se ve plano/feo, así que quedó descartado;
+// el blending normal con opacidad < 1 sí mezcla bien (ver traslape entre
+// capas vecinas en ángulos de cámara donde sí llegan a encimarse)-. El
+// borde (fresnel) sale un poco más claro/menos saturado y más opaco que
+// el centro, como el filo de una lámina de vidrio de color agarrando luz.
+function materialLiquido(color, opacidadBaseInicial) {
+	// Empujón chico de saturación/luminosidad: a opacidad < 1 contra un
+	// fondo claro, el color se percibe más lavado que en la versión 2D
+	// (color plano, sin opacidad) -esto acerca el tono percibido sin
+	// renunciar a la transparencia ya pedida-.
+	const colorVivido = new THREE.Color(color);
+	colorVivido.offsetHSL(0, 0.12, -0.02);
+	const colorBorde = colorVivido.clone().offsetHSL(0, -0.08, 0.12);
+	return crearMaterialVidrioFresnel({
+		colorBase: colorVivido,
+		colorBorde,
+		opacidadBase: opacidadBaseInicial,
+		opacidadBorde: Math.min(1, opacidadBaseInicial * FACTOR_OPACIDAD_BORDE_LIQUIDO),
+		potenciaFresnel: POTENCIA_FRESNEL_LIQUIDO,
+		// FrontSide (no DoubleSide, a diferencia del cascarón del vaso): la
+		// pared lateral de cada capa es un tubo -ver construirBandaLiquido-
+		// y con DoubleSide se dibujan AMBAS caras (la pared cercana a la
+		// cámara y la pared lejana, del otro lado del tubo) una encima de
+		// la otra con blending normal -eso duplica el color semitransparente
+		// sobre sí mismo y lo oscurece/satura de más, alejándolo del hex
+		// real del ingrediente (se nota más en capas grandes/curvas como el
+		// whiskey, que exponen más pared lateral)-. FrontSide pinta solo la
+		// cara que de verdad mira a la cámara, una sola vez.
+		side: THREE.FrontSide,
+	});
+}
+
+// Helper chico: pone las dos opacidades (centro/borde) del shader fresnel
+// de líquido a la vez, siempre con el mismo FACTOR entre ellas sin
+// importar a qué opacidad base se está animando cuadro a cuadro.
+function fijarOpacidadLiquido(material, opacidadBase) {
+	material.uniforms.opacidadBase.value = opacidadBase;
+	material.uniforms.opacidadBorde.value = Math.min(1, opacidadBase * FACTOR_OPACIDAD_BORDE_LIQUIDO);
+}
+
+// Funciones planas (fuera del componente) a propósito: mutan la opacidad
+// de los materiales y la posición de los grupos de capa cuadro a cuadro.
+// Es el patrón estándar de three.js/R3F para animar sin pasar por
+// re-renders de React; vive fuera del cuerpo de useFrame para que el
+// compilador no lo trate como "mutar un valor devuelto por un hook".
+function aplicarProgresoExplosion(grupos, materialesBanda, materialMezcla, progreso, offsetsExplosion) {
+	grupos.forEach((grupo, index) => {
+		if (!grupo) return;
+		grupo.position.y = progreso * (offsetsExplosion[index] ?? 0);
+	});
+	materialesBanda.forEach((material) => {
+		fijarOpacidadLiquido(material, progreso * OPACIDAD_MAXIMA_CAPA);
+	});
+	fijarOpacidadLiquido(materialMezcla, 1 - progreso);
+}
+
+const VasoLiquido3D = ({ perfil, bandas, mixColor, exploded }) => {
+	const tieneGrosorReal = Boolean(perfil.perfilInterior);
+
+	const cascaronDelgadoGeo = useMemo(
+		() => (tieneGrosorReal ? null : construirCascaronVasoDelgado(perfil)),
+		[perfil, tieneGrosorReal],
+	);
+	const cascaronGrosorRealGeo = useMemo(
+		() => (tieneGrosorReal ? construirCascaronGrosorReal(perfil) : null),
+		[perfil, tieneGrosorReal],
+	);
+
+	const asaGeo = useMemo(() => (perfil.asa ? construirAsa(perfil.asa) : null), [perfil]);
+
+	const bandasGeo = useMemo(
+		() => bandas.map((banda) => construirBandaLiquido(perfil, banda.yBottom, banda.yTop)),
+		[perfil, bandas],
+	);
+
+	const mezclaGeo = useMemo(
+		() => construirBandaLiquido(perfil, perfil.liquidBottom, perfil.liquidTop),
+		[perfil],
+	);
+
+	// Materiales como instancias reales de three.js (no elementos JSX): así
+	// se puede mutar su opacidad cuadro a cuadro en useFrame sin pasar por
+	// refs de React ni arrastrar un render de retraso.
+	const materialMezcla = useMemo(() => materialLiquido(mixColor, 1), [mixColor]);
+	const materialesBanda = useMemo(
+		() => bandas.map((banda) => materialLiquido(banda.color, 0)),
+		[bandas],
+	);
+
+	const cascaronMaterialDelgado = useMemo(
+		() =>
+			tieneGrosorReal
+				? null
+				: new THREE.MeshPhysicalMaterial({
+						color: 0xffffff,
+						transparent: true,
+						opacity: 0.22,
+						roughness: 0.05,
+						transmission: 0.85,
+						thickness: 0.3,
+						side: THREE.DoubleSide,
+						depthWrite: false,
+					}),
+		[tieneGrosorReal],
+	);
+	const cascaronMaterialGrosorReal = useMemo(
+		() =>
+			tieneGrosorReal
+				? crearMaterialVidrioFresnel({
+						colorBase: 0xf1f1f1,
+						colorBorde: 0xc9c9c9,
+						opacidadBase: 0.5,
+						opacidadBorde: 0.95,
+						potenciaFresnel: 2.2,
+					})
+				: null,
+		[tieneGrosorReal],
+	);
+
+	// Limpieza: liberar geometrías/materiales al cambiar de vaso/trago o al
+	// desmontar, para no dejar buffers de GPU huérfanos.
+	useEffect(() => {
+		return () => {
+			cascaronDelgadoGeo?.dispose();
+			cascaronGrosorRealGeo?.forEach((g) => g.dispose());
+			asaGeo?.dispose();
+			mezclaGeo.forEach((g) => g.dispose());
+			bandasGeo.forEach((grupo) => grupo.forEach((g) => g.dispose()));
+		};
+	}, [cascaronDelgadoGeo, cascaronGrosorRealGeo, asaGeo, mezclaGeo, bandasGeo]);
+
+	useEffect(() => {
+		return () => {
+			materialMezcla.dispose();
+			materialesBanda.forEach((m) => m.dispose());
+			cascaronMaterialDelgado?.dispose();
+			cascaronMaterialGrosorReal?.dispose();
+		};
+	}, [materialMezcla, materialesBanda, cascaronMaterialDelgado, cascaronMaterialGrosorReal]);
+
+	const progresoRef = useRef(0);
+	const gruposBandaRef = useRef([]);
+
+	useFrame(({ size }, delta) => {
+		const objetivo = exploded ? 1 : 0;
+		const siguiente = THREE.MathUtils.damp(progresoRef.current, objetivo, VELOCIDAD_ANIMACION, delta);
+		progresoRef.current = siguiente;
+		const { offsets } = calcularExplosion(perfil, bandas, size.height);
+		aplicarProgresoExplosion(gruposBandaRef.current, materialesBanda, materialMezcla, siguiente, offsets);
+	});
+
+	return (
+		<group>
+			{/* Cascarón del vaso: con grosor real + shader fresnel donde ya se
+			    extrajo el perfil interior real (ver perfilesVasos3d.js); si no,
+			    el cascarón delgado de siempre (vidrio PBR simple). */}
+			{tieneGrosorReal ? (
+				<group>
+					<mesh geometry={cascaronGrosorRealGeo[0]} material={cascaronMaterialGrosorReal} />
+					<mesh geometry={cascaronGrosorRealGeo[1]} material={cascaronMaterialGrosorReal} />
+					<mesh geometry={cascaronGrosorRealGeo[2]} material={cascaronMaterialGrosorReal} />
+				</group>
+			) : (
+				<mesh geometry={cascaronDelgadoGeo} material={cascaronMaterialDelgado} />
+			)}
+
+			{/* Asa: solo en los vasos que la traen (ver perfilesVasos3d.js), con
+			    el mismo material/vidrio del cascarón para que se sienta parte
+			    del mismo objeto y no una pieza pegada aparte. */}
+			{asaGeo && (
+				<mesh geometry={asaGeo} material={tieneGrosorReal ? cascaronMaterialGrosorReal : cascaronMaterialDelgado} />
+			)}
+
+			{/* Cuerpo mezclado: un solo color (mix_color), visible por defecto y
+			    que se desvanece al explotar. */}
+			<group>
+				<mesh geometry={mezclaGeo[0]} material={materialMezcla} />
+				<mesh geometry={mezclaGeo[1]} material={materialMezcla} />
+				<mesh geometry={mezclaGeo[2]} material={materialMezcla} />
+			</group>
+
+			{/* Capas por ingrediente: invisibles mientras está mezclado, se
+			    separan (en orden invertido) y aparecen al explotar, cada una
+			    con su forma y tamaño reales. */}
+			{bandas.map((banda, index) => (
+				<group
+					key={banda.key}
+					ref={(grupo) => {
+						gruposBandaRef.current[index] = grupo;
+					}}
+				>
+					<mesh geometry={bandasGeo[index][0]} material={materialesBanda[index]} />
+					<mesh geometry={bandasGeo[index][1]} material={materialesBanda[index]} />
+					<mesh geometry={bandasGeo[index][2]} material={materialesBanda[index]} />
+				</group>
+			))}
+		</group>
+	);
+};
+
+export default VasoLiquido3D;

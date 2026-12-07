@@ -1,5 +1,6 @@
 import glassware from "./glassware";
 import licours from "./licours";
+import { contenidoPendienteTrago } from "./tragoPlaceholder";
 
 let vaso = ["double old fashioned",
 	"coupe - coupette - champagne",
@@ -41,6 +42,7 @@ const drinks = {
 			calories: 183,
 			alcVol: 21.57,
 		},
+		...contenidoPendienteTrago(),
 		mix_color: "#D55633",
 	},
 	"last word": {
@@ -64,6 +66,7 @@ const drinks = {
 			calories: 185,
 			alcVol: 21.88,
 		},
+		...contenidoPendienteTrago(),
 		mix_color: "#D1CAAA",
 	},
 	"naked & famous": {
@@ -86,6 +89,7 @@ const drinks = {
 			calories: 179,
 			alcVol: 17.65,
 		},
+		...contenidoPendienteTrago(),
 		mix_color: "#FE4D02",
 	},
 	"daiquiri": {
@@ -108,6 +112,7 @@ const drinks = {
 			calories: 139,
 			alcVol: 17.84,
 		},
+		...contenidoPendienteTrago(),
 		mix_color: "#E2DDD2",
 	},
 	"penicillin": {
@@ -132,6 +137,7 @@ const drinks = {
 			calories: 220,
 			alcVol: 17.91,
 		},
+		...contenidoPendienteTrago(),
 		mix_color: "#B6A269",
 	},
 	"margarita en las rocas": {
@@ -155,6 +161,7 @@ const drinks = {
 			calories: 167,
 			alcVol: 20.9,
 		},
+		...contenidoPendienteTrago(),
 		mix_color: "#C8C0AA",
 	},
 	"south side rickey": {
@@ -176,6 +183,7 @@ const drinks = {
 		],
 		unity: "ml",
 		infoAli: null,
+		...contenidoPendienteTrago(),
 		mix_color: "#E8E2C3",
 	},
 	"mezcal margarita": {
@@ -199,6 +207,7 @@ const drinks = {
 			calories: 163,
 			alcVol: 21.59,
 		},
+		...contenidoPendienteTrago(),
 		mix_color: "#DDDCC8",
 	},
 	"sabot": {
@@ -223,6 +232,7 @@ const drinks = {
 			calories: 209,
 			alcVol: 16.17,
 		},
+		...contenidoPendienteTrago(),
 		mix_color: "#CFC9B9",
 	},
 	"left bank martini": {
@@ -245,6 +255,7 @@ const drinks = {
 			calories: 190,
 			alcVol: 24.93,
 		},
+		...contenidoPendienteTrago(),
 		mix_color: "#D5CAB8",
 	},
 	"new york minute": {
@@ -267,6 +278,7 @@ const drinks = {
 			calories: 201,
 			alcVol: 24.74,
 		},
+		...contenidoPendienteTrago(),
 		mix_color: "#C73A02",
 	},
 	"brooklyn": {
@@ -291,6 +303,7 @@ const drinks = {
 			calories: 199,
 			alcVol: 24.71,
 		},
+		...contenidoPendienteTrago(),
 		mix_color: "#890B08",
 	},
 	"dam it jimmy": {
@@ -314,6 +327,7 @@ const drinks = {
 			calories: 175,
 			alcVol: 19.81,
 		},
+		...contenidoPendienteTrago(),
 		mix_color: "#D1C4A6",
 	},
 	"maduraised old fashioned godfather": {
@@ -338,6 +352,7 @@ const drinks = {
 			calories: 180,
 			alcVol: 28.52,
 		},
+		...contenidoPendienteTrago(),
 		mix_color: "#CB7802",
 	},
 	"the dante": {
@@ -361,6 +376,7 @@ const drinks = {
 			calories: 186,
 			alcVol: 20.67,
 		},
+		...contenidoPendienteTrago(),
 		mix_color: "#AAAA81",
 	},
 	"mezcal dante": {
@@ -385,6 +401,7 @@ const drinks = {
 			calories: null,
 			alcVol: 21.42,
 		},
+		...contenidoPendienteTrago(),
 		mix_color: "#C3BD8C",
 	},
 	"martini de un trago": {
@@ -406,6 +423,7 @@ const drinks = {
 			calories: 91,
 			alcVol: 24.34,
 		},
+		...contenidoPendienteTrago(),
 		mix_color: "#BFB9BF",
 	},
 	"daiquiri No.1": {
@@ -427,6 +445,7 @@ const drinks = {
 			calories: 139,
 			alcVol: 17.84,
 		},
+		...contenidoPendienteTrago(),
 		mix_color: "#E9E0C3",
 	},
 };

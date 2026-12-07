@@ -1,9 +1,11 @@
-import React, { useState, useEffect, useRef } from "react";
+import React, { useState, useEffect, useRef, useCallback } from "react";
 import { useLanguage } from "../context/LanguageContext";
 import { useView } from "../context/ViewContext";
 import { useTheme } from "../context/ThemeContext";
 import { useUI } from "../context/UIContext";
 import { useGlassFilter } from "../context/GlassFilterContext";
+import { useRandomDrink } from "../../hooks/useRandomDrink";
+import { useAbrirTrago } from "../../hooks/useAbrirTrago";
 
 import "../../styles/general/CoNav.scss";
 import colores from "../../utils/colorTheme";
@@ -17,17 +19,19 @@ import icon_list from "../../assets/icons/list.svg";
 import icon_card from "../../assets/icons/card.svg";
 import icon_grid from "../../assets/icons/grid.svg";
 import icon_filtros from "../../assets/icons/filtros.svg";
+import icon_favorito from "../../assets/icons/favorito.svg";
 import { useLocation } from "react-router-dom";
 
 const idiomas = [
 	{ name: "español", value: "es" },
 	{ name: "english", value: "en" },
 	{ name: "日本語", value: "ja" },
+	{ name: "русский", value: "ru" },
 ];
 
 const CoDropMenu = ({ list, action, closeMenu }) => {
 	const { setLanguage } = useLanguage();
-	const { accentColor, setAccentColor } = useTheme();
+	const { accentColor, setAccentColor, modoOscuro, toggleModoOscuro } = useTheme();
 	const { t } = useLanguage();
 
 	switch (action) {
@@ -53,6 +57,18 @@ const CoDropMenu = ({ list, action, closeMenu }) => {
 							></div>
 						))}
 					</div>
+					<hr />
+					<button
+						type="button"
+						className={`drop-menu-modo-oscuro${modoOscuro ? " drop-menu-modo-oscuro--activo" : ""}`}
+						onClick={(e) => {
+							e.stopPropagation();
+							toggleModoOscuro();
+						}}
+						aria-pressed={modoOscuro}
+					>
+						{t(modoOscuro ? "personalizacion__modo-claro" : "personalizacion__modo-oscuro")}
+					</button>
 					<hr />
 					<div
 						className="drop-menu-selected-color"
@@ -108,7 +124,7 @@ const CoDropMenu = ({ list, action, closeMenu }) => {
 	}
 };
 
-const CoNavLink = ({ name, path, icon, list, action }) => {
+const CoNavLink = ({ name, path, icon, list, action, onAction, activo }) => {
 	const [isOpen, setIsOpen] = useState(false);
 	const containerRef = useRef(null);
 	const { view, setView } = useView();
@@ -132,7 +148,7 @@ const CoNavLink = ({ name, path, icon, list, action }) => {
 
 	return (
 		<div
-			className="nav-link-container"
+			className={`nav-link-container${activo ? " nav-link-container--activo" : ""}`}
 			ref={containerRef}
 			style={{ position: "relative" }}
 		>
@@ -154,6 +170,8 @@ const CoNavLink = ({ name, path, icon, list, action }) => {
 						setView(nextView);
 					} else if (action === "toggleSidebar") {
 						toggleSidebar();
+					} else if (onAction) {
+						onAction();
 					}
 
 					if (list) {
@@ -184,13 +202,35 @@ const CoNavLink = ({ name, path, icon, list, action }) => {
 const CoInput = ({ placeholder }) => {
 
 	const { searchQuery, setSearchQuery } = useGlassFilter();
-	
+
+	// searchQuery viene de la URL (ver GlassFilterProvider: cada tecla
+	// dispara un navigate({replace:true}) para guardar ?q=... ahí). Un
+	// input 100% controlado por ese valor pierde texto cuando llegan
+	// varios caracteres de golpe -autocompletado del teclado, pegar,
+	// dictado por voz, o simplemente escribir rápido en un celular-: cada
+	// 'onChange' arma la URL nueva a partir de un 'location.search' que
+	// todavía no se actualizó (closure stale mientras el router procesa
+	// la navegación anterior), así que una tanda rápida de cambios puede
+	// pisarse entre sí y terminar guardando solo el último caracter.
+	// Estado local: lo que se ve en el campo se actualiza en el momento,
+	// directo del DOM, sin pasar por ese viaje de ida y vuelta por la URL.
+	const [valor, setValor] = useState(searchQuery);
+
+	// Si la búsqueda cambia desde AFUERA de este campo (atrás/adelante del
+	// navegador, se limpia desde otro lado, etc.) sí hay que reflejarlo.
+	useEffect(() => {
+		setValor(searchQuery);
+	}, [searchQuery]);
+
 	return (
 		<div className="navbar-browse-input">
 			<input
 				type="text"
-				value={searchQuery}
-				onChange={(e) => setSearchQuery(e.target.value)}
+				value={valor}
+				onChange={(e) => {
+					setValor(e.target.value);
+					setSearchQuery(e.target.value);
+				}}
 				placeholder={placeholder}
 			/>
 			<img src={icon_buscar} alt={placeholder} />
@@ -203,8 +243,24 @@ const CoNav = () => {
 	const { view } = useView();
 	const location = useLocation();
 	const { isNavVisible, viewport } = useUI();
-	const isHome = location.pathname.startsWith("/home");
-	const {totalFilters } = useGlassFilter();
+	// Solo true para las rutas del catálogo (lista/tarjetas/cuadrícula): la
+	// barra de búsqueda/filtros/vista no aplica en la página de detalle de un
+	// trago (/home/:lang/trago/:slug).
+	const isHome = /^\/home\/[^/]+\/(lista|tarjetas|cuadricula)(\/|$)/.test(
+		location.pathname,
+	);
+	const { totalFilters, soloFavoritos, toggleSoloFavoritos } = useGlassFilter();
+
+	// Botón "aleatorio": antes esta entrada no tenía ni 'action' ni 'list',
+	// así que el click de CoNavLink no entraba en ninguna rama y no hacía
+	// absolutamente nada. Abre un trago al azar igual que una card del
+	// catálogo (modal con URL propia, ver useAbrirTrago).
+	const obtenerAleatorio = useRandomDrink();
+	const abrirTrago = useAbrirTrago();
+	const alAzar = useCallback(() => {
+		const drink = obtenerAleatorio();
+		if (drink) abrirTrago(drink);
+	}, [obtenerAleatorio, abrirTrago]);
 
 	// 2. DESPUÉS definimos los links que usan ese array
 	const navHeadLinks = [
@@ -220,7 +276,13 @@ const CoNav = () => {
 			icon: icon_lenguaje,
 			action: "language",
 		},
-		{ name: t("navbar-head-links__aleatorio"), icon: icon_random },
+		{ name: t("navbar-head-links__aleatorio"), icon: icon_random, onAction: alAzar },
+		{
+			name: t("navbar-head-links__favoritos"),
+			icon: icon_favorito,
+			onAction: toggleSoloFavoritos,
+			activo: soloFavoritos,
+		},
 	];
 
 	// SUSTITUYE las líneas de splice y setView por esto:
@@ -267,6 +329,8 @@ const CoNav = () => {
 							icon={link.icon}
 							list={link.list}
 							action={link.action}
+							onAction={link.onAction}
+							activo={link.activo}
 						/>
 					))}
 				</div>

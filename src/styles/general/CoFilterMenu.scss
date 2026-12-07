@@ -120,3 +120,32 @@
         }
     }
 }
+
+.sidebar-favoritos-toggle {
+    @include fnFlex(row, flex-start, center, 1rem);
+    width: 100%;
+    background-color: transparent;
+    border: $negro 0.2rem solid;
+    border-radius: 1rem;
+    padding: 1.2rem 1.5rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    img {
+        width: 1.8rem;
+    }
+    span {
+        @include fnFont(1.6rem, 600, normal, normal, $negro);
+    }
+
+    &:hover {
+        border-color: $rojo;
+    }
+
+    &--activo {
+        background-color: $rojo;
+        border-color: $rojo;
+        span {
+            color: #fff;
+        }
+    }
+}
