@@ -3,7 +3,7 @@ import { useFrame } from "@react-three/fiber";
 import * as THREE from "three";
 
 import { radioInteriorEnAltura } from "../../../utils/vasos3d/perfilesVasos3d";
-import { calcularExplosion, VELOCIDAD_ANIMACION } from "../../../utils/vasos3d/animacionExplosion";
+import { calcularExplosion, DELTA_MAXIMO_ANIMACION, TOLERANCIA_ASENTADO, VELOCIDAD_ANIMACION } from "../../../utils/vasos3d/animacionExplosion";
 
 // Opacidad máxima de cada capa ya explotada: menor que 1 a propósito, para
 // que se sienta de vidrio/líquido translúcido (se alcanza a ver el vaso y
@@ -304,12 +304,29 @@ const VasoLiquido3D = ({ perfil, bandas, mixColor, exploded }) => {
 	const progresoRef = useRef(0);
 	const gruposBandaRef = useRef([]);
 
-	useFrame(({ size }, delta) => {
+	useFrame(({ size, invalidate }, delta) => {
 		const objetivo = exploded ? 1 : 0;
-		const siguiente = THREE.MathUtils.damp(progresoRef.current, objetivo, VELOCIDAD_ANIMACION, delta);
+		// Ver DELTA_MAXIMO_ANIMACION en animacionExplosion.js: con
+		// frameloop="demand" el delta del primer cuadro tras estar quieto
+		// puede ser enorme (todo el tiempo real idle), y sin este límite el
+		// damp saltaría casi entero al objetivo de golpe en vez de animar.
+		const siguiente = THREE.MathUtils.damp(
+			progresoRef.current,
+			objetivo,
+			VELOCIDAD_ANIMACION,
+			Math.min(delta, DELTA_MAXIMO_ANIMACION),
+		);
 		progresoRef.current = siguiente;
 		const { offsets } = calcularExplosion(perfil, bandas, size.height);
 		aplicarProgresoExplosion(gruposBandaRef.current, materialesBanda, materialMezcla, siguiente, offsets);
+
+		// Con frameloop="demand" (ver CoTragoViewer3D) este useFrame también
+		// tiene que seguir pidiendo renders mientras su propio progreso
+		// (independiente del de la cámara, ver el comentario de
+		// VELOCIDAD_ANIMACION en animacionExplosion.js) no haya convergido.
+		if (Math.abs(siguiente - objetivo) > TOLERANCIA_ASENTADO) {
+			invalidate();
+		}
 	});
 
 	return (

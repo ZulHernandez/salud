@@ -23,6 +23,27 @@ export const VELOCIDAD_ANIMACION = 6;
 // exactamente al borde, más alto = más aire).
 export const MARGEN_ENCUADRE = 1.18;
 
+// Umbral para decidir cuándo la animación mezcla <-> explosión ya
+// "se asentó" (el damp nunca llega exactamente al objetivo, solo se le
+// acerca cada vez más). Mientras |progreso - objetivo| sea mayor a esto,
+// el cuadro sigue cambiando algo visible y conviene seguir pidiendo
+// renders (frameloop="demand" en el <Canvas>); una vez por debajo, ya no
+// hay nada que el ojo note y el visor puede quedarse quieto hasta el
+// próximo evento (puntero, cambio de exploded, etc.).
+export const TOLERANCIA_ASENTADO = 1e-3;
+
+// Con frameloop="demand" el Canvas puede quedarse quieto (sin renderizar)
+// un buen rato -ese es justo el punto-, así que cuando por fin se pide un
+// cuadro nuevo (el usuario interactúa), el `delta` que ese cuadro recibe
+// no es "un cuadro a 60fps" sino "todo el tiempo real que estuvo quieto".
+// THREE.MathUtils.damp es dependiente del tiempo transcurrido, no del
+// número de cuadros, así que con ese delta gigante salta casi entero al
+// objetivo en un solo cuadro -se ve como un corte seco en vez de una
+// animación-. Se limita el delta que entra a cada damp() a, como mucho,
+// "un cuadro lento" para que la animación arranque siempre suave, cuadro
+// a cuadro, sin importar cuánto tiempo real pasó quieta antes.
+export const DELTA_MAXIMO_ANIMACION = 1 / 30;
+
 // Separación mínima, en PÍXELES de pantalla (no en unidades del perfil),
 // que debe quedar entre dos capas vecinas ya explotadas -un piso, no un
 // tamaño fijo-. El reparto real es tipo "space-between": las capas se

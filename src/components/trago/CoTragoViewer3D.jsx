@@ -6,7 +6,7 @@ import * as THREE from "three";
 import { useLiquidBands3D } from "../../hooks/useLiquidBands3D";
 import { useLanguage } from "../context/LanguageContext";
 import VasoLiquido3D from "./three/VasoLiquido3D";
-import { calcularExplosion, MARGEN_ENCUADRE, VELOCIDAD_ANIMACION } from "../../utils/vasos3d/animacionExplosion";
+import { calcularExplosion, DELTA_MAXIMO_ANIMACION, MARGEN_ENCUADRE, TOLERANCIA_ASENTADO, VELOCIDAD_ANIMACION } from "../../utils/vasos3d/animacionExplosion";
 import { obtenerRadioMaximo } from "../../utils/vasos3d/perfilesVasos3d";
 
 // Proporciones FIJAS del ángulo 3/4 de la cámara. En una cámara
@@ -41,16 +41,21 @@ function estimarAlturaMaximaPosible(perfil, bandas) {
 // cada cuadro -patrón estándar en este archivo para animar sin pasar por
 // refs de React dentro de useFrame, ver VasoLiquido3D-.
 function actualizarCamara(camera, controles, encuadreBase, estado, delta, miraYActual, zoomObjetivo) {
+	// Ver DELTA_MAXIMO_ANIMACION: evita que un cuadro que llega después de
+	// un buen rato quieto (frameloop="demand") haga saltar de golpe el
+	// reseteo del ángulo en vez de animarlo.
+	const deltaAnimacion = Math.min(delta, DELTA_MAXIMO_ANIMACION);
+
 	if (Math.abs(camera.zoom - zoomObjetivo) > 1e-4) {
 		camera.zoom = zoomObjetivo;
 		camera.updateProjectionMatrix();
 	}
 
 	if (estado.resetting) {
-		camera.position.x = THREE.MathUtils.damp(camera.position.x, encuadreBase.offsetX, 4, delta);
-		camera.position.z = THREE.MathUtils.damp(camera.position.z, encuadreBase.offsetZ, 4, delta);
-		controles.target.x = THREE.MathUtils.damp(controles.target.x, 0, 4, delta);
-		controles.target.z = THREE.MathUtils.damp(controles.target.z, 0, 4, delta);
+		camera.position.x = THREE.MathUtils.damp(camera.position.x, encuadreBase.offsetX, 4, deltaAnimacion);
+		camera.position.z = THREE.MathUtils.damp(camera.position.z, encuadreBase.offsetZ, 4, deltaAnimacion);
+		controles.target.x = THREE.MathUtils.damp(controles.target.x, 0, 4, deltaAnimacion);
+		controles.target.z = THREE.MathUtils.damp(controles.target.z, 0, 4, deltaAnimacion);
 
 		if (
 			Math.abs(camera.position.x - encuadreBase.offsetX) < 0.01 &&
@@ -72,6 +77,17 @@ function actualizarCamara(camera, controles, encuadreBase, estado, delta, miraYA
 	controles.update();
 }
 
+// Guarda la función invalidate de este cuadro en el objeto plano
+// compartido (ya des-referenciado de su ref, nunca el prop/ref en sí -ver
+// el comentario de actualizarCamara más arriba sobre por qué este archivo
+// muta siempre objetos planos ya desreferenciados y no el ref/prop
+// directamente-), para que el código DE AFUERA del Canvas (los handlers
+// de puntero, que no pueden usar el hook useFrame) pueda despertar el
+// render loop cuando frameloop="demand" lo haya dejado dormido.
+function guardarInvalidate(estado, invalidate) {
+	estado.invalidate = invalidate;
+}
+
 // Vive DENTRO del <Canvas>: cada cuadro
 //  1) anima el progreso mezcla <-> explosión (mismo damp, misma velocidad
 //     y el mismo delta de cuadro que usa VasoLiquido3D, así quedan
@@ -91,12 +107,19 @@ function actualizarCamara(camera, controles, encuadreBase, estado, delta, miraYA
 function ActualizadorCamara({ perfil, bandas, exploded, controlsRef, encuadreBase, estadoPuntero, radioMaximoPerfil }) {
 	const progresoRef = useRef(0);
 
-	useFrame(({ camera, size }, delta) => {
+	useFrame(({ camera, size, invalidate }, delta) => {
 		const controles = controlsRef.current;
 		if (!camera.isOrthographicCamera || !controles) return;
 
+		guardarInvalidate(estadoPuntero.current, invalidate);
+
 		const objetivo = exploded ? 1 : 0;
-		progresoRef.current = THREE.MathUtils.damp(progresoRef.current, objetivo, VELOCIDAD_ANIMACION, delta);
+		progresoRef.current = THREE.MathUtils.damp(
+			progresoRef.current,
+			objetivo,
+			VELOCIDAD_ANIMACION,
+			Math.min(delta, DELTA_MAXIMO_ANIMACION),
+		);
 		const progreso = progresoRef.current;
 
 		const { alturaEncuadreExplotado } = calcularExplosion(perfil, bandas, size.height);
@@ -116,6 +139,18 @@ function ActualizadorCamara({ perfil, bandas, exploded, controlsRef, encuadreBas
 		const zoomObjetivo = Math.min(zoomDesdeAlto, zoomDesdeAncho);
 
 		actualizarCamara(camera, controles, encuadreBase, estadoPuntero.current, delta, miraYActual, zoomObjetivo);
+
+		// frameloop="demand": mientras la mezcla <-> explosión siga
+		// convergiendo, o la cámara siga volviendo al 3/4 de siempre tras
+		// soltar el arrastre, hay algo visible cambiando cuadro a cuadro y
+		// hay que seguir pidiendo renders. Una vez asentado (ver
+		// TOLERANCIA_ASENTADO), se deja de invalidar y el visor queda
+		// quieto -sin gastar GPU- hasta el próximo evento real.
+		const siguenAnimando =
+			Math.abs(progreso - objetivo) > TOLERANCIA_ASENTADO || estadoPuntero.current.resetting;
+		if (siguenAnimando) {
+			invalidate();
+		}
 	});
 
 	return null;
@@ -149,18 +184,35 @@ const CoTragoViewer3D = ({ drink }) => {
 	// disparar un re-render de React, por eso viven en un ref.
 	const estadoPuntero = useRef({ down: false, saliendoConArrastre: false, resetting: false });
 
+	// Si el trago cambiara sin que este componente se desmonte (hoy no pasa
+	// -no hay navegación directa de un detalle a otro, solo detalle <-> lista,
+	// ver RoTragoPagina/RoTragoModal-, pero mejor cubrirlo: perfil/bandas
+	// cambiarían como props de VasoLiquido3D/ActualizadorCamara, nunca como
+	// atributos de un objeto three.js, así que tampoco dispararían la
+	// invalidación automática de r3f), hay que despertar el render loop a
+	// mano para que el encuadre/líquido del trago nuevo se vea.
+	useEffect(() => {
+		estadoPuntero.current.invalidate?.();
+	}, [drink]);
+
 	useEffect(() => {
 		const alSoltar = () => {
 			estadoPuntero.current.down = false;
 			if (estadoPuntero.current.saliendoConArrastre) {
 				estadoPuntero.current.saliendoConArrastre = false;
 				estadoPuntero.current.resetting = true;
+				estadoPuntero.current.invalidate?.();
 			}
 		};
 		window.addEventListener("pointerup", alSoltar);
 		return () => window.removeEventListener("pointerup", alSoltar);
 	}, []);
 
+	// Estos handlers viven FUERA del <Canvas> (eventos nativos de React
+	// sobre el elemento, no de r3f), así que con frameloop="demand" no
+	// disparan una invalidación automática: hay que despertar el render
+	// loop a mano cada vez que cambian una bandera que ActualizadorCamara
+	// necesita leer en el próximo cuadro.
 	const alEntrarPuntero = () => {
 		estadoPuntero.current.resetting = false;
 		estadoPuntero.current.saliendoConArrastre = false;
@@ -170,6 +222,7 @@ const CoTragoViewer3D = ({ drink }) => {
 			estadoPuntero.current.saliendoConArrastre = true;
 		} else {
 			estadoPuntero.current.resetting = true;
+			estadoPuntero.current.invalidate?.();
 		}
 	};
 	const alPresionarPuntero = () => {
@@ -182,6 +235,7 @@ const CoTragoViewer3D = ({ drink }) => {
 			<div className="detalle-viewer-3d-lienzo">
 				<Canvas
 					orthographic
+					frameloop="demand"
 					camera={{ position: posicionInicial, near: 0.1, far: encuadreBase.lejano, zoom: 1 }}
 					onPointerEnter={alEntrarPuntero}
 					onPointerLeave={alSalirPuntero}
@@ -205,6 +259,7 @@ const CoTragoViewer3D = ({ drink }) => {
 						enableZoom={false}
 						minPolarAngle={Math.PI * 0.15}
 						maxPolarAngle={Math.PI * 0.85}
+						onChange={() => estadoPuntero.current.invalidate?.()}
 					/>
 					<ActualizadorCamara
 						perfil={perfil}
@@ -221,7 +276,18 @@ const CoTragoViewer3D = ({ drink }) => {
 			<button
 				type="button"
 				className={`detalle-viewer-3d-explotar${exploded ? " activo" : ""}`}
-				onClick={() => setExploded((valor) => !valor)}
+				onClick={() => {
+					// El toggle en sí (exploded) no está escrito como atributo de
+					// un elemento three.js dentro del <Canvas> -VasoLiquido3D y
+					// ActualizadorCamara solo lo leen por closure dentro de su
+					// useFrame-, así que su cambio NO dispara la invalidación
+					// automática de r3f (esa solo ve commits sobre props de
+					// objetos three.js). Con frameloop="demand" hay que
+					// despertar el render loop a mano para que la animación
+					// mezcla <-> explosión arranque.
+					setExploded((valor) => !valor);
+					estadoPuntero.current.invalidate?.();
+				}}
 				aria-pressed={exploded}
 			>
 				{t(exploded ? "trago-detalle__ver-mezclado" : "trago-detalle__ver-capas")}
