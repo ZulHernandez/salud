@@ -31,7 +31,7 @@ const idiomas = [
 
 const CoDropMenu = ({ list, action, closeMenu }) => {
 	const { setLanguage } = useLanguage();
-	const { accentColor, setAccentColor, modoOscuro, toggleModoOscuro } = useTheme();
+	const { accentColor, setAccentColor } = useTheme();
 	const { t } = useLanguage();
 
 	switch (action) {
@@ -57,18 +57,6 @@ const CoDropMenu = ({ list, action, closeMenu }) => {
 							></div>
 						))}
 					</div>
-					<hr />
-					<button
-						type="button"
-						className={`drop-menu-modo-oscuro${modoOscuro ? " drop-menu-modo-oscuro--activo" : ""}`}
-						onClick={(e) => {
-							e.stopPropagation();
-							toggleModoOscuro();
-						}}
-						aria-pressed={modoOscuro}
-					>
-						{t(modoOscuro ? "personalizacion__modo-claro" : "personalizacion__modo-oscuro")}
-					</button>
 					<hr />
 					<div
 						className="drop-menu-selected-color"
