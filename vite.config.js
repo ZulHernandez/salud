@@ -66,4 +66,26 @@ export default defineConfig({
       },
     },
   },
+  test: {
+    // jsdom: los tests de componentes montan JSX y tocan el DOM
+    // (document, localStorage, IntersectionObserver vía
+    // useSeccionActiva, etc.). "environmentMatchGlobs" -que permitiría
+    // dejar los tests de lógica pura en el entorno "node", más liviano-
+    // no existe en esta versión de vitest (4.1.11); aplicar jsdom a todo
+    // es lo que queda sin pasar a un config de "projects" separado.
+    environment: "jsdom",
+    setupFiles: ["./src/test/setup.js"],
+    // Arrancar jsdom de cero por cada test file (el comportamiento por
+    // default, pensado para aislar mejor entre archivos) es lo que
+    // hacía que la corrida completa tardara varios minutos y terminara
+    // en "Timeout waiting for worker to respond" en esta máquina -no es
+    // una corrida con muchos tests, es un entorno lento para levantar
+    // jsdom una y otra vez-. Reutilizar un solo entorno/worker para todo
+    // es seguro acá porque cada test limpia su propio DOM (ver
+    // afterEach(cleanup) en src/test/setup.js) y ninguno depende de
+    // estado global de otro archivo.
+    isolate: false,
+    pool: "threads",
+    fileParallelism: false,
+  },
 })
