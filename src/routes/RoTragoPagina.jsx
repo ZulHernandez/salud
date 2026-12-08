@@ -17,9 +17,13 @@ const RoTragoPagina = () => {
 	const drink = useDrinkBySlug(slug);
 
 	useEffect(() => {
-		if (drink) document.title = `${t(drink.name)} — ¡Salud!`;
+		// El fallback (al desmontar) usa t() -no un literal en español- para
+		// que la pestaña vuelva al mismo nombre de marca que CoMetaDinamica
+		// deja de "reposo" en el resto del sitio, sea cual sea el idioma
+		// activo.
+		if (drink) document.title = `${t(drink.name)} — ${t("navbar-head-logo__h1")}`;
 		return () => {
-			document.title = "¡Salud!";
+			document.title = t("navbar-head-logo__h1");
 		};
 	}, [drink, t]);
 

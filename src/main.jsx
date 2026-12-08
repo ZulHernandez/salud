@@ -9,6 +9,7 @@ import { LanguageContextProvider } from "./components/context/LanguageProvider.j
 import { ViewContextProvider } from "./components/context/ViewProvider.jsx";
 import { ThemeContextProvider } from "./components/context/ThemeProvider.jsx";
 import { FavoritosContextProvider } from "./components/context/FavoritosProvider.jsx";
+import CoMetaDinamica from "./components/general/CoMetaDinamica.jsx";
 
 import "./styles/index.scss";
 
@@ -26,6 +27,7 @@ root.render(
                         <GlassFilterProvider>
                             <FavoritosContextProvider>
                                 <UIContextProvider>
+                                    <CoMetaDinamica />
                                     <App />
                                 </UIContextProvider>
                             </FavoritosContextProvider>
