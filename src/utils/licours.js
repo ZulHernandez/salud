@@ -1,16 +1,4 @@
 const licours = {
-	"rosso vermouth": {
-		name: "rosso vermouth",
-		color: "#b22222",
-	},
-	"campari": {
-		name: "campari",
-		color: "#ff4500",
-	},
-	"gin": {
-		name: "gin",
-		color: "#e9e9e9",
-	},
 	"agua": {
 		name: "agua",
 		color: "#add8e6",
@@ -154,6 +142,18 @@ const licours = {
 	"vermouth seco": {
 		name: "vermouth seco",
 		color: "#deb887",
+	},
+	"london dry gin": {
+		name: "london dry gin",
+		color: "#efefef",
+	},
+	"campari-style liqueur": {
+		name: "campari-style liqueur",
+		color: "#dd0004",
+	},
+	"vermouth Rosso": {
+		name: "vermouth Rosso",
+		color: "#b80007",
 	},
 };
 

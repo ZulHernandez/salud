@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>¡Salud! — Inventario</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+	<header class="topbar">
+		<h1>¡Salud! <span>inventario del catálogo</span></h1>
+		<div class="topbar-estado" id="estado"></div>
+	</header>
+
+	<nav class="tabs" id="tabs">
+		<button data-tab="tragos" class="activo">Tragos <span id="count-tragos" class="count"></span></button>
+		<button data-tab="vasos">Vasos <span id="count-vasos" class="count"></span></button>
+		<button data-tab="licores">Licores <span id="count-licores" class="count"></span></button>
+		<button data-tab="toppings">Toppings <span id="count-toppings" class="count"></span></button>
+	</nav>
+
+	<main class="contenido">
+		<section class="panel-lista">
+			<div class="panel-lista-header">
+				<input type="search" id="buscador" placeholder="Buscar..." />
+				<button id="btn-nuevo" class="boton boton--primario">+ Nuevo</button>
+			</div>
+			<div id="lista" class="lista"></div>
+		</section>
+
+		<section class="panel-form" id="panel-form">
+			<div class="panel-form-vacio" id="form-vacio">
+				<p>Selecciona un elemento de la lista para editarlo, o crea uno nuevo.</p>
+			</div>
+			<form id="form-licor" class="form" hidden></form>
+			<form id="form-vaso" class="form" hidden></form>
+			<form id="form-topping" class="form" hidden></form>
+			<form id="form-trago" class="form" hidden></form>
+		</section>
+	</main>
+
+	<div id="toast" class="toast" hidden></div>
+
+	<script src="app.js"></script>
+</body>
+</html>

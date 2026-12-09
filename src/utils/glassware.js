@@ -1,114 +1,88 @@
 import absintheFillBlack from "../assets/icons/glassware/fill-black/absinthe-glass.svg";
 import absintheFillWhite from "../assets/icons/glassware/fill-white/absinthe-glass.svg";
 import absintheEmpty from "../assets/icons/glassware/empty/absinthe-glass.svg";
-
 import bostonPintFillBlack from "../assets/icons/glassware/fill-black/boston__pint-glass.svg";
 import bostonPintFillWhite from "../assets/icons/glassware/fill-white/boston__pint-glass.svg";
 import bostonPintEmpty from "../assets/icons/glassware/empty/boston__pint-glass.svg";
-
 import collinsFillBlack from "../assets/icons/glassware/fill-black/collins.svg";
 import collinsFillWhite from "../assets/icons/glassware/fill-white/collins.svg";
 import collinsEmpty from "../assets/icons/glassware/empty/collins.svg";
-
 import copitaSherryFillBlack from "../assets/icons/glassware/fill-black/copita__sherry-glass.svg";
 import copitaSherryFillWhite from "../assets/icons/glassware/fill-white/copita__sherry-glass.svg";
 import copitaSherryEmpty from "../assets/icons/glassware/empty/copita__sherry-glass.svg";
-
 import coupeCoupetteChampagneFillBlack from "../assets/icons/glassware/fill-black/coupe__coupette__champagne-saucer.svg";
 import coupeCoupetteChampagneFillWhite from "../assets/icons/glassware/fill-white/coupe__coupette__champagne-saucer.svg";
 import coupeCoupetteChampagneEmpty from "../assets/icons/glassware/empty/coupe__coupette__champagne-saucer.svg";
-
 import doubleOldFashionedFillBlack from "../assets/icons/glassware/fill-black/double-old-fashioned.svg";
 import doubleOldFashionedFillWhite from "../assets/icons/glassware/fill-white/double-old-fashioned.svg";
 import doubleOldFashionedEmpty from "../assets/icons/glassware/empty/double-old-fashioned.svg";
-
 import fluteFillBlack from "../assets/icons/glassware/fill-black/flute.svg";
 import fluteFillWhite from "../assets/icons/glassware/fill-white/flute.svg";
 import fluteEmpty from "../assets/icons/glassware/empty/flute.svg";
-
 import globetWineFillBlack from "../assets/icons/glassware/fill-black/globet__wine-glass.svg";
 import globetWineFillWhite from "../assets/icons/glassware/fill-white/globet__wine-glass.svg";
 import globetWineEmpty from "../assets/icons/glassware/empty/globet__wine-glass.svg";
-
-import highballHiballFillBlack from "../assets/icons/glassware/fill-black/highball__hi-ball.svg";
-import highballHiballFillWhite from "../assets/icons/glassware/fill-white/highball__hi-ball.svg";
-import highballHiballEmpty from "../assets/icons/glassware/empty/highball__hi-ball.svg";
-
+import highballHiBallFillBlack from "../assets/icons/glassware/fill-black/highball__hi-ball.svg";
+import highballHiBallFillWhite from "../assets/icons/glassware/fill-white/highball__hi-ball.svg";
+import highballHiBallEmpty from "../assets/icons/glassware/empty/highball__hi-ball.svg";
 import hurricaneFillBlack from "../assets/icons/glassware/fill-black/hurricane-glass.svg";
 import hurricaneFillWhite from "../assets/icons/glassware/fill-white/hurricane-glass.svg";
 import hurricaneEmpty from "../assets/icons/glassware/empty/hurricane-glass.svg";
-
 import julepFillBlack from "../assets/icons/glassware/fill-black/julep-cup.svg";
 import julepFillWhite from "../assets/icons/glassware/fill-white/julep-cup.svg";
 import julepEmpty from "../assets/icons/glassware/empty/julep-cup.svg";
-
 import margaritaFillBlack from "../assets/icons/glassware/fill-black/margarita-glass.svg";
 import margaritaFillWhite from "../assets/icons/glassware/fill-white/margarita-glass.svg";
 import margaritaEmpty from "../assets/icons/glassware/empty/margarita-glass.svg";
-
 import martiniFillBlack from "../assets/icons/glassware/fill-black/martini.svg";
 import martiniFillWhite from "../assets/icons/glassware/fill-white/martini.svg";
 import martiniEmpty from "../assets/icons/glassware/empty/martini.svg";
-
 import muleFillBlack from "../assets/icons/glassware/fill-black/mule-mug.svg";
 import muleFillWhite from "../assets/icons/glassware/fill-white/mule-mug.svg";
 import muleEmpty from "../assets/icons/glassware/empty/mule-mug.svg";
-
-import nickAndNoraFillBlack from "../assets/icons/glassware/fill-black/nick-and-nora.svg";
-import nickAndNoraFillWhite from "../assets/icons/glassware/fill-white/nick-and-nora.svg";
-import nickAndNoraEmpty from "../assets/icons/glassware/empty/nick-and-nora.svg";
-
+import nickNoraFillBlack from "../assets/icons/glassware/fill-black/nick-and-nora.svg";
+import nickNoraFillWhite from "../assets/icons/glassware/fill-white/nick-and-nora.svg";
+import nickNoraEmpty from "../assets/icons/glassware/empty/nick-and-nora.svg";
 import oldFashionedFillBlack from "../assets/icons/glassware/fill-black/old-fashioned.svg";
 import oldFashionedFillWhite from "../assets/icons/glassware/fill-white/old-fashioned.svg";
 import oldFashionedEmpty from "../assets/icons/glassware/empty/old-fashioned.svg";
-
 import pocoGrandePinaColadaFillBlack from "../assets/icons/glassware/fill-black/poco-grande__piña-colada-glass.svg";
 import pocoGrandePinaColadaFillWhite from "../assets/icons/glassware/fill-white/poco-grande__piña-colada-glass.svg";
 import pocoGrandePinaColadaEmpty from "../assets/icons/glassware/empty/poco-grande__piña-colada-glass.svg";
-
-import rocksFillBlack from "../assets/icons/glassware/fill-black/rocks.svg";
-import rocksFillWhite from "../assets/icons/glassware/fill-white/rocks.svg";
-import rocksEmpty from "../assets/icons/glassware/empty/rocks.svg";
-
 import shotFillBlack from "../assets/icons/glassware/fill-black/shot-glass.svg";
 import shotFillWhite from "../assets/icons/glassware/fill-white/shot-glass.svg";
 import shotEmpty from "../assets/icons/glassware/empty/shot-glass.svg";
-
 import slingFillBlack from "../assets/icons/glassware/fill-black/sling.svg";
 import slingFillWhite from "../assets/icons/glassware/fill-white/sling.svg";
 import slingEmpty from "../assets/icons/glassware/empty/sling.svg";
-
 import sniferBrandyFillBlack from "../assets/icons/glassware/fill-black/snifer__brandy-ballon.svg";
 import sniferBrandyFillWhite from "../assets/icons/glassware/fill-white/snifer__brandy-ballon.svg";
 import sniferBrandyEmpty from "../assets/icons/glassware/empty/snifer__brandy-ballon.svg";
-
 import sourFillBlack from "../assets/icons/glassware/fill-black/sour-glass.svg";
 import sourFillWhite from "../assets/icons/glassware/fill-white/sour-glass.svg";
 import sourEmpty from "../assets/icons/glassware/empty/sour-glass.svg";
-
 import teaCupFillBlack from "../assets/icons/glassware/fill-black/tea-cup.svg";
 import teaCupFillWhite from "../assets/icons/glassware/fill-white/tea-cup.svg";
 import teaCupEmpty from "../assets/icons/glassware/empty/tea-cup.svg";
-
 import tikiFillBlack from "../assets/icons/glassware/fill-black/tiki-mug.svg";
 import tikiFillWhite from "../assets/icons/glassware/fill-white/tiki-mug.svg";
 import tikiEmpty from "../assets/icons/glassware/empty/tiki-mug.svg";
-
 import toddyFillBlack from "../assets/icons/glassware/fill-black/toddy-glass.svg";
 import toddyFillWhite from "../assets/icons/glassware/fill-white/toddy-glass.svg";
 import toddyEmpty from "../assets/icons/glassware/empty/toddy-glass.svg";
-
-import orange from "../assets/icons/ganish/orange.svg";
-import lemon from "../assets/icons/ganish/lemon.svg";
-import ice from "../assets/icons/ganish/ice.svg";
-import cherries from "../assets/icons/ganish/cherries.svg";
-import ginger from "../assets/icons/ganish/ginger.svg";
-import mint from "../assets/icons/ganish/mint.svg";
-import coffe from "../assets/icons/ganish/coffe.svg";
-import olives_chesse from "../assets/icons/ganish/olivesChesse.svg";
-import almond from "../assets/icons/ganish/almond.svg";
-import basil from "../assets/icons/ganish/basil.svg";
-
+import rocksFillBlack from "../assets/icons/glassware/fill-black/rocks.svg";
+import rocksFillWhite from "../assets/icons/glassware/fill-white/rocks.svg";
+import rocksEmpty from "../assets/icons/glassware/empty/rocks.svg";
+import hielo from "../assets/icons/ganish/ice.svg";
+import limon from "../assets/icons/ganish/lemon.svg";
+import naranja from "../assets/icons/ganish/orange.svg";
+import cerezas from "../assets/icons/ganish/cherries.svg";
+import aceitunasConQueso from "../assets/icons/ganish/olivesChesse.svg";
+import jengibre from "../assets/icons/ganish/ginger.svg";
+import menta from "../assets/icons/ganish/mint.svg";
+import granosDeCafe from "../assets/icons/ganish/coffe.svg";
+import almendra from "../assets/icons/ganish/almond.svg";
+import albahaca from "../assets/icons/ganish/basil.svg";
 
 const glassware = {
 	"absinthe": {
@@ -122,45 +96,45 @@ const glassware = {
 			marginTop: "20px",
 		},
 		ganish: {
-			ice_cube: {
-				name: "ice cube",
-				icon: ice,
+			"ice_cube": {
+				name: "hielo",
+				icon: hielo,
 			},
-			lemon: {
-				name: "lemon",
-				icon: lemon,
+			"lemon": {
+				name: "limón",
+				icon: limon,
 			},
-			orange: {
-				name: "orange",
-				icon: orange,
+			"orange": {
+				name: "naranja",
+				icon: naranja,
 			},
-			cherries: {
-				name: "cherries",
-				icon: cherries,
+			"cherries": {
+				name: "cerezas",
+				icon: cerezas,
 			},
-			olives_chesse: {
-				name: "olives chesse",
-				icon: olives_chesse,
+			"olives_chesse": {
+				name: "aceitunas con queso",
+				icon: aceitunasConQueso,
 			},
-			ginger: {
-				name: "ginger",
-				icon: ginger,
+			"ginger": {
+				name: "jengibre",
+				icon: jengibre,
 			},
-			mint: {
-				name: "mint",
-				icon: mint,
+			"mint": {
+				name: "menta",
+				icon: menta,
 			},
-			coffe_beans: {
-				name: "coffe beans",
-				icon: coffe,
+			"coffe_beans": {
+				name: "granos de café",
+				icon: granosDeCafe,
 			},
-			almond: {
-				name: "almond",
-				icon: almond,
+			"almond": {
+				name: "almendra",
+				icon: almendra,
 			},
-			basil: {
-				name: "basil",
-				icon: basil,
+			"basil": {
+				name: "albahaca",
+				icon: albahaca,
 			},
 		},
 	},
@@ -175,45 +149,45 @@ const glassware = {
 			marginTop: "20px",
 		},
 		ganish: {
-			ice_cube: {
-				name: "ice cube",
-				icon: ice,
+			"ice_cube": {
+				name: "hielo",
+				icon: hielo,
 			},
-			lemon: {
-				name: "lemon",
-				icon: lemon,
+			"lemon": {
+				name: "limón",
+				icon: limon,
 			},
-			orange: {
-				name: "orange",
-				icon: orange,
+			"orange": {
+				name: "naranja",
+				icon: naranja,
 			},
-			cherries: {
-				name: "cherries",
-				icon: cherries,
+			"cherries": {
+				name: "cerezas",
+				icon: cerezas,
 			},
-			ginger: {
-				name: "ginger",
-				icon: ginger,
+			"olives_chesse": {
+				name: "aceitunas con queso",
+				icon: aceitunasConQueso,
 			},
-			olives_chesse: {
-				name: "olives chesse",
-				icon: olives_chesse,
+			"ginger": {
+				name: "jengibre",
+				icon: jengibre,
 			},
-			mint: {
-				name: "mint",
-				icon: mint,
+			"mint": {
+				name: "menta",
+				icon: menta,
 			},
-			coffe_beans: {
-				name: "coffe beans",
-				icon: coffe,
+			"coffe_beans": {
+				name: "granos de café",
+				icon: granosDeCafe,
 			},
-			almond: {
-				name: "almond",
-				icon: almond,
+			"almond": {
+				name: "almendra",
+				icon: almendra,
 			},
-			basil: {
-				name: "basil",
-				icon: basil,
+			"basil": {
+				name: "albahaca",
+				icon: albahaca,
 			},
 		},
 	},
@@ -228,45 +202,45 @@ const glassware = {
 			marginTop: "20px",
 		},
 		ganish: {
-			ice_cube: {
-				name: "ice cube",
-				icon: ice,
+			"ice_cube": {
+				name: "hielo",
+				icon: hielo,
 			},
-			lemon: {
-				name: "lemon",
-				icon: lemon,
+			"lemon": {
+				name: "limón",
+				icon: limon,
 			},
-			orange: {
-				name: "orange",
-				icon: orange,
+			"orange": {
+				name: "naranja",
+				icon: naranja,
 			},
-			cherries: {
-				name: "cherries",
-				icon: cherries,
+			"cherries": {
+				name: "cerezas",
+				icon: cerezas,
 			},
-			olives_chesse: {
-				name: "olives chesse",
-				icon: olives_chesse,
+			"olives_chesse": {
+				name: "aceitunas con queso",
+				icon: aceitunasConQueso,
 			},
-			ginger: {
-				name: "ginger",
-				icon: ginger,
+			"ginger": {
+				name: "jengibre",
+				icon: jengibre,
 			},
-			mint: {
-				name: "mint",
-				icon: mint,
+			"mint": {
+				name: "menta",
+				icon: menta,
 			},
-			coffe_beans: {
-				name: "coffe beans",
-				icon: coffe,
+			"coffe_beans": {
+				name: "granos de café",
+				icon: granosDeCafe,
 			},
-			almond: {
-				name: "almond",
-				icon: almond,
+			"almond": {
+				name: "almendra",
+				icon: almendra,
 			},
-			basil: {
-				name: "basil",
-				icon: basil,
+			"basil": {
+				name: "albahaca",
+				icon: albahaca,
 			},
 		},
 	},
@@ -281,45 +255,45 @@ const glassware = {
 			marginTop: "20px",
 		},
 		ganish: {
-			ice_cube: {
-				name: "ice cube",
-				icon: ice,
+			"ice_cube": {
+				name: "hielo",
+				icon: hielo,
 			},
-			lemon: {
-				name: "lemon",
-				icon: lemon,
+			"lemon": {
+				name: "limón",
+				icon: limon,
 			},
-			orange: {
-				name: "orange",
-				icon: orange,
+			"orange": {
+				name: "naranja",
+				icon: naranja,
 			},
-			cherries: {
-				name: "cherries",
-				icon: cherries,
+			"cherries": {
+				name: "cerezas",
+				icon: cerezas,
 			},
-			olives_chesse: {
-				name: "olives chesse",
-				icon: olives_chesse,
+			"olives_chesse": {
+				name: "aceitunas con queso",
+				icon: aceitunasConQueso,
 			},
-			ginger: {
-				name: "ginger",
-				icon: ginger,
+			"ginger": {
+				name: "jengibre",
+				icon: jengibre,
 			},
-			mint: {
-				name: "mint",
-				icon: mint,
+			"mint": {
+				name: "menta",
+				icon: menta,
 			},
-			coffe_beans: {
-				name: "coffe beans",
-				icon: coffe,
+			"coffe_beans": {
+				name: "granos de café",
+				icon: granosDeCafe,
 			},
-			almond: {
-				name: "almond",
-				icon: almond,
+			"almond": {
+				name: "almendra",
+				icon: almendra,
 			},
-			basil: {
-				name: "basil",
-				icon: basil,
+			"basil": {
+				name: "albahaca",
+				icon: albahaca,
 			},
 		},
 	},
@@ -334,45 +308,45 @@ const glassware = {
 			marginTop: "20px",
 		},
 		ganish: {
-			ice_cube: {
-				name: "ice cube",
-				icon: ice,
+			"ice_cube": {
+				name: "hielo",
+				icon: hielo,
 			},
-			lemon: {
-				name: "lemon",
-				icon: lemon,
+			"lemon": {
+				name: "limón",
+				icon: limon,
 			},
-			orange: {
-				name: "orange",
-				icon: orange,
+			"orange": {
+				name: "naranja",
+				icon: naranja,
 			},
-			cherries: {
-				name: "cherries",
-				icon: cherries,
+			"cherries": {
+				name: "cerezas",
+				icon: cerezas,
 			},
-			olives_chesse: {
-				name: "olives chesse",
-				icon: olives_chesse,
+			"olives_chesse": {
+				name: "aceitunas con queso",
+				icon: aceitunasConQueso,
 			},
-			ginger: {
-				name: "ginger",
-				icon: ginger,
+			"ginger": {
+				name: "jengibre",
+				icon: jengibre,
 			},
-			mint: {
-				name: "mint",
-				icon: mint,
+			"mint": {
+				name: "menta",
+				icon: menta,
 			},
-			coffe_beans: {
-				name: "coffe beans",
-				icon: coffe,
+			"coffe_beans": {
+				name: "granos de café",
+				icon: granosDeCafe,
 			},
-			almond: {
-				name: "almond",
-				icon: almond,
+			"almond": {
+				name: "almendra",
+				icon: almendra,
 			},
-			basil: {
-				name: "basil",
-				icon: basil,
+			"basil": {
+				name: "albahaca",
+				icon: albahaca,
 			},
 		},
 	},
@@ -387,45 +361,45 @@ const glassware = {
 			marginTop: "20px",
 		},
 		ganish: {
-			ice_cube: {
-				name: "ice cube",
-				icon: ice,
+			"ice_cube": {
+				name: "hielo",
+				icon: hielo,
 			},
-			lemon: {
-				name: "lemon",
-				icon: lemon,
+			"lemon": {
+				name: "limón",
+				icon: limon,
 			},
-			orange: {
-				name: "orange",
-				icon: orange,
+			"orange": {
+				name: "naranja",
+				icon: naranja,
 			},
-			cherries: {
-				name: "cherries",
-				icon: cherries,
+			"cherries": {
+				name: "cerezas",
+				icon: cerezas,
 			},
-			olives_chesse: {
-				name: "olives chesse",
-				icon: olives_chesse,
+			"olives_chesse": {
+				name: "aceitunas con queso",
+				icon: aceitunasConQueso,
 			},
-			ginger: {
-				name: "ginger",
-				icon: ginger,
+			"ginger": {
+				name: "jengibre",
+				icon: jengibre,
 			},
-			mint: {
-				name: "mint",
-				icon: mint,
+			"mint": {
+				name: "menta",
+				icon: menta,
 			},
-			coffe_beans: {
-				name: "coffe beans",
-				icon: coffe,
+			"coffe_beans": {
+				name: "granos de café",
+				icon: granosDeCafe,
 			},
-			almond: {
-				name: "almond",
-				icon: almond,
+			"almond": {
+				name: "almendra",
+				icon: almendra,
 			},
-			basil: {
-				name: "basil",
-				icon: basil,
+			"basil": {
+				name: "albahaca",
+				icon: albahaca,
 			},
 		},
 	},
@@ -440,47 +414,46 @@ const glassware = {
 			marginTop: "20px",
 		},
 		ganish: {
-			ice_cube: {
-				name: "ice cube",
-				icon: ice,
+			"ice_cube": {
+				name: "hielo",
+				icon: hielo,
 			},
-			lemon: {
-				name: "lemon",
-				icon: lemon,
+			"lemon": {
+				name: "limón",
+				icon: limon,
 			},
-			orange: {
-				name: "orange",
-				icon: orange,
+			"orange": {
+				name: "naranja",
+				icon: naranja,
 			},
-			cherries: {
-				name: "cherries",
-				icon: cherries,
+			"cherries": {
+				name: "cerezas",
+				icon: cerezas,
 			},
-			olives_chesse: {
-				name: "olives chesse",
-				icon: olives_chesse,
+			"olives_chesse": {
+				name: "aceitunas con queso",
+				icon: aceitunasConQueso,
 			},
-			ginger: {
-				name: "ginger",
-				icon: ginger,
+			"ginger": {
+				name: "jengibre",
+				icon: jengibre,
 			},
-			mint: {
-				name: "mint",
-				icon: mint,
+			"mint": {
+				name: "menta",
+				icon: menta,
 			},
-			coffe_beans: {
-				name: "coffe beans",
-				icon: coffe,
+			"coffe_beans": {
+				name: "granos de café",
+				icon: granosDeCafe,
 			},
-			almond: {
-				name: "almond",
-				icon: almond,
+			"almond": {
+				name: "almendra",
+				icon: almendra,
 			},
-			basil: {
-				name: "basil",
-				icon: basil,
+			"basil": {
+				name: "albahaca",
+				icon: albahaca,
 			},
-
 		},
 	},
 	"globet - wine": {
@@ -494,52 +467,52 @@ const glassware = {
 			marginTop: "20px",
 		},
 		ganish: {
-			ice_cube: {
-				name: "ice cube",
-				icon: ice,
+			"ice_cube": {
+				name: "hielo",
+				icon: hielo,
 			},
-			lemon: {
-				name: "lemon",
-				icon: lemon,
+			"lemon": {
+				name: "limón",
+				icon: limon,
 			},
-			orange: {
-				name: "orange",
-				icon: orange,
+			"orange": {
+				name: "naranja",
+				icon: naranja,
 			},
-			cherries: {
-				name: "cherries",
-				icon: cherries,
+			"cherries": {
+				name: "cerezas",
+				icon: cerezas,
 			},
-			olives_chesse: {
-				name: "olives chesse",
-				icon: olives_chesse,
+			"olives_chesse": {
+				name: "aceitunas con queso",
+				icon: aceitunasConQueso,
 			},
-			ginger: {
-				name: "ginger",
-				icon: ginger,
+			"ginger": {
+				name: "jengibre",
+				icon: jengibre,
 			},
-			mint: {
-				name: "mint",
-				icon: mint,
+			"mint": {
+				name: "menta",
+				icon: menta,
 			},
-			coffe_beans: {
-				name: "coffe beans",
-				icon: coffe,
+			"coffe_beans": {
+				name: "granos de café",
+				icon: granosDeCafe,
 			},
-			almond: {
-				name: "almond",
-				icon: almond,
+			"almond": {
+				name: "almendra",
+				icon: almendra,
 			},
-			basil: {
-				name: "basil",
-				icon: basil,
+			"basil": {
+				name: "albahaca",
+				icon: albahaca,
 			},
 		},
 	},
 	"highball - hi ball": {
-		fillBlack: highballHiballFillBlack,
-		fillWhite: highballHiballFillWhite,
-		empty: highballHiballEmpty,
+		fillBlack: highballHiBallFillBlack,
+		fillWhite: highballHiBallFillWhite,
+		empty: highballHiBallEmpty,
 		liquid: {
 			path: "M9.83784 127.212C9.83784 127.212 11.2432 151 52 151C92.7568 151 94.1622 127.212 94.1622 127.212L104 0H0L9.83784 127.212Z",
 			width: "104px",
@@ -547,45 +520,45 @@ const glassware = {
 			marginTop: "20px",
 		},
 		ganish: {
-			ice_cube: {
-				name: "ice cube",
-				icon: ice,
+			"ice_cube": {
+				name: "hielo",
+				icon: hielo,
 			},
-			lemon: {
-				name: "lemon",
-				icon: lemon,
+			"lemon": {
+				name: "limón",
+				icon: limon,
 			},
-			orange: {
-				name: "orange",
-				icon: orange,
+			"orange": {
+				name: "naranja",
+				icon: naranja,
 			},
-			cherries: {
-				name: "cherries",
-				icon: cherries,
+			"cherries": {
+				name: "cerezas",
+				icon: cerezas,
 			},
-			olives_chesse: {
-				name: "olives chesse",
-				icon: olives_chesse,
+			"olives_chesse": {
+				name: "aceitunas con queso",
+				icon: aceitunasConQueso,
 			},
-			ginger: {
-				name: "ginger",
-				icon: ginger,
+			"ginger": {
+				name: "jengibre",
+				icon: jengibre,
 			},
-			mint: {
-				name: "mint",
-				icon: mint,
+			"mint": {
+				name: "menta",
+				icon: menta,
 			},
-			coffe_beans: {
-				name: "coffe beans",
-				icon: coffe,
+			"coffe_beans": {
+				name: "granos de café",
+				icon: granosDeCafe,
 			},
-			almond: {
-				name: "almond",
-				icon: almond,
+			"almond": {
+				name: "almendra",
+				icon: almendra,
 			},
-			basil: {
-				name: "basil",
-				icon: basil,
+			"basil": {
+				name: "albahaca",
+				icon: albahaca,
 			},
 		},
 	},
@@ -600,45 +573,45 @@ const glassware = {
 			marginTop: "20px",
 		},
 		ganish: {
-			ice_cube: {
-				name: "ice cube",
-				icon: ice,
+			"ice_cube": {
+				name: "hielo",
+				icon: hielo,
 			},
-			lemon: {
-				name: "lemon",
-				icon: lemon,
+			"lemon": {
+				name: "limón",
+				icon: limon,
 			},
-			orange: {
-				name: "orange",
-				icon: orange,
+			"orange": {
+				name: "naranja",
+				icon: naranja,
 			},
-			cherries: {
-				name: "cherries",
-				icon: cherries,
+			"cherries": {
+				name: "cerezas",
+				icon: cerezas,
 			},
-			olives_chesse: {
-				name: "olives chesse",
-				icon: olives_chesse,
+			"olives_chesse": {
+				name: "aceitunas con queso",
+				icon: aceitunasConQueso,
 			},
-			ginger: {
-				name: "ginger",
-				icon: ginger,
+			"ginger": {
+				name: "jengibre",
+				icon: jengibre,
 			},
-			mint: {
-				name: "mint",
-				icon: mint,
+			"mint": {
+				name: "menta",
+				icon: menta,
 			},
-			coffe_beans: {
-				name: "coffe beans",
-				icon: coffe,
+			"coffe_beans": {
+				name: "granos de café",
+				icon: granosDeCafe,
 			},
-			almond: {
-				name: "almond",
-				icon: almond,
+			"almond": {
+				name: "almendra",
+				icon: almendra,
 			},
-			basil: {
-				name: "basil",
-				icon: basil,
+			"basil": {
+				name: "albahaca",
+				icon: albahaca,
 			},
 		},
 	},
@@ -653,50 +626,46 @@ const glassware = {
 			marginTop: "20px",
 		},
 		ganish: {
-			ice_cube: {
-				name: "ice cube",
-				icon: ice,
+			"ice_cube": {
+				name: "hielo",
+				icon: hielo,
 			},
-			lemon: {
-				name: "lemon",
-				icon: lemon,
+			"lemon": {
+				name: "limón",
+				icon: limon,
 			},
-			orange: {
-				name: "orange",
-				icon: orange,
+			"orange": {
+				name: "naranja",
+				icon: naranja,
 			},
-			cherries: {
-				name: "cherries",
-				icon: cherries,
+			"cherries": {
+				name: "cerezas",
+				icon: cerezas,
 			},
-			olives_chesse: {
-				name: "olives chesse",
-				icon: olives_chesse,
+			"olives_chesse": {
+				name: "aceitunas con queso",
+				icon: aceitunasConQueso,
 			},
-			ginger: {
-				name: "ginger",
-				icon: ginger,
+			"ginger": {
+				name: "jengibre",
+				icon: jengibre,
 			},
-			mint: {
-				name: "mint",
-				icon: mint,
+			"mint": {
+				name: "menta",
+				icon: menta,
 			},
-			coffe_beans: {
-				name: "coffe beans",
-				icon: coffe,
+			"coffe_beans": {
+				name: "granos de café",
+				icon: granosDeCafe,
 			},
-			almond: {
-				name: "almond",
-				icon: almond,
+			"almond": {
+				name: "almendra",
+				icon: almendra,
 			},
-			basil: {
-				name: "basil",
-				icon: basil,
-				top: "-8.5rem",
-				left: "0rem",
-				rotate: "0deg",
-				size: "7rem",
-			}
+			"basil": {
+				name: "albahaca",
+				icon: albahaca,
+			},
 		},
 	},
 	"margarita": {
@@ -710,45 +679,45 @@ const glassware = {
 			marginTop: "20px",
 		},
 		ganish: {
-			ice_cube: {
-				name: "ice cube",
-				icon: ice,
+			"ice_cube": {
+				name: "hielo",
+				icon: hielo,
 			},
-			lemon: {
-				name: "lemon",
-				icon: lemon,
+			"lemon": {
+				name: "limón",
+				icon: limon,
 			},
-			orange: {
-				name: "orange",
-				icon: orange,
+			"orange": {
+				name: "naranja",
+				icon: naranja,
 			},
-			cherries: {
-				name: "cherries",
-				icon: cherries,
+			"cherries": {
+				name: "cerezas",
+				icon: cerezas,
 			},
-			olives_chesse: {
-				name: "olives chesse",
-				icon: olives_chesse,
+			"olives_chesse": {
+				name: "aceitunas con queso",
+				icon: aceitunasConQueso,
 			},
-			ginger: {
-				name: "ginger",
-				icon: ginger,
+			"ginger": {
+				name: "jengibre",
+				icon: jengibre,
 			},
-			mint: {
-				name: "mint",
-				icon: mint,
+			"mint": {
+				name: "menta",
+				icon: menta,
 			},
-			coffe_beans: {
-				name: "coffe beans",
-				icon: coffe,
+			"coffe_beans": {
+				name: "granos de café",
+				icon: granosDeCafe,
 			},
-			almond: {
-				name: "almond",
-				icon: almond,
+			"almond": {
+				name: "almendra",
+				icon: almendra,
 			},
-			basil: {
-				name: "basil",
-				icon: basil,
+			"basil": {
+				name: "albahaca",
+				icon: albahaca,
 			},
 		},
 	},
@@ -763,45 +732,45 @@ const glassware = {
 			marginTop: "20px",
 		},
 		ganish: {
-			ice_cube: {
-				name: "ice cube",
-				icon: ice,
+			"ice_cube": {
+				name: "hielo",
+				icon: hielo,
 			},
-			lemon: {
-				name: "lemon",
-				icon: lemon,
+			"lemon": {
+				name: "limón",
+				icon: limon,
 			},
-			orange: {
-				name: "orange",
-				icon: orange,
+			"orange": {
+				name: "naranja",
+				icon: naranja,
 			},
-			cherries: {
-				name: "cherries",
-				icon: cherries,
+			"cherries": {
+				name: "cerezas",
+				icon: cerezas,
 			},
-			olives_chesse: {
-				name: "olives chesse",
-				icon: olives_chesse,
+			"olives_chesse": {
+				name: "aceitunas con queso",
+				icon: aceitunasConQueso,
 			},
-			ginger: {
-				name: "ginger",
-				icon: ginger,
+			"ginger": {
+				name: "jengibre",
+				icon: jengibre,
 			},
-			mint: {
-				name: "mint",
-				icon: mint,
+			"mint": {
+				name: "menta",
+				icon: menta,
 			},
-			coffe_beans: {
-				name: "coffe beans",
-				icon: coffe,
+			"coffe_beans": {
+				name: "granos de café",
+				icon: granosDeCafe,
 			},
-			almond: {
-				name: "almond",
-				icon: almond,
+			"almond": {
+				name: "almendra",
+				icon: almendra,
 			},
-			basil: {
-				name: "basil",
-				icon: basil,
+			"basil": {
+				name: "albahaca",
+				icon: albahaca,
 			},
 		},
 	},
@@ -814,55 +783,54 @@ const glassware = {
 			width: "94px",
 			height: "97px",
 			marginTop: "100px",
-			marginLeft: "-60px",
 		},
 		ganish: {
-			ice_cube: {
-				name: "ice cube",
-				icon: ice,
+			"ice_cube": {
+				name: "hielo",
+				icon: hielo,
 			},
-			lemon: {
-				name: "lemon",
-				icon: lemon,
+			"lemon": {
+				name: "limón",
+				icon: limon,
 			},
-			orange: {
-				name: "orange",
-				icon: orange,
+			"orange": {
+				name: "naranja",
+				icon: naranja,
 			},
-			cherries: {
-				name: "cherries",
-				icon: cherries,
+			"cherries": {
+				name: "cerezas",
+				icon: cerezas,
 			},
-			olives_chesse: {
-				name: "olives chesse",
-				icon: olives_chesse,
+			"olives_chesse": {
+				name: "aceitunas con queso",
+				icon: aceitunasConQueso,
 			},
-			ginger: {
-				name: "ginger",
-				icon: ginger,
+			"ginger": {
+				name: "jengibre",
+				icon: jengibre,
 			},
-			mint: {
-				name: "mint",
-				icon: mint,
+			"mint": {
+				name: "menta",
+				icon: menta,
 			},
-			coffe_beans: {
-				name: "coffe beans",
-				icon: coffe,
+			"coffe_beans": {
+				name: "granos de café",
+				icon: granosDeCafe,
 			},
-			almond: {
-				name: "almond",
-				icon: almond,
+			"almond": {
+				name: "almendra",
+				icon: almendra,
 			},
-			basil: {
-				name: "basil",
-				icon: basil,
+			"basil": {
+				name: "albahaca",
+				icon: albahaca,
 			},
 		},
 	},
 	"nick & nora": {
-		fillBlack: nickAndNoraFillBlack,
-		fillWhite: nickAndNoraFillWhite,
-		empty: nickAndNoraEmpty,
+		fillBlack: nickNoraFillBlack,
+		fillWhite: nickNoraFillWhite,
+		empty: nickNoraEmpty,
 		liquid: {
 			path: "M76.7123 46.8691C73.7437 54.16 69.509 58.5068 65.3813 61.6641C63.5352 63.0761 61.7272 64.2399 59.9746 65.3681L59.9744 65.3682C59.9744 65.3682 51.9823 72 41.9823 72C31.9823 72 23.9982 65.3627 23.9982 65.3627C22.248 64.2362 20.4422 63.0739 18.599 61.6641C14.4715 58.5068 10.2374 54.1597 7.26896 46.8691C3.41346 37.3998 1.57154 25.747 0.711338 16.3174C0.283847 11.6311 0.10301 7.55064 0.0296977 4.64551C0.0149772 4.06216 0.00713395 3.52652 5.8477e-05 3.0433C-4.76983e-05 3.03605 1.1845e-05 2.27666 7.13026e-05 1.51835C7.13878e-05 1.51727 7.14731e-05 1.51618 7.15583e-05 1.51509L8.45272e-05 0H83.9506C83.9434 0.49446 83.9658 4.04466 83.9506 4.64551C83.8773 7.55064 83.6974 11.6311 83.2699 16.3174C82.4097 25.747 80.5678 37.3998 76.7123 46.8691Z",
 			width: "84px",
@@ -870,45 +838,45 @@ const glassware = {
 			marginTop: "20px",
 		},
 		ganish: {
-			ice_cube: {
-				name: "ice cube",
-				icon: ice,
+			"ice_cube": {
+				name: "hielo",
+				icon: hielo,
 			},
-			lemon: {
-				name: "lemon",
-				icon: lemon,
+			"lemon": {
+				name: "limón",
+				icon: limon,
 			},
-			orange: {
-				name: "orange",
-				icon: orange,
+			"orange": {
+				name: "naranja",
+				icon: naranja,
 			},
-			cherries: {
-				name: "cherries",
-				icon: cherries,
+			"cherries": {
+				name: "cerezas",
+				icon: cerezas,
 			},
-			olives_chesse: {
-				name: "olives chesse",
-				icon: olives_chesse,
+			"olives_chesse": {
+				name: "aceitunas con queso",
+				icon: aceitunasConQueso,
 			},
-			ginger: {
-				name: "ginger",
-				icon: ginger,
+			"ginger": {
+				name: "jengibre",
+				icon: jengibre,
 			},
-			mint: {
-				name: "mint",
-				icon: mint,
+			"mint": {
+				name: "menta",
+				icon: menta,
 			},
-			coffe_beans: {
-				name: "coffe beans",
-				icon: coffe,
+			"coffe_beans": {
+				name: "granos de café",
+				icon: granosDeCafe,
 			},
-			almond: {
-				name: "almond",
-				icon: almond,
+			"almond": {
+				name: "almendra",
+				icon: almendra,
 			},
-			basil: {
-				name: "basil",
-				icon: basil,
+			"basil": {
+				name: "albahaca",
+				icon: albahaca,
 			},
 		},
 	},
@@ -923,45 +891,45 @@ const glassware = {
 			marginTop: "20px",
 		},
 		ganish: {
-			ice_cube: {
-				name: "ice cube",
-				icon: ice,
+			"ice_cube": {
+				name: "hielo",
+				icon: hielo,
 			},
-			lemon: {
-				name: "lemon",
-				icon: lemon,
+			"lemon": {
+				name: "limón",
+				icon: limon,
 			},
-			orange: {
-				name: "orange",
-				icon: orange,
+			"orange": {
+				name: "naranja",
+				icon: naranja,
 			},
-			cherries: {
-				name: "cherries",
-				icon: cherries,
+			"cherries": {
+				name: "cerezas",
+				icon: cerezas,
 			},
-			olives_chesse: {
-				name: "olives chesse",
-				icon: olives_chesse,
+			"olives_chesse": {
+				name: "aceitunas con queso",
+				icon: aceitunasConQueso,
 			},
-			ginger: {
-				name: "ginger",
-				icon: ginger,
+			"ginger": {
+				name: "jengibre",
+				icon: jengibre,
 			},
-			mint: {
-				name: "mint",
-				icon: mint,
+			"mint": {
+				name: "menta",
+				icon: menta,
 			},
-			coffe_beans: {
-				name: "coffe beans",
-				icon: coffe,
+			"coffe_beans": {
+				name: "granos de café",
+				icon: granosDeCafe,
 			},
-			almond: {
-				name: "almond",
-				icon: almond,
+			"almond": {
+				name: "almendra",
+				icon: almendra,
 			},
-			basil: {
-				name: "basil",
-				icon: basil,
+			"basil": {
+				name: "albahaca",
+				icon: albahaca,
 			},
 		},
 	},
@@ -976,98 +944,45 @@ const glassware = {
 			marginTop: "20px",
 		},
 		ganish: {
-			ice_cube: {
-				name: "ice cube",
-				icon: ice,
+			"ice_cube": {
+				name: "hielo",
+				icon: hielo,
 			},
-			lemon: {
-				name: "lemon",
-				icon: lemon,
+			"lemon": {
+				name: "limón",
+				icon: limon,
 			},
-			orange: {
-				name: "orange",
-				icon: orange,
+			"orange": {
+				name: "naranja",
+				icon: naranja,
 			},
-			cherries: {
-				name: "cherries",
-				icon: cherries,
+			"cherries": {
+				name: "cerezas",
+				icon: cerezas,
 			},
-			olives_chesse: {
-				name: "olives chesse",
-				icon: olives_chesse,
+			"olives_chesse": {
+				name: "aceitunas con queso",
+				icon: aceitunasConQueso,
 			},
-			ginger: {
-				name: "ginger",
-				icon: ginger,
+			"ginger": {
+				name: "jengibre",
+				icon: jengibre,
 			},
-			mint: {
-				name: "mint",
-				icon: mint,
+			"mint": {
+				name: "menta",
+				icon: menta,
 			},
-			coffe_beans: {
-				name: "coffe beans",
-				icon: coffe,
+			"coffe_beans": {
+				name: "granos de café",
+				icon: granosDeCafe,
 			},
-			almond: {
-				name: "almond",
-				icon: almond,
+			"almond": {
+				name: "almendra",
+				icon: almendra,
 			},
-			basil: {
-				name: "basil",
-				icon: basil,
-			},
-		},
-	},
-	"rocks": {
-		fillBlack: rocksFillBlack,
-		fillWhite: rocksFillWhite,
-		empty: rocksEmpty,
-		liquid: {
-			path: "M154.5 95C154.5 80.064 156.27 66.1641 158.036 56.0098C158.92 50.9283 159.805 46.7738 160.47 43.8848C160.802 42.4406 161.08 41.3112 161.275 40.5391C161.374 40.1498 161.453 39.8518 161.505 39.6543C161.51 39.6334 161.515 39.6131 161.521 39.5938L164 0H0L2.47656 39.5615L2.51855 39.7041V39.7441C2.56962 39.9379 2.63986 40.2048 2.72461 40.5391C2.9204 41.3112 3.19793 42.4406 3.53027 43.8848C4.19514 46.7738 5.08013 50.9283 5.96387 56.0098C7.72981 66.1641 9.5 80.064 9.5 95C9.5 109.723 9.74937 123.452 9.99902 133.501C10.1238 138.524 10.2482 142.627 10.3418 145.473C10.3886 146.896 10.4278 148.005 10.4551 148.757C10.4686 149.131 10.4798 149.415 10.4873 149.612C10.4944 149.801 10.4909 149.719 10.4951 149.83C10.4953 149.834 10.4958 149.839 10.4961 149.844C10.4964 149.85 10.4967 149.859 10.4971 149.868L10.5 150H153.502V149.868C153.502 149.859 153.504 149.85 153.504 149.844C153.504 149.839 153.505 149.834 153.505 149.83C153.509 149.719 153.506 149.801 153.513 149.612C153.52 149.415 153.531 149.131 153.545 148.757C153.572 148.005 153.611 146.896 153.658 145.473C153.752 142.627 153.876 138.524 154.001 133.501C154.251 123.452 154.5 109.723 154.5 95Z",
-			width: "164px",
-			height: "150px",
-			marginTop: "20px",
-		},
-		ganish: {
-			ice_cube: {
-				name: "ice cube",
-				icon: ice,
-			},
-			lemon: {
-				name: "lemon",
-				icon: lemon,
-			},
-			orange: {
-				name: "orange",
-				icon: orange,
-			},
-			cherries: {
-				name: "cherries",
-				icon: cherries,
-			},
-			olives_chesse: {
-				name: "olives chesse",
-				icon: olives_chesse,
-			},
-			ginger: {
-				name: "ginger",
-				icon: ginger,
-			},
-			mint: {
-				name: "mint",
-				icon: mint,
-			},
-			coffe_beans: {
-				name: "coffe beans",
-				icon: coffe,
-			},
-			almond: {
-				name: "almond",
-				icon: almond,
-			},
-			basil: {
-				name: "basil",
-				icon: basil,
+			"basil": {
+				name: "albahaca",
+				icon: albahaca,
 			},
 		},
 	},
@@ -1082,45 +997,45 @@ const glassware = {
 			marginTop: "20px",
 		},
 		ganish: {
-			ice_cube: {
-				name: "ice cube",
-				icon: ice,
+			"ice_cube": {
+				name: "hielo",
+				icon: hielo,
 			},
-			lemon: {
-				name: "lemon",
-				icon: lemon,
+			"lemon": {
+				name: "limón",
+				icon: limon,
 			},
-			orange: {
-				name: "orange",
-				icon: orange,
+			"orange": {
+				name: "naranja",
+				icon: naranja,
 			},
-			cherries: {
-				name: "cherries",
-				icon: cherries,
+			"cherries": {
+				name: "cerezas",
+				icon: cerezas,
 			},
-			olives_chesse: {
-				name: "olives chesse",
-				icon: olives_chesse,
+			"olives_chesse": {
+				name: "aceitunas con queso",
+				icon: aceitunasConQueso,
 			},
-			ginger: {
-				name: "ginger",
-				icon: ginger,
+			"ginger": {
+				name: "jengibre",
+				icon: jengibre,
 			},
-			mint: {
-				name: "mint",
-				icon: mint,
+			"mint": {
+				name: "menta",
+				icon: menta,
 			},
-			coffe_beans: {
-				name: "coffe beans",
-				icon: coffe,
+			"coffe_beans": {
+				name: "granos de café",
+				icon: granosDeCafe,
 			},
-			almond: {
-				name: "almond",
-				icon: almond,
+			"almond": {
+				name: "almendra",
+				icon: almendra,
 			},
-			basil: {
-				name: "basil",
-				icon: basil,
+			"basil": {
+				name: "albahaca",
+				icon: albahaca,
 			},
 		},
 	},
@@ -1135,45 +1050,45 @@ const glassware = {
 			marginTop: "20px",
 		},
 		ganish: {
-			ice_cube: {
-				name: "ice cube",
-				icon: ice,
+			"ice_cube": {
+				name: "hielo",
+				icon: hielo,
 			},
-			lemon: {
-				name: "lemon",
-				icon: lemon,
+			"lemon": {
+				name: "limón",
+				icon: limon,
 			},
-			orange: {
-				name: "orange",
-				icon: orange,
+			"orange": {
+				name: "naranja",
+				icon: naranja,
 			},
-			cherries: {
-				name: "cherries",
-				icon: cherries,
+			"cherries": {
+				name: "cerezas",
+				icon: cerezas,
 			},
-			olives_chesse: {
-				name: "olives chesse",
-				icon: olives_chesse,
+			"olives_chesse": {
+				name: "aceitunas con queso",
+				icon: aceitunasConQueso,
 			},
-			ginger: {
-				name: "ginger",
-				icon: ginger,
+			"ginger": {
+				name: "jengibre",
+				icon: jengibre,
 			},
-			mint: {
-				name: "mint",
-				icon: mint,
+			"mint": {
+				name: "menta",
+				icon: menta,
 			},
-			coffe_beans: {
-				name: "coffe beans",
-				icon: coffe,
+			"coffe_beans": {
+				name: "granos de café",
+				icon: granosDeCafe,
 			},
-			almond: {
-				name: "almond",
-				icon: almond,
+			"almond": {
+				name: "almendra",
+				icon: almendra,
 			},
-			basil: {
-				name: "basil",
-				icon: basil,
+			"basil": {
+				name: "albahaca",
+				icon: albahaca,
 			},
 		},
 	},
@@ -1188,45 +1103,45 @@ const glassware = {
 			marginTop: "20px",
 		},
 		ganish: {
-			ice_cube: {
-				name: "ice cube",
-				icon: ice,
+			"ice_cube": {
+				name: "hielo",
+				icon: hielo,
 			},
-			lemon: {
-				name: "lemon",
-				icon: lemon,
+			"lemon": {
+				name: "limón",
+				icon: limon,
 			},
-			orange: {
-				name: "orange",
-				icon: orange,
+			"orange": {
+				name: "naranja",
+				icon: naranja,
 			},
-			cherries: {
-				name: "cherries",
-				icon: cherries,
+			"cherries": {
+				name: "cerezas",
+				icon: cerezas,
 			},
-			olives_chesse: {
-				name: "olives chesse",
-				icon: olives_chesse,
+			"olives_chesse": {
+				name: "aceitunas con queso",
+				icon: aceitunasConQueso,
 			},
-			ginger: {
-				name: "ginger",
-				icon: ginger,
+			"ginger": {
+				name: "jengibre",
+				icon: jengibre,
 			},
-			mint: {
-				name: "mint",
-				icon: mint,
+			"mint": {
+				name: "menta",
+				icon: menta,
 			},
-			coffe_beans: {
-				name: "coffe beans",
-				icon: coffe,
+			"coffe_beans": {
+				name: "granos de café",
+				icon: granosDeCafe,
 			},
-			almond: {
-				name: "almond",
-				icon: almond,
+			"almond": {
+				name: "almendra",
+				icon: almendra,
 			},
-			basil: {
-				name: "basil",
-				icon: basil,
+			"basil": {
+				name: "albahaca",
+				icon: albahaca,
 			},
 		},
 	},
@@ -1241,45 +1156,45 @@ const glassware = {
 			marginTop: "20px",
 		},
 		ganish: {
-			ice_cube: {
-				name: "ice cube",
-				icon: ice,
+			"ice_cube": {
+				name: "hielo",
+				icon: hielo,
 			},
-			lemon: {
-				name: "lemon",
-				icon: lemon,
+			"lemon": {
+				name: "limón",
+				icon: limon,
 			},
-			orange: {
-				name: "orange",
-				icon: orange,
+			"orange": {
+				name: "naranja",
+				icon: naranja,
 			},
-			cherries: {
-				name: "cherries",
-				icon: cherries,
+			"cherries": {
+				name: "cerezas",
+				icon: cerezas,
 			},
-			olives_chesse: {
-				name: "olives chesse",
-				icon: olives_chesse,
+			"olives_chesse": {
+				name: "aceitunas con queso",
+				icon: aceitunasConQueso,
 			},
-			ginger: {
-				name: "ginger",
-				icon: ginger,
+			"ginger": {
+				name: "jengibre",
+				icon: jengibre,
 			},
-			mint: {
-				name: "mint",
-				icon: mint,
+			"mint": {
+				name: "menta",
+				icon: menta,
 			},
-			coffe_beans: {
-				name: "coffe beans",
-				icon: coffe,
+			"coffe_beans": {
+				name: "granos de café",
+				icon: granosDeCafe,
 			},
-			almond: {
-				name: "almond",
-				icon: almond,
+			"almond": {
+				name: "almendra",
+				icon: almendra,
 			},
-			basil: {
-				name: "basil",
-				icon: basil,
+			"basil": {
+				name: "albahaca",
+				icon: albahaca,
 			},
 		},
 	},
@@ -1292,48 +1207,47 @@ const glassware = {
 			width: "120px",
 			height: "93px",
 			marginTop: "104px",
-			marginLeft: "-34px",
 		},
 		ganish: {
-			ice_cube: {
-				name: "ice cube",
-				icon: ice,
+			"ice_cube": {
+				name: "hielo",
+				icon: hielo,
 			},
-			lemon: {
-				name: "lemon",
-				icon: lemon,
+			"lemon": {
+				name: "limón",
+				icon: limon,
 			},
-			orange: {
-				name: "orange",
-				icon: orange,
+			"orange": {
+				name: "naranja",
+				icon: naranja,
 			},
-			cherries: {
-				name: "cherries",
-				icon: cherries,
+			"cherries": {
+				name: "cerezas",
+				icon: cerezas,
 			},
-			olives_chesse: {
-				name: "olives chesse",
-				icon: olives_chesse,
+			"olives_chesse": {
+				name: "aceitunas con queso",
+				icon: aceitunasConQueso,
 			},
-			ginger: {
-				name: "ginger",
-				icon: ginger,
+			"ginger": {
+				name: "jengibre",
+				icon: jengibre,
 			},
-			mint: {
-				name: "mint",
-				icon: mint,
+			"mint": {
+				name: "menta",
+				icon: menta,
 			},
-			coffe_beans: {
-				name: "coffe beans",
-				icon: coffe,
+			"coffe_beans": {
+				name: "granos de café",
+				icon: granosDeCafe,
 			},
-			almond: {
-				name: "almond",
-				icon: almond,
+			"almond": {
+				name: "almendra",
+				icon: almendra,
 			},
-			basil: {
-				name: "basil",
-				icon: basil,
+			"basil": {
+				name: "albahaca",
+				icon: albahaca,
 			},
 		},
 	},
@@ -1348,45 +1262,45 @@ const glassware = {
 			marginTop: "19px",
 		},
 		ganish: {
-			ice_cube: {
-				name: "ice cube",
-				icon: ice,
+			"ice_cube": {
+				name: "hielo",
+				icon: hielo,
 			},
-			lemon: {
-				name: "lemon",
-				icon: lemon,
+			"lemon": {
+				name: "limón",
+				icon: limon,
 			},
-			orange: {
-				name: "orange",
-				icon: orange,
+			"orange": {
+				name: "naranja",
+				icon: naranja,
 			},
-			cherries: {
-				name: "cherries",
-				icon: cherries,
+			"cherries": {
+				name: "cerezas",
+				icon: cerezas,
 			},
-			olives_chesse: {
-				name: "olives chesse",
-				icon: olives_chesse,
+			"olives_chesse": {
+				name: "aceitunas con queso",
+				icon: aceitunasConQueso,
 			},
-			ginger: {
-				name: "ginger",
-				icon: ginger,
+			"ginger": {
+				name: "jengibre",
+				icon: jengibre,
 			},
-			mint: {
-				name: "mint",
-				icon: mint,
+			"mint": {
+				name: "menta",
+				icon: menta,
 			},
-			coffe_beans: {
-				name: "coffe beans",
-				icon: coffe,
+			"coffe_beans": {
+				name: "granos de café",
+				icon: granosDeCafe,
 			},
-			almond: {
-				name: "almond",
-				icon: almond,
+			"almond": {
+				name: "almendra",
+				icon: almendra,
 			},
-			basil: {
-				name: "basil",
-				icon: basil,
+			"basil": {
+				name: "albahaca",
+				icon: albahaca,
 			},
 		},
 	},
@@ -1399,48 +1313,100 @@ const glassware = {
 			width: "110px",
 			height: "125px",
 			marginTop: "59px",
-			marginLeft: "-44px",
 		},
 		ganish: {
-			ice_cube: {
-				name: "ice cube",
-				icon: ice,
+			"ice_cube": {
+				name: "hielo",
+				icon: hielo,
 			},
-			lemon: {
-				name: "lemon",
-				icon: lemon,
+			"lemon": {
+				name: "limón",
+				icon: limon,
 			},
-			orange: {
-				name: "orange",
-				icon: orange,
+			"orange": {
+				name: "naranja",
+				icon: naranja,
 			},
-			cherries: {
-				name: "cherries",
-				icon: cherries,
+			"cherries": {
+				name: "cerezas",
+				icon: cerezas,
 			},
-			olives_chesse: {
-				name: "olives chesse",
-				icon: olives_chesse,
+			"olives_chesse": {
+				name: "aceitunas con queso",
+				icon: aceitunasConQueso,
 			},
-			ginger: {
-				name: "ginger",
-				icon: ginger,
+			"ginger": {
+				name: "jengibre",
+				icon: jengibre,
 			},
-			mint: {
-				name: "mint",
-				icon: mint,
+			"mint": {
+				name: "menta",
+				icon: menta,
 			},
-			coffe_beans: {
-				name: "coffe beans",
-				icon: coffe,
+			"coffe_beans": {
+				name: "granos de café",
+				icon: granosDeCafe,
 			},
-			almond: {
-				name: "almond",
-				icon: almond,
+			"almond": {
+				name: "almendra",
+				icon: almendra,
 			},
-			basil: {
-				name: "basil",
-				icon: basil,
+			"basil": {
+				name: "albahaca",
+				icon: albahaca,
+			},
+		},
+	},
+	"rocks": {
+		fillBlack: rocksFillBlack,
+		fillWhite: rocksFillWhite,
+		empty: rocksEmpty,
+		liquid: {
+			path: "M154.5 95C154.5 80.064 156.27 66.1641 158.036 56.0098C158.92 50.9283 159.805 46.7738 160.47 43.8848C160.802 42.4406 161.08 41.3112 161.275 40.5391C161.374 40.1498 161.453 39.8518 161.505 39.6543C161.51 39.6334 161.515 39.6131 161.521 39.5938L164 0H0L2.47656 39.5615L2.51855 39.7041V39.7441C2.56962 39.9379 2.63986 40.2048 2.72461 40.5391C2.9204 41.3112 3.19793 42.4406 3.53027 43.8848C4.19514 46.7738 5.08013 50.9283 5.96387 56.0098C7.72981 66.1641 9.5 80.064 9.5 95C9.5 109.723 9.74937 123.452 9.99902 133.501C10.1238 138.524 10.2482 142.627 10.3418 145.473C10.3886 146.896 10.4278 148.005 10.4551 148.757C10.4686 149.131 10.4798 149.415 10.4873 149.612C10.4944 149.801 10.4909 149.719 10.4951 149.83C10.4953 149.834 10.4958 149.839 10.4961 149.844C10.4964 149.85 10.4967 149.859 10.4971 149.868L10.5 150H153.502V149.868C153.502 149.859 153.504 149.85 153.504 149.844C153.504 149.839 153.505 149.834 153.505 149.83C153.509 149.719 153.506 149.801 153.513 149.612C153.52 149.415 153.531 149.131 153.545 148.757C153.572 148.005 153.611 146.896 153.658 145.473C153.752 142.627 153.876 138.524 154.001 133.501C154.251 123.452 154.5 109.723 154.5 95Z",
+			width: "164px",
+			height: "150px",
+			marginTop: "20px",
+		},
+		ganish: {
+			"ice_cube": {
+				name: "hielo",
+				icon: hielo,
+			},
+			"lemon": {
+				name: "limón",
+				icon: limon,
+			},
+			"orange": {
+				name: "naranja",
+				icon: naranja,
+			},
+			"cherries": {
+				name: "cerezas",
+				icon: cerezas,
+			},
+			"olives_chesse": {
+				name: "aceitunas con queso",
+				icon: aceitunasConQueso,
+			},
+			"ginger": {
+				name: "jengibre",
+				icon: jengibre,
+			},
+			"mint": {
+				name: "menta",
+				icon: menta,
+			},
+			"coffe_beans": {
+				name: "granos de café",
+				icon: granosDeCafe,
+			},
+			"almond": {
+				name: "almendra",
+				icon: almendra,
+			},
+			"basil": {
+				name: "albahaca",
+				icon: albahaca,
 			},
 		},
 	},

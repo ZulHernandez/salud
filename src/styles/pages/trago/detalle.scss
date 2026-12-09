@@ -318,6 +318,18 @@
             text-decoration: underline;
         }
     }
+
+    &-info-ali {
+        @include fnFlex(row, flex-start, center, 1.6rem);
+        margin-bottom: 1.6rem;
+
+        span {
+            @include fnFont(1.6rem, 700, normal, normal, $negro);
+            span {
+                @include fnFont(1.2rem, 600, normal, normal, rgba($negro, 0.5));
+            }
+        }
+    }
 }
 
 @keyframes trago-detalle-girar {

@@ -224,7 +224,37 @@ const CoTragoDetalle = ({ drink, onCerrar, variante = "pagina", scrollRootRef })
 									</li>
 								))}
 							</ul>
-						) : s.campo === "historia" || s.campo === "nutricion" ? (
+						) : s.campo === "nutricion" ? (
+							<>
+								{drink.infoAli && (
+									<div className="trago-detalle-info-ali">
+										{drink.infoAli.calories != null && (
+											<span>
+												{drink.infoAli.calories} <span>{t("list-info-ali--kcal")}</span>
+											</span>
+										)}
+										{drink.infoAli.alcVol != null && (
+											<span>
+												{language === "ja" ? (
+													<>
+														<span>アルコール分</span> {drink.infoAli.alcVol}%
+													</>
+												) : language === "ru" ? (
+													<>
+														{drink.infoAli.alcVol}% <span>алк./об.</span>
+													</>
+												) : (
+													<>
+														{drink.infoAli.alcVol}% <span>alc./vol.</span>
+													</>
+												)}
+											</span>
+										)}
+									</div>
+								)}
+								{drink[s.campo].map((parrafo, index) => <p key={index}>{parrafo}</p>)}
+							</>
+						) : s.campo === "historia" ? (
 							drink[s.campo].map((parrafo, index) => <p key={index}>{parrafo}</p>)
 						) : (
 							<ol>

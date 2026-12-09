@@ -25,24 +25,43 @@ const drinks = {
 	"negroni": {
 		name: "negroni",
 		glass: {
-			name: vaso[0],
-			glass: glassware[vaso[0]],
+			name: "double old fashioned",
+			glass: glassware["double old fashioned"],
 		},
 		ingredients: [
-			{ alcohol: licours["rosso vermouth"], quantity: 30 },
-			{ alcohol: licours["campari"], quantity: 30 },
-			{ alcohol: licours["gin"], quantity: 30 },
+			{ alcohol: licours["vermouth Rosso"], quantity: 30 },
+			{ alcohol: licours["campari-style liqueur"], quantity: 30 },
+			{ alcohol: licours["london dry gin"], quantity: 30 },
 		],
 		ganish: [
-			glassware[vaso[0]].ganish.orange,
-			glassware[vaso[0]].ganish.ice_cube,
+			glassware["double old fashioned"].ganish.ice_cube,
+			glassware["double old fashioned"].ganish.orange,
 		],
 		unity: "ml",
 		infoAli: {
 			calories: 183,
 			alcVol: 21.57,
 		},
-		...contenidoPendienteTrago(),
+		preparacion: [
+			"enfría un old-fashined previo a la preparación",
+			"prepara una rodaja de naranja o un poco de rayadura de naranja",
+		],
+		servir: [
+			"vierte todos los ingredientes al vaso lleno de hielo",
+			"revuelve hasta combinar todos los líquidos",
+		],
+		adorno: [
+			"agrega una rodaja de naranja o un poco de rayadura de naranja",
+		],
+		historia: [
+			"James Bond bebió un Negroni cuando no tenía ganas de un Martini, y cuando Orson Welles probó el primero en 1947, comentó: \"Los amargos son excelentes para el hígado, la ginebra es mala para ti. \"Se equilibran entre sí.\"",
+		],
+		nutricion: [
+			"Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur nunc ac tempor pretium. Duis at eros in odio vulputate laoreet a et orci. Sed nisl nulla, rutrum ac pulvinar ac, dignissim nec nulla. Suspendisse potenti. Vestibulum posuere urna id turpis laoreet, non vehicula mi vulputate. Vestibulum elit odio, imperdiet in augue ac, faucibus accumsan mauris. Maecenas placerat ex at urna aliquam dictum. Nam pellentesque mi sit amet sapien ultrices condimentum. Nam tristique sed velit in dignissim. Curabitur arcu felis, sagittis lacinia eros vel, rhoncus venenatis nisl. Integer aliquet arcu sit amet urna eleifend, ac placerat mauris gravida. Praesent vitae dictum lectus. Sed quis ligula vitae dolor iaculis elementum. Nam congue purus sed tempus laoreet. Etiam a nulla mollis, molestie nulla ac, posuere lectus.",
+		],
+		referencias: [
+			{ texto: "Historia e historia detrás del cóctel Negroni", url: "https://www.diffordsguide.com/g/1078/negroni-cocktail/history" },
+		],
 		mix_color: "#D55633",
 	},
 	"last word": {
@@ -56,7 +75,7 @@ const drinks = {
 			{ alcohol: licours["jugo de limon"], quantity: 20 },
 			{ alcohol: licours["luxardo maraschino"], quantity: 20 },
 			{ alcohol: licours["licor de hierbas"], quantity: 20 },
-			{ alcohol: licours["gin"], quantity: 30 },
+			{ alcohol: licours["london dry gin"], quantity: 30 },
 		],
 		ganish: [
 			glassware[vaso[1]].ganish.cherries,
@@ -174,7 +193,7 @@ const drinks = {
 			{ alcohol: licours["agua mineral"], quantity: 40 },
 			{ alcohol: licours["sirope de azucar"], quantity: 22.5 },
 			{ alcohol: licours["jugo de limon"], quantity: 30 },
-			{ alcohol: licours["gin"], quantity: 60 },
+			{ alcohol: licours["london dry gin"], quantity: 60 },
 		],
 		ganish: [
 			glassware[vaso[6]].ganish.ice_cube,
@@ -222,7 +241,7 @@ const drinks = {
 			{ alcohol: licours["sirope de azucar"], quantity: 10 },
 			{ alcohol: licours["jugo de limon"], quantity: 22.5 },
 			{ alcohol: licours["triple sec"], quantity: 22.5 },
-			{ alcohol: licours["gin"], quantity: 45 },
+			{ alcohol: licours["london dry gin"], quantity: 45 },
 		],
 		ganish: [
 			glassware[vaso[8]].ganish.lemon,
@@ -245,7 +264,7 @@ const drinks = {
 			{ alcohol: licours["vermouth"], quantity: 7.5 },
 			{ alcohol: licours["vino blanco"], quantity: 15 },
 			{ alcohol: licours["licor de flor de sauco"], quantity: 15 },
-			{ alcohol: licours["gin"], quantity: 60 },
+			{ alcohol: licours["london dry gin"], quantity: 60 },
 		],
 		ganish: [
 			glassware[vaso[9]].ganish.lemon,
@@ -291,7 +310,7 @@ const drinks = {
 			{ alcohol: licours["agua"], quantity: 10, chill: true },
 			{ alcohol: licours["luxardo maraschino"], quantity: 10 },
 			{ alcohol: licours["amer picon"], quantity: 10 },
-			{ alcohol: licours["rosso vermouth"], quantity: 15 },
+			{ alcohol: licours["vermouth Rosso"], quantity: 15 },
 			{ alcohol: licours["vermouth seco"], quantity: 15 },
 			{ alcohol: licours["whiskey"], quantity: 45 },
 		],
