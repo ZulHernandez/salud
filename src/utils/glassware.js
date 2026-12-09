@@ -83,6 +83,7 @@ import menta from "../assets/icons/ganish/mint.svg";
 import granosDeCafe from "../assets/icons/ganish/coffe.svg";
 import almendra from "../assets/icons/ganish/almond.svg";
 import albahaca from "../assets/icons/ganish/basil.svg";
+import lima from "../assets/icons/ganish/lima.svg";
 
 const glassware = {
 	"absinthe": {
@@ -135,6 +136,10 @@ const glassware = {
 			"basil": {
 				name: "albahaca",
 				icon: albahaca,
+			},
+			"lima": {
+				name: "lima",
+				icon: lima,
 			},
 		},
 	},
@@ -189,6 +194,10 @@ const glassware = {
 				name: "albahaca",
 				icon: albahaca,
 			},
+			"lima": {
+				name: "lima",
+				icon: lima,
+			},
 		},
 	},
 	"collins": {
@@ -241,6 +250,10 @@ const glassware = {
 			"basil": {
 				name: "albahaca",
 				icon: albahaca,
+			},
+			"lima": {
+				name: "lima",
+				icon: lima,
 			},
 		},
 	},
@@ -295,6 +308,10 @@ const glassware = {
 				name: "albahaca",
 				icon: albahaca,
 			},
+			"lima": {
+				name: "lima",
+				icon: lima,
+			},
 		},
 	},
 	"coupe - coupette - champagne": {
@@ -347,6 +364,10 @@ const glassware = {
 			"basil": {
 				name: "albahaca",
 				icon: albahaca,
+			},
+			"lima": {
+				name: "lima",
+				icon: lima,
 			},
 		},
 	},
@@ -401,6 +422,10 @@ const glassware = {
 				name: "albahaca",
 				icon: albahaca,
 			},
+			"lima": {
+				name: "lima",
+				icon: lima,
+			},
 		},
 	},
 	"flute": {
@@ -453,6 +478,10 @@ const glassware = {
 			"basil": {
 				name: "albahaca",
 				icon: albahaca,
+			},
+			"lima": {
+				name: "lima",
+				icon: lima,
 			},
 		},
 	},
@@ -507,6 +536,10 @@ const glassware = {
 				name: "albahaca",
 				icon: albahaca,
 			},
+			"lima": {
+				name: "lima",
+				icon: lima,
+			},
 		},
 	},
 	"highball - hi ball": {
@@ -559,6 +592,10 @@ const glassware = {
 			"basil": {
 				name: "albahaca",
 				icon: albahaca,
+			},
+			"lima": {
+				name: "lima",
+				icon: lima,
 			},
 		},
 	},
@@ -613,6 +650,10 @@ const glassware = {
 				name: "albahaca",
 				icon: albahaca,
 			},
+			"lima": {
+				name: "lima",
+				icon: lima,
+			},
 		},
 	},
 	"julep": {
@@ -665,6 +706,10 @@ const glassware = {
 			"basil": {
 				name: "albahaca",
 				icon: albahaca,
+			},
+			"lima": {
+				name: "lima",
+				icon: lima,
 			},
 		},
 	},
@@ -719,6 +764,10 @@ const glassware = {
 				name: "albahaca",
 				icon: albahaca,
 			},
+			"lima": {
+				name: "lima",
+				icon: lima,
+			},
 		},
 	},
 	"martini": {
@@ -771,6 +820,10 @@ const glassware = {
 			"basil": {
 				name: "albahaca",
 				icon: albahaca,
+			},
+			"lima": {
+				name: "lima",
+				icon: lima,
 			},
 		},
 	},
@@ -825,6 +878,10 @@ const glassware = {
 				name: "albahaca",
 				icon: albahaca,
 			},
+			"lima": {
+				name: "lima",
+				icon: lima,
+			},
 		},
 	},
 	"nick & nora": {
@@ -877,6 +934,10 @@ const glassware = {
 			"basil": {
 				name: "albahaca",
 				icon: albahaca,
+			},
+			"lima": {
+				name: "lima",
+				icon: lima,
 			},
 		},
 	},
@@ -931,6 +992,10 @@ const glassware = {
 				name: "albahaca",
 				icon: albahaca,
 			},
+			"lima": {
+				name: "lima",
+				icon: lima,
+			},
 		},
 	},
 	"poco grande - piña colada": {
@@ -983,6 +1048,10 @@ const glassware = {
 			"basil": {
 				name: "albahaca",
 				icon: albahaca,
+			},
+			"lima": {
+				name: "lima",
+				icon: lima,
 			},
 		},
 	},
@@ -1037,6 +1106,10 @@ const glassware = {
 				name: "albahaca",
 				icon: albahaca,
 			},
+			"lima": {
+				name: "lima",
+				icon: lima,
+			},
 		},
 	},
 	"sling": {
@@ -1089,6 +1162,10 @@ const glassware = {
 			"basil": {
 				name: "albahaca",
 				icon: albahaca,
+			},
+			"lima": {
+				name: "lima",
+				icon: lima,
 			},
 		},
 	},
@@ -1143,6 +1220,10 @@ const glassware = {
 				name: "albahaca",
 				icon: albahaca,
 			},
+			"lima": {
+				name: "lima",
+				icon: lima,
+			},
 		},
 	},
 	"sour": {
@@ -1195,6 +1276,10 @@ const glassware = {
 			"basil": {
 				name: "albahaca",
 				icon: albahaca,
+			},
+			"lima": {
+				name: "lima",
+				icon: lima,
 			},
 		},
 	},
@@ -1249,6 +1334,10 @@ const glassware = {
 				name: "albahaca",
 				icon: albahaca,
 			},
+			"lima": {
+				name: "lima",
+				icon: lima,
+			},
 		},
 	},
 	"tiki": {
@@ -1301,6 +1390,10 @@ const glassware = {
 			"basil": {
 				name: "albahaca",
 				icon: albahaca,
+			},
+			"lima": {
+				name: "lima",
+				icon: lima,
 			},
 		},
 	},
@@ -1355,6 +1448,10 @@ const glassware = {
 				name: "albahaca",
 				icon: albahaca,
 			},
+			"lima": {
+				name: "lima",
+				icon: lima,
+			},
 		},
 	},
 	"rocks": {
@@ -1407,6 +1504,10 @@ const glassware = {
 			"basil": {
 				name: "albahaca",
 				icon: albahaca,
+			},
+			"lima": {
+				name: "lima",
+				icon: lima,
 			},
 		},
 	},

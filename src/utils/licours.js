@@ -43,13 +43,77 @@ const licours = {
 		name: "génépy liqueur",
 		color: "#facc02",
 	},
-	"light white rum (charcoal-filtered 1-4 years old)": {
-		name: "light white rum (charcoal-filtered 1-4 years old)",
+	"sugar syrup \"rich\"": {
+		name: "sugar syrup \"rich\"",
+		color: "#ecedea",
+	},
+	"blended scotch whisky": {
+		name: "blended scotch whisky",
+		color: "#cf6d04",
+	},
+	"ginger liqueur": {
+		name: "ginger liqueur",
+		color: "#b23b02",
+	},
+	"peated single malt whisky": {
+		name: "peated single malt whisky",
+		color: "#aa3901",
+	},
+	"lemon juice": {
+		name: "lemon juice",
+		color: "#d5d4aa",
+	},
+	"honey syrup": {
+		name: "honey syrup",
+		color: "#e9ad03",
+	},
+	"light white rum": {
+		name: "light white rum",
 		color: "#ececec",
 	},
-	"Sugar syrup \"rich\"": {
-		name: "Sugar syrup \"rich\"",
-		color: "#ecedea",
+	"triple sec liqueur": {
+		name: "triple sec liqueur",
+		color: "#f7f7f7",
+	},
+	"agave syrup": {
+		name: "agave syrup",
+		color: "#da8f03",
+	},
+	"saline solution": {
+		name: "saline solution",
+		color: "#f7f6f4",
+	},
+	"reposado tequila": {
+		name: "reposado tequila",
+		color: "#f5c034",
+	},
+	"soda water": {
+		name: "soda water",
+		color: "#f6f6f6",
+	},
+	"clara de huevo": {
+		name: "clara de huevo",
+		color: "#fdfcff",
+	},
+	"vino espumoso": {
+		name: "vino espumoso",
+		color: "#ebb89d",
+	},
+	"elderflower liqueur": {
+		name: "elderflower liqueur",
+		color: "#fae6b2",
+	},
+	"chardonnay white wine": {
+		name: "chardonnay white wine",
+		color: "#c9bb3e",
+	},
+	"dry vermouth": {
+		name: "dry vermouth",
+		color: "#f5f6f1",
+	},
+	"vermouth antica": {
+		name: "vermouth antica",
+		color: "#640305",
 	},
 };
 

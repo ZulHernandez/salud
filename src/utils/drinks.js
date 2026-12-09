@@ -135,9 +135,9 @@ const drinks = {
 		},
 		ingredients: [
 			{ alcohol: licours["mineral water"], quantity: 7.5 },
-			{ alcohol: licours["Sugar syrup \"rich\""], quantity: 10 },
+			{ alcohol: licours["sugar syrup \"rich\""], quantity: 10 },
 			{ alcohol: licours["lime juice"], quantity: 15 },
-			{ alcohol: licours["light white rum (charcoal-filtered 1-4 years old)"], quantity: 50 },
+			{ alcohol: licours["light white rum"], quantity: 50 },
 		],
 		ganish: [
 			glassware["coupe - coupette - champagne"].ganish.lemon,
@@ -160,13 +160,307 @@ const drinks = {
 			"adorna con una rodaja de limón",
 		],
 		historia: [
-			"Mi propia fórmula probada y con alto contenido de ron: 10 partes de ron por 3 partes de lima por 2 partes de azúcar. Esta es mi receta preferida cuando preparo un Daiquiri puro con un ron blanco claro seco (filtrado con carbón). Cuando uso un ron con más cuerpo, sigo una receta de Daiquiri 6:2:1, que se adapta mejor a los rones \"dorados\".",
 		],
 		nutricion: [
 		],
 		referencias: [
 		],
 		mix_color: "#e1dcd2",
+	},
+	"penicillin": {
+		name: "penicillin",
+		glass: {
+			name: "old fashioned",
+			glass: glassware["old fashioned"],
+		},
+		ingredients: [
+			{ alcohol: licours["honey syrup"], quantity: 20 },
+			{ alcohol: licours["lemon juice"], quantity: 20 },
+			{ alcohol: licours["peated single malt whisky"], quantity: 10 },
+			{ alcohol: licours["ginger liqueur"], quantity: 15 },
+			{ alcohol: licours["blended scotch whisky"], quantity: 45 },
+		],
+		ganish: [
+			glassware["old fashioned"].ganish.ice_cube,
+			glassware["old fashioned"].ganish.ginger,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 220,
+			alcVol: 17.91,
+		},
+		preparacion: [
+			"enfría previamente un old fashioned glass",
+			"prepara un poco de gengibre azucarado como tooping",
+		],
+		servir: [
+			"agita todos los ingredientes con hielo",
+			"cuela el liquido en el vaso pre-enfriado, preferentemente sobre un bloque de hielo grande para mantener la temperatura",
+		],
+		adorno: [
+			"adorna con el cubo de gengibre azucarado",
+		],
+		historia: [
+			"adaptado de una receta de 2005 creada por Sam Ross en Milk & Honey en Manhattan, Nueva York. La receta original de Sam (abajo) requiere ¾ oz de jarabe de miel y jengibre en lugar de licor de jengibre y miel (ver más abajo).",
+			"creé esta versión del clásico contemporáneo de Sam en marzo de 2009, usando licor de jengibre para evitar la molestia de hacer jarabe de miel de jengibre. Con un buen licor, conserva gran parte de las especias del jengibre, pero en una forma más suave que el calor del jugo de jengibre fresco.",
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#b8a169",
+	},
+	"margarita": {
+		name: "margarita",
+		glass: {
+			name: "old fashioned",
+			glass: glassware["old fashioned"],
+		},
+		ingredients: [
+			{ alcohol: licours["saline solution"], quantity: 0.5 },
+			{ alcohol: licours["agave syrup"], quantity: 5 },
+			{ alcohol: licours["lime juice"], quantity: 22.5 },
+			{ alcohol: licours["triple sec liqueur"], quantity: 22.5 },
+			{ alcohol: licours["reposado tequila"], quantity: 45 },
+		],
+		ganish: [
+			glassware["old fashioned"].ganish.ice_cube,
+			glassware["old fashioned"].ganish.lemon,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 167,
+			alcVol: 20.2,
+		},
+		preparacion: [
+			"enfría previamente un old fashioned glass",
+			"escarcha el vaso con sal y jugo de limón o naranja",
+			"prepara una rodaja de limón",
+		],
+		servir: [
+			"agita todos los ingredientes con hielo",
+			"cuela en el vaso lleno de hielo",
+		],
+		adorno: [
+			"adorna con una rodaja de limón",
+		],
+		historia: [
+			"La receta tradicional de Margarita es 2 partes de tequila, 1 parte de triple sec y 1 parte de jugo de limón. Esto produce un cóctel un poco ácido, y la dulzura del triple sec no equilibra del todo la acidez de la lima. Por eso, dependiendo de la acidez de las limas, me gusta añadir una cuchara (5 ml) de sirope de agave para realzar el sabor y mejorar el equilibrio de la bebida.",
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#c6beaa",
+	},
+	"South Side Rickey": {
+		name: "South Side Rickey",
+		glass: {
+			name: "collins",
+			glass: glassware["collins"],
+		},
+		ingredients: [
+			{ alcohol: licours["soda water"], quantity: 40 },
+			{ alcohol: licours["sugar syrup \"rich\""], quantity: 22.5 },
+			{ alcohol: licours["lime juice"], quantity: 30 },
+			{ alcohol: licours["london dry gin"], quantity: 60 },
+		],
+		ganish: [
+			glassware["collins"].ganish.ice_cube,
+			glassware["collins"].ganish.lemon,
+			glassware["collins"].ganish.mint,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: null,
+			alcVol: null,
+		},
+		preparacion: [
+			"enfría previamente un collins",
+			"prepara una rodaja de limón y algunas hojas de menta",
+		],
+		servir: [
+			"agita el gin, el sirope, el jugo de limón y algunas hojas de menta con hielo",
+			"cuela en el vaso lleno de hielo",
+			"termina de llenar el vaso con agua gasificada",
+		],
+		adorno: [
+			"adrona con un rodaja de limón y algunas hojas de menta",
+		],
+		historia: [
+			"El clásico South Side Fizz sirvió como Ricky. (Las efervescencias se sirven en vasos altos sin hielo, mientras que los Rickeys se sirven sobre hielo picado)",
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#e9e2c6",
+	},
+	"mezcal margarita": {
+		name: "mezcal margarita",
+		glass: {
+			name: "old fashioned",
+			glass: glassware["old fashioned"],
+		},
+		ingredients: [
+			{ alcohol: licours["saline solution"], quantity: 0.5 },
+			{ alcohol: licours["agave syrup"], quantity: 5 },
+			{ alcohol: licours["lime juice"], quantity: 22.5 },
+			{ alcohol: licours["triple sec liqueur"], quantity: 22.5 },
+			{ alcohol: licours["mezcal cristalino"], quantity: 45 },
+		],
+		ganish: [
+			glassware["old fashioned"].ganish.ice_cube,
+			glassware["old fashioned"].ganish.lemon,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 163,
+			alcVol: 21.59,
+		},
+		preparacion: [
+			"enfría previamente un old fashioned",
+			"prepara una rodaja de limón",
+		],
+		servir: [
+			"agita todos los ingredientes con hielo",
+			"cuela en el vaso lleno de hielo",
+		],
+		adorno: [
+			"adorna con la rodaja de limón",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#e8e0cd",
+	},
+	"sabot": {
+		name: "sabot",
+		glass: {
+			name: "coupe - coupette - champagne",
+			glass: glassware["coupe - coupette - champagne"],
+		},
+		ingredients: [
+			{ alcohol: licours["vino espumoso"], quantity: 22.5 },
+			{ alcohol: licours["clara de huevo"], quantity: 15 },
+			{ alcohol: licours["sugar syrup \"rich\""], quantity: 10 },
+			{ alcohol: licours["lemon juice"], quantity: 22.5 },
+			{ alcohol: licours["triple sec liqueur"], quantity: 22.5 },
+			{ alcohol: licours["london dry gin"], quantity: 45 },
+		],
+		ganish: [
+			glassware["coupe - coupette - champagne"].ganish.lima,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 209,
+			alcVol: 16.17,
+		},
+		preparacion: [
+			"enfría previamente la copa",
+			"prepara una adorno de cascara de lima",
+		],
+		servir: [
+			"agita el gin, el triple sec liqueur, el jugo de lima, el sirope de azucar y las claras de huevo con hielo",
+			"ya agitado, retira el hielo y vuelve a agitar para emulsificar la mezcla",
+			"cuela en la copa fría",
+			"termina de llenar la copa con vino espumoso",
+		],
+		adorno: [
+			"exprime un poco de la cascara de lima sobre el trago y usa la cascara como adorno",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#d1cabc",
+	},
+	"left bank martini": {
+		name: "left bank martini",
+		glass: {
+			name: "coupe - coupette - champagne",
+			glass: glassware["coupe - coupette - champagne"],
+		},
+		ingredients: [
+			{ alcohol: licours["dry vermouth"], quantity: 7.5 },
+			{ alcohol: licours["chardonnay white wine"], quantity: 15 },
+			{ alcohol: licours["elderflower liqueur"], quantity: 15 },
+			{ alcohol: licours["london dry gin"], quantity: 60 },
+		],
+		ganish: [
+			glassware["coupe - coupette - champagne"].ganish.lemon,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 190,
+			alcVol: 24.93,
+		},
+		preparacion: [
+			"enfría previamente una copa",
+			"prepara una cascara de limón enredada",
+		],
+		servir: [
+			"mezcla todos los ingredientes con hielo",
+			"cuela en la copa fría",
+		],
+		adorno: [
+			"exprime un poc de la cascara en el trago y usa la cascara como adorno",
+		],
+		historia: [
+		],
+		nutricion: [
+			"la receta contiene los siguientes alérgenos: vino blanco Chardonnay (Chablis), vermut seco — dióxido de azufre/sulfitos",
+		],
+		referencias: [
+		],
+		mix_color: "#dcd1c5",
+	},
+	"new york minute": {
+		name: "new york minute",
+		glass: {
+			name: "coupe - coupette - champagne",
+			glass: glassware["coupe - coupette - champagne"],
+		},
+		ingredients: [
+			{ alcohol: licours["sugar syrup \"rich\""], quantity: 5 },
+			{ alcohol: licours["maraschino liqueur"], quantity: 15 },
+			{ alcohol: licours["vermouth antica"], quantity: 20 },
+			{ alcohol: licours["reposado tequila"], quantity: 52.5 },
+		],
+		ganish: [
+			glassware["coupe - coupette - champagne"].ganish.orange,
+			glassware["coupe - coupette - champagne"].ganish.coffe_beans,
+			glassware["coupe - coupette - champagne"].ganish.lima,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 201,
+			alcVol: 23.85,
+		},
+		preparacion: [
+			"enfría previamente una copa",
+			"prepara cascara de lima, cascara de naranja y granos de cafe tostado",
+		],
+		servir: [
+			"mezcla todos los ingredientes con hielo",
+			"cuela en la copa fría",
+		],
+		adorno: [
+			"exprime la cascara de naranja y lima y descarta",
+			"agrega 3 granos de café tostado como topping",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#e95e02",
 	},
 };
 
