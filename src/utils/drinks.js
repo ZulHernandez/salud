@@ -67,25 +67,44 @@ const drinks = {
 	"last word": {
 		name: "last word",
 		glass: {
-			name: vaso[1],
-			glass: glassware[vaso[1]],
+			name: "coupe - coupette - champagne",
+			glass: glassware["coupe - coupette - champagne"],
 		},
 		ingredients: [
-			{ alcohol: licours["agua"], quantity: 10, chill: true },
-			{ alcohol: licours["jugo de limon"], quantity: 20 },
-			{ alcohol: licours["luxardo maraschino"], quantity: 20 },
-			{ alcohol: licours["licor de hierbas"], quantity: 20 },
+			{ alcohol: licours["water"], quantity: 7.5, chill: true },
+			{ alcohol: licours["lime juice"], quantity: 20 },
+			{ alcohol: licours["maraschino liqueur"], quantity: 20 },
+			{ alcohol: licours["herbal liqueur"], quantity: 20 },
 			{ alcohol: licours["london dry gin"], quantity: 30 },
 		],
 		ganish: [
-			glassware[vaso[1]].ganish.cherries,
+			glassware["coupe - coupette - champagne"].ganish.lemon,
+			glassware["coupe - coupette - champagne"].ganish.cherries,
 		],
 		unity: "ml",
 		infoAli: {
 			calories: 185,
 			alcVol: 21.88,
 		},
-		...contenidoPendienteTrago(),
+		preparacion: [
+			"enfría una coupe previamente",
+			"prepara un poco de ralladura de limón y ensarta algunas cerezas marrasquino en un palito como topping",
+		],
+		servir: [
+			"agita todos los ingredientes con hielo",
+			"cuela el líquido en la copa fría",
+		],
+		adorno: [
+			"exprime un poco de la cascara de limón sobre el trago y descarta",
+			"coloca las cereza ensartadas como adorno final",
+		],
+		historia: [
+			"La referencia escrita más antigua conocida a la Última Palabra se encuentra entre una lista de nombres de cócteles en un menú de recuerdo enviado a los miembros del Detroit Athletic Club con la edición de julio-agosto de 1916 de su revista. No hay receta adjunta, solo el nombre del cóctel y su precio respectivo entre los demás cócteles enumerados. A 35 centavos, la última palabra cuesta el doble del precio de un Manhattan.",
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
 		mix_color: "#D1CAAA",
 	},
 	"naked & famous": {
@@ -95,7 +114,7 @@ const drinks = {
 			glass: glassware[vaso[2]],
 		},
 		ingredients: [
-			{ alcohol: licours["jugo de limon"], quantity: 22.5 },
+			{ alcohol: licours["lime juice"], quantity: 22.5 },
 			{ alcohol: licours["licor de genepi"], quantity: 22.5 },
 			{ alcohol: licours["aperol"], quantity: 22.5 },
 			{ alcohol: licours["mezcal"], quantity: 22.5 },
@@ -118,9 +137,9 @@ const drinks = {
 			glass: glassware[vaso[3]],
 		},
 		ingredients: [
-			{ alcohol: licours["agua"], quantity: 7.5, chill: true },
+			{ alcohol: licours["water"], quantity: 7.5, chill: true },
 			{ alcohol: licours["sirope de azucar"], quantity: 10 },
-			{ alcohol: licours["jugo de limon"], quantity: 15 },
+			{ alcohol: licours["lime juice"], quantity: 15 },
 			{ alcohol: licours["ron blanco"], quantity: 50 },
 		],
 		ganish: [
@@ -142,7 +161,7 @@ const drinks = {
 		},
 		ingredients: [
 			{ alcohol: licours["sirope de miel"], quantity: 20 },
-			{ alcohol: licours["jugo de limon"], quantity: 20 },
+			{ alcohol: licours["lime juice"], quantity: 20 },
 			{ alcohol: licours["single malt whisky"], quantity: 10 },
 			{ alcohol: licours["licor de gengibre"], quantity: 15 },
 			{ alcohol: licours["blended whisky"], quantity: 45 },
@@ -167,7 +186,7 @@ const drinks = {
 		},
 		ingredients: [
 			{ alcohol: licours["sirope de agave"], quantity: 5 },
-			{ alcohol: licours["jugo de limon"], quantity: 22.5 },
+			{ alcohol: licours["lime juice"], quantity: 22.5 },
 			{ alcohol: licours["triple sec"], quantity: 22.5 },
 			{ alcohol: licours["tequila"], quantity: 45 },
 		],
@@ -190,9 +209,9 @@ const drinks = {
 			glass: glassware[vaso[6]],
 		},
 		ingredients: [
-			{ alcohol: licours["agua mineral"], quantity: 40 },
+			{ alcohol: licours["mineral water"], quantity: 40 },
 			{ alcohol: licours["sirope de azucar"], quantity: 22.5 },
-			{ alcohol: licours["jugo de limon"], quantity: 30 },
+			{ alcohol: licours["lime juice"], quantity: 30 },
 			{ alcohol: licours["london dry gin"], quantity: 60 },
 		],
 		ganish: [
@@ -213,7 +232,7 @@ const drinks = {
 		},
 		ingredients: [
 			{ alcohol: licours["sirope de agave"], quantity: 5 },
-			{ alcohol: licours["jugo de limon"], quantity: 22.5 },
+			{ alcohol: licours["lime juice"], quantity: 22.5 },
 			{ alcohol: licours["triple sec"], quantity: 22.5 },
 			{ alcohol: licours["mezcal"], quantity: 45 },
 		],
@@ -239,7 +258,7 @@ const drinks = {
 			{ alcohol: licours["champagne"], quantity: 22.5 },
 			{ alcohol: licours["clara de huevo"], quantity: 15 },
 			{ alcohol: licours["sirope de azucar"], quantity: 10 },
-			{ alcohol: licours["jugo de limon"], quantity: 22.5 },
+			{ alcohol: licours["lime juice"], quantity: 22.5 },
 			{ alcohol: licours["triple sec"], quantity: 22.5 },
 			{ alcohol: licours["london dry gin"], quantity: 45 },
 		],
@@ -285,7 +304,7 @@ const drinks = {
 		},
 		ingredients: [
 			{ alcohol: licours["sirope de azucar"], quantity: 5 },
-			{ alcohol: licours["luxardo maraschino"], quantity: 15 },
+			{ alcohol: licours["maraschino liqueur"], quantity: 15 },
 			{ alcohol: licours["carpano"], quantity: 20 },
 			{ alcohol: licours["tequila"], quantity: 52.5 },
 		],
@@ -307,8 +326,8 @@ const drinks = {
 			glass: glassware[vaso[11]],
 		},
 		ingredients: [
-			{ alcohol: licours["agua"], quantity: 10, chill: true },
-			{ alcohol: licours["luxardo maraschino"], quantity: 10 },
+			{ alcohol: licours["water"], quantity: 10, chill: true },
+			{ alcohol: licours["maraschino liqueur"], quantity: 10 },
 			{ alcohol: licours["amer picon"], quantity: 10 },
 			{ alcohol: licours["vermouth Rosso"], quantity: 15 },
 			{ alcohol: licours["vermouth seco"], quantity: 15 },
@@ -381,10 +400,10 @@ const drinks = {
 			glass: glassware[vaso[14]],
 		},
 		ingredients: [
-			{ alcohol: licours["jugo de limon"], quantity: 20 },
+			{ alcohol: licours["lime juice"], quantity: 20 },
 			{ alcohol: licours["sirope de azucar"], quantity: 10 },
 			{ alcohol: licours["licor de kummel"], quantity: 10 },
-			{ alcohol: licours["licor de hierbas"], quantity: 10 },
+			{ alcohol: licours["herbal liqueur"], quantity: 10 },
 			{ alcohol: licours["tequila blanco"], quantity: 40 },
 		],
 		ganish: [
@@ -405,10 +424,10 @@ const drinks = {
 			glass: glassware[vaso[15]],
 		},
 		ingredients: [
-			{ alcohol: licours["jugo de limon"], quantity: 20 },
+			{ alcohol: licours["lime juice"], quantity: 20 },
 			{ alcohol: licours["sirope de agave"], quantity: 10 },
 			{ alcohol: licours["licor de kummel"], quantity: 7.5 },
-			{ alcohol: licours["licor de hierbas"], quantity: 10 },
+			{ alcohol: licours["herbal liqueur"], quantity: 10 },
 			{ alcohol: licours["tequila blanco"], quantity: 15 },
 			{ alcohol: licours["mezcal"], quantity: 30 },
 		],
@@ -453,7 +472,7 @@ const drinks = {
 		},
 		ingredients: [
 			{ alcohol: licours["sirope de azucar"], quantity: 10 },
-			{ alcohol: licours["jugo de limon"], quantity: 20 },
+			{ alcohol: licours["lime juice"], quantity: 20 },
 			{ alcohol: licours["ron añejo"], quantity: 50 },
 		],
 		ganish: [

@@ -1,20 +1,4 @@
 const licours = {
-	"agua": {
-		name: "agua",
-		color: "#add8e6",
-	},
-	"jugo de limon": {
-		name: "jugo de limon",
-		color: "#fffacd",
-	},
-	"luxardo maraschino": {
-		name: "luxardo maraschino",
-		color: "#ffeef6",
-	},
-	"licor de hierbas": {
-		name: "licor de hierbas",
-		color: "#8fbc8f",
-	},
 	"licor de genepi": {
 		name: "licor de genepi",
 		color: "#556b2f",
@@ -62,10 +46,6 @@ const licours = {
 	"tequila": {
 		name: "tequila",
 		color: "#fff8dc",
-	},
-	"agua mineral": {
-		name: "agua mineral",
-		color: "#add8e6",
 	},
 	"champagne": {
 		name: "champagne",
@@ -154,6 +134,26 @@ const licours = {
 	"vermouth Rosso": {
 		name: "vermouth Rosso",
 		color: "#b80007",
+	},
+	"herbal liqueur": {
+		name: "herbal liqueur",
+		color: "#839304",
+	},
+	"maraschino liqueur": {
+		name: "maraschino liqueur",
+		color: "#eeede9",
+	},
+	"lime juice": {
+		name: "lime juice",
+		color: "#d1c665",
+	},
+	"water": {
+		name: "water",
+		color: "#dfe1e5",
+	},
+	"mineral water": {
+		name: "mineral water",
+		color: "#dfe1e5",
 	},
 };
 
