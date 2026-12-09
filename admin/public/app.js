@@ -424,14 +424,26 @@ function crearListaIngredientes(container, valoresIniciales) {
 		const fila = document.createElement("div");
 		fila.className = "fila-ingrediente";
 		fila.innerHTML = `
+			<div class="orden-botones">
+				<button type="button" class="boton boton--chico" data-accion="subir" title="Subir">▲</button>
+				<button type="button" class="boton boton--chico" data-accion="bajar" title="Bajar">▼</button>
+			</div>
 			<select>
 				<option value="">— licor —</option>
 				${catalogo.licores.map((l) => `<option value="${escapeHtml(l.key)}" ${l.key === ing.alcohol ? "selected" : ""}>${escapeHtml(l.name)}</option>`).join("")}
 			</select>
 			<input type="number" min="0" step="0.5" placeholder="cantidad" value="${ing.quantity ?? ""}" />
 			<label class="chill"><input type="checkbox" ${ing.chill ? "checked" : ""}/> frío</label>
-			<button type="button" class="boton boton--chico">✕</button>`;
-		fila.querySelector("button").addEventListener("click", () => fila.remove());
+			<button type="button" class="boton boton--chico" data-accion="borrar">✕</button>`;
+		fila.querySelector('[data-accion="subir"]').addEventListener("click", () => {
+			const anterior = fila.previousElementSibling;
+			if (anterior) container.insertBefore(fila, anterior);
+		});
+		fila.querySelector('[data-accion="bajar"]').addEventListener("click", () => {
+			const siguiente = fila.nextElementSibling;
+			if (siguiente) container.insertBefore(siguiente, fila);
+		});
+		fila.querySelector('[data-accion="borrar"]').addEventListener("click", () => fila.remove());
 		container.appendChild(fila);
 	}
 	(valoresIniciales && valoresIniciales.length ? valoresIniciales : []).forEach(agregarFila);

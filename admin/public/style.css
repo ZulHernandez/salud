@@ -186,6 +186,13 @@ body {
 .fila-ingrediente input[type="number"] { flex: 1; }
 .fila-ingrediente label.chill { display: flex; align-items: center; gap: 0.3rem; font-weight: 400; white-space: nowrap; }
 
+.orden-botones { display: flex; flex-direction: column; gap: 0.15rem; flex-shrink: 0; }
+.orden-botones .boton {
+	padding: 0.05rem 0.4rem;
+	line-height: 1.1;
+	font-size: 0.7rem;
+}
+
 .toppings-checkboxes { display: flex; flex-wrap: wrap; gap: 0.7rem; }
 .toppings-checkboxes label {
 	display: flex;
