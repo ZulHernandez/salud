@@ -1,25 +1,5 @@
 import glassware from "./glassware";
 import licours from "./licours";
-import { contenidoPendienteTrago } from "./tragoPlaceholder";
-
-let vaso = ["double old fashioned",
-	"coupe - coupette - champagne",
-	"coupe - coupette - champagne",
-	"coupe - coupette - champagne",
-	"old fashioned",
-	"rocks",
-	"collins",
-	"rocks",
-	"coupe - coupette - champagne",
-	"coupe - coupette - champagne",
-	"coupe - coupette - champagne",
-	"coupe - coupette - champagne",
-	"martini",
-	"old fashioned",
-	"coupe - coupette - champagne",
-	"coupe - coupette - champagne",
-	"coupe - coupette - champagne",
-];
 
 const drinks = {
 	"negroni": {
