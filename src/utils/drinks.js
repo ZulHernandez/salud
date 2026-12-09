@@ -127,6 +127,47 @@ const drinks = {
 		],
 		mix_color: "#fb4a00",
 	},
+	"daiquiri": {
+		name: "daiquiri",
+		glass: {
+			name: "coupe - coupette - champagne",
+			glass: glassware["coupe - coupette - champagne"],
+		},
+		ingredients: [
+			{ alcohol: licours["mineral water"], quantity: 7.5 },
+			{ alcohol: licours["Sugar syrup \"rich\""], quantity: 10 },
+			{ alcohol: licours["lime juice"], quantity: 15 },
+			{ alcohol: licours["light white rum (charcoal-filtered 1-4 years old)"], quantity: 50 },
+		],
+		ganish: [
+			glassware["coupe - coupette - champagne"].ganish.lemon,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: null,
+			alcVol: 17.84,
+		},
+		preparacion: [
+			"enfría previamente una coupe",
+			"prepara un poco de cascara de limón y na rodaja de limón",
+		],
+		servir: [
+			"agita todos los ingredientes con hielo",
+			"cuela el liquido en la copa fría",
+		],
+		adorno: [
+			"exprime un poco de cascara sobre el coctel y descarta",
+			"adorna con una rodaja de limón",
+		],
+		historia: [
+			"Mi propia fórmula probada y con alto contenido de ron: 10 partes de ron por 3 partes de lima por 2 partes de azúcar. Esta es mi receta preferida cuando preparo un Daiquiri puro con un ron blanco claro seco (filtrado con carbón). Cuando uso un ron con más cuerpo, sigo una receta de Daiquiri 6:2:1, que se adapta mejor a los rones \"dorados\".",
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#e1dcd2",
+	},
 };
 
 export default drinks;

@@ -43,6 +43,14 @@ const licours = {
 		name: "génépy liqueur",
 		color: "#facc02",
 	},
+	"light white rum (charcoal-filtered 1-4 years old)": {
+		name: "light white rum (charcoal-filtered 1-4 years old)",
+		color: "#ececec",
+	},
+	"Sugar syrup \"rich\"": {
+		name: "Sugar syrup \"rich\"",
+		color: "#ecedea",
+	},
 };
 
 export default licours;
