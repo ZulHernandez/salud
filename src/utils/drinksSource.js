@@ -49,7 +49,17 @@ let promesaCatalogo;
 
 export function getCatalogoPromise() {
 	if (!promesaCatalogo) {
-		promesaCatalogo = fetch(URL_CATALOGO)
+		// "no-store": jsDelivr cachea el JSON con un max-age de varios días
+		// pensado para el navegador, y eso es justo lo que no queremos aquí
+		// -el catálogo puede cambiar (renombrar un licor/vaso, borrar un
+		// trago) sin volver a desplegar el sitio, así que cada carga debe
+		// ir a la red de verdad en vez de servir del disco local lo que
+		// se haya guardado hace días, aunque ya no coincida con el
+		// glassware/licours empaquetado en el bundle actual. La purga de
+		// jsDelivr (ver publish-drinks-data.yml) ya se encarga de que esa
+		// red sirva lo nuevo; esto solo evita que el propio navegador se
+		// quede pegado con una copia vieja sin siquiera intentarlo.
+		promesaCatalogo = fetch(URL_CATALOGO, { cache: "no-store" })
 			.then((res) => {
 				if (!res.ok) {
 					throw new Error(`No se pudo cargar el catálogo (HTTP ${res.status})`);
