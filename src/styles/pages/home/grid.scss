@@ -30,6 +30,14 @@
         15px -15px 30px 0 rgba(230, 230, 230, 0.05) inset,
         -15px -15px 30px 0 rgba(255, 255, 255, 0.225) inset,
         15px 15px 38px 0 rgba(230, 230, 230, 0.225) inset;
+    // Por defecto se ve ya mezclado (el color de fondo mix_color del
+    // div -liquid-fill, ver CoViewer); recién al hacer hover/focus se
+    // revela la separación por capas de cada ingrediente.
+    &:not(:hover):not(:focus-within):not(:active) {
+        .grid-viewer-liquid-layer {
+            background-color: transparent !important;
+        }
+    }
     &:hover,
     &:focus-within,
     &:active {
@@ -43,9 +51,6 @@
             -15px -15px 30px 0 rgba(255, 255, 255, 0.9) inset,
             15px 15px 38px 0 rgba(230, 230, 230, 0.9) inset;
 
-        .grid-viewer-liquid-layer {
-            background-color: transparent !important;
-        }
         // 3rem -> 3.2rem acá era justo lo que, en la cuadrícula angosta
         // (2-3 columnas), podía empujar un nombre a una línea más y
         // cambiar el alto de esa card frente a sus vecinas al pasar el
@@ -99,6 +104,9 @@
             height: 20rem;
             position: relative;
             z-index: 0;
+        }
+        &-liquid-layer {
+            transition: background-color 0.3s ease;
         }
         &-liquid {
             mix-blend-mode: multiply;
