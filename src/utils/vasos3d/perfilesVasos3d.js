@@ -827,13 +827,44 @@ export function obtenerRadioMaximo(perfilVaso) {
 // `liquidBottom` (se verificó contra varios vasos reales, ej. rocks,
 // shot, mule, margarita: coincide exacto), así que la única variable real
 // que falta reflejar en 2D es el hueco entre `liquidTop` y el borde.
+// Copas con tallo (base -> tallo angosto -> copa): dejan a propósito más
+// espacio de cabeza que un vaso recto, tanto para airear/oler el trago
+// como por convención de servicio, así que la fracción que ya sale del
+// cálculo de abajo se deja tal cual para estas. Todo nombre de vaso que
+// NO esté en esta lista (rocks, collins, highball, mule, tea cup, tiki,
+// etc. -incluye vasos con pie/pedestal como poco grande, que no tienen un
+// tallo angosto real-) es un vaso "derecho" sin tallo, que en la vida
+// real se llena bastante más cerca del borde.
+const VASOS_COPA = new Set([
+	"martini",
+	"coupe - coupette - champagne",
+	"nick & nora",
+	"margarita",
+	"flute",
+	"globet - wine",
+	"copita - sherry",
+	"sour",
+	"snifer - brandy",
+]);
+
+// Empujón fijo que se le suma a la fracción ya calculada para los vasos
+// SIN tallo (ver VASOS_COPA arriba): no cambia la fórmula en sí -sigue
+// siendo el mismo espacio de cabeza real de cada perfil 3D-, solo corrige
+// que, a ojo, un vaso recto se ve más vacío de lo que debería frente a una
+// copa con la misma fracción numérica.
+const EMPUJE_LLENADO_VASOS = 0.15;
+
 export function obtenerFraccionLlenado(nombreVaso) {
 	const perfil = obtenerPerfilVaso(nombreVaso);
 	const { altura, liquidBottom, liquidTop } = perfil;
 	const fondoCaja = altura - liquidBottom;
 	if (fondoCaja <= 0) return 1;
 	const fraccion = (liquidTop - liquidBottom) / fondoCaja;
-	return Math.min(1, Math.max(0.5, fraccion));
+	const alias = ALIAS_VASOS[nombreVaso] || nombreVaso;
+	const fraccionAjustada = VASOS_COPA.has(alias)
+		? fraccion
+		: fraccion + EMPUJE_LLENADO_VASOS;
+	return Math.min(1, Math.max(0.5, fraccionAjustada));
 }
 
 export default PERFILES_VASOS;
