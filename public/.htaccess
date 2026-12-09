@@ -1,0 +1,9 @@
+# SPA fallback: cualquier ruta que no sea un archivo o carpeta real
+# (/trago/negroni, etc.) se sirve con index.html para que React Router
+# la resuelva del lado del cliente.
+RewriteEngine On
+RewriteBase /
+RewriteRule ^index\.html$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /index.html [L]
