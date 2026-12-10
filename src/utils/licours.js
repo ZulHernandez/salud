@@ -115,6 +115,30 @@ const licours = {
 		name: "vermouth antica",
 		color: "#640305",
 	},
+	"light gold rum": {
+		name: "light gold rum",
+		color: "#ee9a03",
+	},
+	"straight rye whiskey": {
+		name: "straight rye whiskey",
+		color: "#bc4a02",
+	},
+	"rosso vermouth": {
+		name: "rosso vermouth",
+		color: "#811903",
+	},
+	"amer picon": {
+		name: "amer picon",
+		color: "#121212",
+	},
+	"sake": {
+		name: "sake",
+		color: "#eee2d6",
+	},
+	"jarana fino sherry": {
+		name: "jarana fino sherry",
+		color: "#ae8654",
+	},
 };
 
 export default licours;

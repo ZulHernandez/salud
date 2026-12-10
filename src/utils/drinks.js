@@ -462,6 +462,125 @@ const drinks = {
 		],
 		mix_color: "#e95e02",
 	},
+	"daiquiri no. 1": {
+		name: "daiquiri no. 1",
+		glass: {
+			name: "coupe - coupette - champagne",
+			glass: glassware["coupe - coupette - champagne"],
+		},
+		ingredients: [
+			{ alcohol: licours["sugar syrup \"rich\""], quantity: 10 },
+			{ alcohol: licours["lime juice"], quantity: 20 },
+			{ alcohol: licours["light gold rum"], quantity: 60 },
+		],
+		ganish: [
+			glassware["coupe - coupette - champagne"].ganish.lemon,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 165,
+			alcVol: 19.61,
+		},
+		preparacion: [
+			"enfría previamente una copa",
+			"prepara una rodaja de limón",
+		],
+		servir: [
+			"agita todos los ingredientes con hielo",
+			"cuela en una copa fría",
+		],
+		adorno: [
+			"adorna con la rodaja de limón",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#e9e0c5",
+	},
+	"brooklyn (perfect)": {
+		name: "brooklyn (perfect)",
+		glass: {
+			name: "coupe - coupette - champagne",
+			glass: glassware["coupe - coupette - champagne"],
+		},
+		ingredients: [
+			{ alcohol: licours["water"], quantity: 10 },
+			{ alcohol: licours["maraschino liqueur"], quantity: 10 },
+			{ alcohol: licours["amer picon"], quantity: 10 },
+			{ alcohol: licours["rosso vermouth"], quantity: 15 },
+			{ alcohol: licours["dry vermouth"], quantity: 15 },
+			{ alcohol: licours["straight rye whiskey"], quantity: 45 },
+		],
+		ganish: [
+			glassware["coupe - coupette - champagne"].ganish.cherries,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 199,
+			alcVol: 24.67,
+		},
+		preparacion: [
+			"enfría previamente una copa",
+			"prepara algunas cerezas maraschino",
+		],
+		servir: [
+			"mezcla todos los ingredientes con hielo",
+			"cuela en una copa fría",
+		],
+		adorno: [
+			"adorna con algunas cerezas",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#7c0c09",
+	},
+	"damn it jimmy": {
+		name: "damn it jimmy",
+		glass: {
+			name: "martini",
+			glass: glassware["martini"],
+		},
+		ingredients: [
+			{ alcohol: licours["sugar syrup \"rich\""], quantity: 5 },
+			{ alcohol: licours["dry vermouth"], quantity: 7.5, chill: true },
+			{ alcohol: licours["jarana fino sherry"], quantity: 7.5, chill: true },
+			{ alcohol: licours["light white rum"], quantity: 45 },
+			{ alcohol: licours["sake"], quantity: 45, chill: true },
+		],
+		ganish: [
+			glassware["martini"].ganish.olives_chesse,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 175,
+			alcVol: 19.81,
+		},
+		preparacion: [
+			"enfría previamente un vaso martini",
+			"prepara una aceitunas verdes con centro relleno de queso azul",
+		],
+		servir: [
+			"mezcla los ingredientes con hielo",
+			"cuela en el vaso frío",
+		],
+		adorno: [
+			"ensarta algunas de tus aceitunas y decora el trago",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#b2a7a6",
+	},
 };
 
 export default drinks;

@@ -541,5 +541,148 @@
 		"historia": [],
 		"nutricion": [],
 		"referencias": []
+	},
+	"daiquiri no. 1": {
+		"glass": "coupe - coupette - champagne",
+		"ingredients": [
+			{
+				"alcohol": "sugar syrup \"rich\"",
+				"quantity": 10
+			},
+			{
+				"alcohol": "lime juice",
+				"quantity": 20
+			},
+			{
+				"alcohol": "light gold rum",
+				"quantity": 60
+			}
+		],
+		"ganish": [
+			"lemon"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": 165,
+			"alcVol": 19.61
+		},
+		"mix_color": "#e9e0c5",
+		"preparacion": [
+			"enfría previamente una copa",
+			"prepara una rodaja de limón"
+		],
+		"servir": [
+			"agita todos los ingredientes con hielo",
+			"cuela en una copa fría"
+		],
+		"adorno": [
+			"adorna con la rodaja de limón"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
+	},
+	"brooklyn (perfect)": {
+		"glass": "coupe - coupette - champagne",
+		"ingredients": [
+			{
+				"alcohol": "water",
+				"quantity": 10
+			},
+			{
+				"alcohol": "maraschino liqueur",
+				"quantity": 10
+			},
+			{
+				"alcohol": "amer picon",
+				"quantity": 10
+			},
+			{
+				"alcohol": "rosso vermouth",
+				"quantity": 15
+			},
+			{
+				"alcohol": "dry vermouth",
+				"quantity": 15
+			},
+			{
+				"alcohol": "straight rye whiskey",
+				"quantity": 45
+			}
+		],
+		"ganish": [
+			"cherries"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": 199,
+			"alcVol": 24.67
+		},
+		"mix_color": "#7c0c09",
+		"preparacion": [
+			"enfría previamente una copa",
+			"prepara algunas cerezas maraschino"
+		],
+		"servir": [
+			"mezcla todos los ingredientes con hielo",
+			"cuela en una copa fría"
+		],
+		"adorno": [
+			"adorna con algunas cerezas"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
+	},
+	"damn it jimmy": {
+		"glass": "martini",
+		"ingredients": [
+			{
+				"alcohol": "sugar syrup \"rich\"",
+				"quantity": 5
+			},
+			{
+				"alcohol": "dry vermouth",
+				"quantity": 7.5,
+				"chill": true
+			},
+			{
+				"alcohol": "jarana fino sherry",
+				"quantity": 7.5,
+				"chill": true
+			},
+			{
+				"alcohol": "light white rum",
+				"quantity": 45
+			},
+			{
+				"alcohol": "sake",
+				"quantity": 45,
+				"chill": true
+			}
+		],
+		"ganish": [
+			"olives_chesse"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": 175,
+			"alcVol": 19.81
+		},
+		"mix_color": "#b2a7a6",
+		"preparacion": [
+			"enfría previamente un vaso martini",
+			"prepara una aceitunas verdes con centro relleno de queso azul"
+		],
+		"servir": [
+			"mezcla los ingredientes con hielo",
+			"cuela en el vaso frío"
+		],
+		"adorno": [
+			"ensarta algunas de tus aceitunas y decora el trago"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
 	}
 }
