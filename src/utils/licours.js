@@ -93,7 +93,7 @@ const licours = {
 	},
 	"clara de huevo": {
 		name: "clara de huevo",
-		color: "#fdfcff",
+		color: "#f6d38a",
 	},
 	"vino espumoso": {
 		name: "vino espumoso",
@@ -190,6 +190,14 @@ const licours = {
 	"rouge light quinquina": {
 		name: "rouge light quinquina",
 		color: "#510202",
+	},
+	"ginger ale": {
+		name: "ginger ale",
+		color: "#d3c094",
+	},
+	"cola": {
+		name: "cola",
+		color: "#370202",
 	},
 };
 

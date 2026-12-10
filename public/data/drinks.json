@@ -1149,5 +1149,64 @@
 		"historia": [],
 		"nutricion": [],
 		"referencias": []
+	},
+	"fruit Cup No.1 (gin based & Pimm's Cup-like)": {
+		"glass": "collins",
+		"ingredients": [
+			{
+				"alcohol": "cola",
+				"quantity": 60,
+				"chill": true
+			},
+			{
+				"alcohol": "ginger ale",
+				"quantity": 60,
+				"chill": true
+			},
+			{
+				"alcohol": "rosso vermouth",
+				"quantity": 22.5,
+				"chill": true
+			},
+			{
+				"alcohol": "dry curaçao liqueur",
+				"quantity": 22.5
+			},
+			{
+				"alcohol": "london dry gin",
+				"quantity": 22.5
+			}
+		],
+		"ganish": [
+			"ice_cube",
+			"lemon",
+			"orange",
+			"mint",
+			"fresa"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": 205,
+			"alcVol": 10.7
+		},
+		"mix_color": "#7f2d08",
+		"preparacion": [
+			"enfría previamente un collins",
+			"prepara rodajas de lima, naranja y rebanadas de fresa más hojas de menta"
+		],
+		"servir": [
+			"vierte todos los líquidos dentro del vaso",
+			"llena la mitad del vaso con hielo",
+			"agrega los frutos",
+			"llena a tope con más hielo"
+		],
+		"adorno": [
+			"termina el trago con las hojas de menta"
+		],
+		"historia": [],
+		"nutricion": [
+			"La receta contiene los siguientes alérgenos: Rosso/rouge/vermut dulce (di Torino) — Dióxido de azufre/Sulfitos"
+		],
+		"referencias": []
 	}
 }

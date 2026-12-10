@@ -86,6 +86,7 @@ import albahaca from "../assets/icons/ganish/basil.svg";
 import lima from "../assets/icons/ganish/lima.svg";
 import aceituna from "../assets/icons/ganish/aceituna.svg";
 import frambuesa from "../assets/icons/ganish/frambuesa.svg";
+import fresa from "../assets/icons/ganish/fresa.svg";
 
 const glassware = {
 	"absinthe": {
@@ -150,6 +151,10 @@ const glassware = {
 			"frambuesa": {
 				name: "frambuesa",
 				icon: frambuesa,
+			},
+			"fresa": {
+				name: "fresa",
+				icon: fresa,
 			},
 		},
 	},
@@ -216,6 +221,10 @@ const glassware = {
 				name: "frambuesa",
 				icon: frambuesa,
 			},
+			"fresa": {
+				name: "fresa",
+				icon: fresa,
+			},
 		},
 	},
 	"collins": {
@@ -280,6 +289,10 @@ const glassware = {
 			"frambuesa": {
 				name: "frambuesa",
 				icon: frambuesa,
+			},
+			"fresa": {
+				name: "fresa",
+				icon: fresa,
 			},
 		},
 	},
@@ -346,6 +359,10 @@ const glassware = {
 				name: "frambuesa",
 				icon: frambuesa,
 			},
+			"fresa": {
+				name: "fresa",
+				icon: fresa,
+			},
 		},
 	},
 	"coupe - coupette - champagne": {
@@ -410,6 +427,10 @@ const glassware = {
 			"frambuesa": {
 				name: "frambuesa",
 				icon: frambuesa,
+			},
+			"fresa": {
+				name: "fresa",
+				icon: fresa,
 			},
 		},
 	},
@@ -476,6 +497,10 @@ const glassware = {
 				name: "frambuesa",
 				icon: frambuesa,
 			},
+			"fresa": {
+				name: "fresa",
+				icon: fresa,
+			},
 		},
 	},
 	"flute": {
@@ -540,6 +565,10 @@ const glassware = {
 			"frambuesa": {
 				name: "frambuesa",
 				icon: frambuesa,
+			},
+			"fresa": {
+				name: "fresa",
+				icon: fresa,
 			},
 		},
 	},
@@ -606,6 +635,10 @@ const glassware = {
 				name: "frambuesa",
 				icon: frambuesa,
 			},
+			"fresa": {
+				name: "fresa",
+				icon: fresa,
+			},
 		},
 	},
 	"highball - hi ball": {
@@ -670,6 +703,10 @@ const glassware = {
 			"frambuesa": {
 				name: "frambuesa",
 				icon: frambuesa,
+			},
+			"fresa": {
+				name: "fresa",
+				icon: fresa,
 			},
 		},
 	},
@@ -736,6 +773,10 @@ const glassware = {
 				name: "frambuesa",
 				icon: frambuesa,
 			},
+			"fresa": {
+				name: "fresa",
+				icon: fresa,
+			},
 		},
 	},
 	"julep": {
@@ -800,6 +841,10 @@ const glassware = {
 			"frambuesa": {
 				name: "frambuesa",
 				icon: frambuesa,
+			},
+			"fresa": {
+				name: "fresa",
+				icon: fresa,
 			},
 		},
 	},
@@ -866,6 +911,10 @@ const glassware = {
 				name: "frambuesa",
 				icon: frambuesa,
 			},
+			"fresa": {
+				name: "fresa",
+				icon: fresa,
+			},
 		},
 	},
 	"martini": {
@@ -930,6 +979,10 @@ const glassware = {
 			"frambuesa": {
 				name: "frambuesa",
 				icon: frambuesa,
+			},
+			"fresa": {
+				name: "fresa",
+				icon: fresa,
 			},
 		},
 	},
@@ -996,6 +1049,10 @@ const glassware = {
 				name: "frambuesa",
 				icon: frambuesa,
 			},
+			"fresa": {
+				name: "fresa",
+				icon: fresa,
+			},
 		},
 	},
 	"nick & nora": {
@@ -1060,6 +1117,10 @@ const glassware = {
 			"frambuesa": {
 				name: "frambuesa",
 				icon: frambuesa,
+			},
+			"fresa": {
+				name: "fresa",
+				icon: fresa,
 			},
 		},
 	},
@@ -1126,6 +1187,10 @@ const glassware = {
 				name: "frambuesa",
 				icon: frambuesa,
 			},
+			"fresa": {
+				name: "fresa",
+				icon: fresa,
+			},
 		},
 	},
 	"poco grande - piña colada": {
@@ -1190,6 +1255,10 @@ const glassware = {
 			"frambuesa": {
 				name: "frambuesa",
 				icon: frambuesa,
+			},
+			"fresa": {
+				name: "fresa",
+				icon: fresa,
 			},
 		},
 	},
@@ -1256,6 +1325,10 @@ const glassware = {
 				name: "frambuesa",
 				icon: frambuesa,
 			},
+			"fresa": {
+				name: "fresa",
+				icon: fresa,
+			},
 		},
 	},
 	"sling": {
@@ -1320,6 +1393,10 @@ const glassware = {
 			"frambuesa": {
 				name: "frambuesa",
 				icon: frambuesa,
+			},
+			"fresa": {
+				name: "fresa",
+				icon: fresa,
 			},
 		},
 	},
@@ -1386,6 +1463,10 @@ const glassware = {
 				name: "frambuesa",
 				icon: frambuesa,
 			},
+			"fresa": {
+				name: "fresa",
+				icon: fresa,
+			},
 		},
 	},
 	"sour": {
@@ -1450,6 +1531,10 @@ const glassware = {
 			"frambuesa": {
 				name: "frambuesa",
 				icon: frambuesa,
+			},
+			"fresa": {
+				name: "fresa",
+				icon: fresa,
 			},
 		},
 	},
@@ -1516,6 +1601,10 @@ const glassware = {
 				name: "frambuesa",
 				icon: frambuesa,
 			},
+			"fresa": {
+				name: "fresa",
+				icon: fresa,
+			},
 		},
 	},
 	"tiki": {
@@ -1580,6 +1669,10 @@ const glassware = {
 			"frambuesa": {
 				name: "frambuesa",
 				icon: frambuesa,
+			},
+			"fresa": {
+				name: "fresa",
+				icon: fresa,
 			},
 		},
 	},
@@ -1646,6 +1739,10 @@ const glassware = {
 				name: "frambuesa",
 				icon: frambuesa,
 			},
+			"fresa": {
+				name: "fresa",
+				icon: fresa,
+			},
 		},
 	},
 	"rocks": {
@@ -1710,6 +1807,10 @@ const glassware = {
 			"frambuesa": {
 				name: "frambuesa",
 				icon: frambuesa,
+			},
+			"fresa": {
+				name: "fresa",
+				icon: fresa,
 			},
 		},
 	},

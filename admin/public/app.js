@@ -57,6 +57,15 @@ function renderContadores() {
 
 // ---------- Lista ----------
 
+// Collator compartido: mismo criterio de orden (alfabético, sensible a
+// acentos/mayúsculas de forma laxa) en la lista lateral y en los combo
+// box del formulario de trago (vaso, licor por ingrediente, guarniciones).
+const collatorEs = new Intl.Collator("es", { numeric: true, sensitivity: "base" });
+
+function ordenarPorNombre(items, obtenerNombre = (i) => i.name || i.key) {
+	return [...items].sort((a, b) => collatorEs.compare(obtenerNombre(a), obtenerNombre(b)));
+}
+
 function itemsDeTab() {
 	const q = ($("#buscador").value || "").toLowerCase().trim();
 	let items;
@@ -66,9 +75,7 @@ function itemsDeTab() {
 		items = catalogo[tabActivo];
 	}
 	if (q) items = items.filter((i) => (i.name || i.key).toLowerCase().includes(q));
-	const collator = new Intl.Collator("es", { numeric: true, sensitivity: "base" });
-	items = [...items].sort((a, b) => collator.compare(a.name || a.key, b.name || b.key));
-	return items;
+	return ordenarPorNombre(items);
 }
 
 function renderLista() {
@@ -430,7 +437,7 @@ function crearListaIngredientes(container, valoresIniciales) {
 			</div>
 			<select>
 				<option value="">— licor —</option>
-				${catalogo.licores.map((l) => `<option value="${escapeHtml(l.key)}" ${l.key === ing.alcohol ? "selected" : ""}>${escapeHtml(l.name)}</option>`).join("")}
+				${ordenarPorNombre(catalogo.licores).map((l) => `<option value="${escapeHtml(l.key)}" ${l.key === ing.alcohol ? "selected" : ""}>${escapeHtml(l.name)}</option>`).join("")}
 			</select>
 			<input type="number" min="0" step="0.5" placeholder="cantidad" value="${ing.quantity ?? ""}" />
 			<label class="chill"><input type="checkbox" ${ing.chill ? "checked" : ""}/> frío</label>
@@ -486,7 +493,7 @@ function renderFormTrago(key) {
 			<label>Vaso</label>
 			<select name="vasoKey" required>
 				<option value="">— selecciona —</option>
-				${catalogo.vasos.map((v) => `<option value="${escapeHtml(v.key)}" ${v.key === data.glass ? "selected" : ""}>${escapeHtml(v.key)}</option>`).join("")}
+				${ordenarPorNombre(catalogo.vasos, (v) => v.key).map((v) => `<option value="${escapeHtml(v.key)}" ${v.key === data.glass ? "selected" : ""}>${escapeHtml(v.key)}</option>`).join("")}
 			</select>
 		</div>
 
@@ -496,7 +503,7 @@ function renderFormTrago(key) {
 
 		<div class="seccion-titulo">Guarniciones</div>
 		<div class="campo toppings-checkboxes" id="cont-toppings">
-			${catalogo.toppings.map((top) => `
+			${ordenarPorNombre(catalogo.toppings).map((top) => `
 				<label>
 					<input type="checkbox" value="${escapeHtml(top.key)}" ${data.ganish?.includes(top.key) ? "checked" : ""} />
 					<img src="${assetUrl(top.icon)}" alt="" /> ${escapeHtml(top.name)}

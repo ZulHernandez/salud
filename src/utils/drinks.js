@@ -982,6 +982,53 @@ const drinks = {
 		],
 		mix_color: "#580c06",
 	},
+	"fruit Cup No.1 (gin based & Pimm's Cup-like)": {
+		name: "fruit Cup No.1 (gin based & Pimm's Cup-like)",
+		glass: {
+			name: "collins",
+			glass: glassware["collins"],
+		},
+		ingredients: [
+			{ alcohol: licours["cola"], quantity: 60, chill: true },
+			{ alcohol: licours["ginger ale"], quantity: 60, chill: true },
+			{ alcohol: licours["rosso vermouth"], quantity: 22.5, chill: true },
+			{ alcohol: licours["dry curaçao liqueur"], quantity: 22.5 },
+			{ alcohol: licours["london dry gin"], quantity: 22.5 },
+		],
+		ganish: [
+			glassware["collins"].ganish.ice_cube,
+			glassware["collins"].ganish.lemon,
+			glassware["collins"].ganish.orange,
+			glassware["collins"].ganish.mint,
+			glassware["collins"].ganish.fresa,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 205,
+			alcVol: 10.7,
+		},
+		preparacion: [
+			"enfría previamente un collins",
+			"prepara rodajas de lima, naranja y rebanadas de fresa más hojas de menta",
+		],
+		servir: [
+			"vierte todos los líquidos dentro del vaso",
+			"llena la mitad del vaso con hielo",
+			"agrega los frutos",
+			"llena a tope con más hielo",
+		],
+		adorno: [
+			"termina el trago con las hojas de menta",
+		],
+		historia: [
+		],
+		nutricion: [
+			"La receta contiene los siguientes alérgenos: Rosso/rouge/vermut dulce (di Torino) — Dióxido de azufre/Sulfitos",
+		],
+		referencias: [
+		],
+		mix_color: "#7f2d08",
+	},
 };
 
 export default drinks;
