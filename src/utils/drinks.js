@@ -581,6 +581,407 @@ const drinks = {
 		],
 		mix_color: "#b2a7a6",
 	},
+	"madurised old fashioned godfather": {
+		name: "madurised old fashioned godfather",
+		glass: {
+			name: "old fashioned",
+			glass: glassware["old fashioned"],
+		},
+		ingredients: [
+			{ alcohol: licours["madeira wine"], quantity: 15 },
+			{ alcohol: licours["amaretto liqueur"], quantity: 15 },
+			{ alcohol: licours["blended scotch whisky"], quantity: 15 },
+			{ alcohol: licours["straight rye whiskey"], quantity: 15 },
+			{ alcohol: licours["bourbon whiskey"], quantity: 15 },
+		],
+		ganish: [
+			glassware["old fashioned"].ganish.ice_cube,
+			glassware["old fashioned"].ganish.almond,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 180,
+			alcVol: 28.5,
+		},
+		preparacion: [
+			"enfría previamente un old fashioned",
+			"prepara algunas almendras tostadas",
+		],
+		servir: [
+			"mezcla todos los ingredientes con hielo",
+			"cuela en el vaso lleno de hielo",
+		],
+		adorno: [
+			"adorna con algunas almendras tostadas",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#e29b45",
+	},
+	"the dante": {
+		name: "the dante",
+		glass: {
+			name: "coupe - coupette - champagne",
+			glass: glassware["coupe - coupette - champagne"],
+		},
+		ingredients: [
+			{ alcohol: licours["lime juice"], quantity: 20 },
+			{ alcohol: licours["sugar syrup \"rich\""], quantity: 10 },
+			{ alcohol: licours["kummel liqueur"], quantity: 10 },
+			{ alcohol: licours["herbal liqueur"], quantity: 10 },
+			{ alcohol: licours["plata tequila"], quantity: 40 },
+		],
+		ganish: [
+			glassware["coupe - coupette - champagne"].ganish.basil,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 186,
+			alcVol: 20.02,
+		},
+		preparacion: [
+			"enfría previamente una copa",
+			"prepara algunas hojas de albahaca",
+		],
+		servir: [
+			"agitar todos los ingredientes con hielo",
+			"cuela en la copa fría",
+		],
+		adorno: [
+			"deja flotando algunas hojas de albahaca",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#aba87e",
+	},
+	"mezcal dante": {
+		name: "mezcal dante",
+		glass: {
+			name: "coupe - coupette - champagne",
+			glass: glassware["coupe - coupette - champagne"],
+		},
+		ingredients: [
+			{ alcohol: licours["lime juice"], quantity: 20 },
+			{ alcohol: licours["agave syrup"], quantity: 10 },
+			{ alcohol: licours["kummel liqueur"], quantity: 7.5 },
+			{ alcohol: licours["herbal liqueur"], quantity: 10 },
+			{ alcohol: licours["plata tequila"], quantity: 15 },
+			{ alcohol: licours["mezcal cristalino"], quantity: 30 },
+		],
+		ganish: [
+			glassware["coupe - coupette - champagne"].ganish.basil,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: null,
+			alcVol: 21.18,
+		},
+		preparacion: [
+			"enfría previamente una copa",
+			"prepara una hojas de albahaca",
+		],
+		servir: [
+			"agita todos los ingredientes",
+			"cuela en la copa fría",
+		],
+		adorno: [
+			"adorna con algunas hojas de albahaca",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#c3bd8d",
+	},
+	"one sip martini": {
+		name: "one sip martini",
+		glass: {
+			name: "shot",
+			glass: glassware["shot"],
+		},
+		ingredients: [
+			{ alcohol: licours["jarana fino sherry"], quantity: 5, chill: true },
+			{ alcohol: licours["amber vermouth"], quantity: 15, chill: true },
+			{ alcohol: licours["vodka"], quantity: 30, chill: true },
+		],
+		ganish: [
+			glassware["shot"].ganish.olives_chesse,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 91,
+			alcVol: 24.34,
+		},
+		preparacion: [
+			"enfría previamente un vaso de shot",
+			"prepara algunas aceitunas rellenas de queso gorgonzola o roquefort y déjalas enfriando",
+		],
+		servir: [
+			"mezcla los ingredientes con hielo",
+			"cuela en un vaso frio o congelado de shot",
+		],
+		adorno: [
+			"adorna con la aceituna rellena de queso",
+		],
+		historia: [
+		],
+		nutricion: [
+			"La receta contiene los siguientes alérgenos: Ambrato/ambre/vermut ámbar, jerez Fino — Dióxido de azufre/Sulfitos",
+		],
+		referencias: [
+		],
+		mix_color: "#e3e3e5",
+	},
+	"poet's dream": {
+		name: "poet's dream",
+		glass: {
+			name: "coupe - coupette - champagne",
+			glass: glassware["coupe - coupette - champagne"],
+		},
+		ingredients: [
+			{ alcohol: licours["dry vermouth"], quantity: 30 },
+			{ alcohol: licours["d.o.m liqueur"], quantity: 22.5 },
+			{ alcohol: licours["london dry gin"], quantity: 30 },
+		],
+		ganish: [
+			glassware["coupe - coupette - champagne"].ganish.lima,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 175,
+			alcVol: 25.54,
+		},
+		preparacion: [
+			"enfría previamente una copa",
+			"prepara una cascara de lima",
+		],
+		servir: [
+			"mezcla todos los ingredientes con hielo",
+			"cuela en la copa fría",
+		],
+		adorno: [
+			"exprime la cascara sobre el trago y adorna con la misma",
+		],
+		historia: [
+		],
+		nutricion: [
+			"La receta contiene los siguientes alérgenos: Vermut seco — Dióxido de azufre/Sulfitos",
+		],
+		referencias: [
+		],
+		mix_color: "#ae8739",
+	},
+	"dry martini \"preferred\"": {
+		name: "dry martini \"preferred\"",
+		glass: {
+			name: "martini",
+			glass: glassware["martini"],
+		},
+		ingredients: [
+			{ alcohol: licours["dry vermouth"], quantity: 15, chill: true },
+			{ alcohol: licours["london dry gin"], quantity: 75, chill: true },
+		],
+		ganish: [
+			glassware["martini"].ganish.lima,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: null,
+			alcVol: null,
+		},
+		preparacion: [
+			"enfría previamente un vaso para martini",
+			"prepara algunas aceitunas y cascara de lima",
+		],
+		servir: [
+			"mezcla todos los ingredientes con hielo",
+			"cuela en el vaso frio",
+		],
+		adorno: [
+			"exprime un poco de la cascara de lima en el trago y descarta",
+			"agrega la aceituna fría al trago",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#d8d0d7",
+	},
+	"californian margarita": {
+		name: "californian margarita",
+		glass: {
+			name: "old fashioned",
+			glass: glassware["old fashioned"],
+		},
+		ingredients: [
+			{ alcohol: licours["saline solution"], quantity: 0.5 },
+			{ alcohol: licours["falernum liqueur"], quantity: 7.5 },
+			{ alcohol: licours["lemon juice"], quantity: 22.5 },
+			{ alcohol: licours["triple sec liqueur"], quantity: 22.5 },
+			{ alcohol: licours["plata tequila"], quantity: 45 },
+		],
+		ganish: [
+			glassware["old fashioned"].ganish.ice_cube,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 176,
+			alcVol: 20.68,
+		},
+		preparacion: [
+			"enfría previamente un old fashioned",
+			"escarcha el vaso con jugo de limón y sal de grano",
+			"prepara una rodaja de limón",
+		],
+		servir: [
+			"agita todos los ingredientes",
+			"cuela en el vaso lleno de hielo",
+		],
+		adorno: [
+			"adorna con la rodaja de limón",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#dbd9c7",
+	},
+	"clover club (house-made)": {
+		name: "clover club (house-made)",
+		glass: {
+			name: "coupe - coupette - champagne",
+			glass: glassware["coupe - coupette - champagne"],
+		},
+		ingredients: [
+			{ alcohol: licours["clara de huevo"], quantity: 10 },
+			{ alcohol: licours["lemon juice"], quantity: 22.5 },
+			{ alcohol: licours["dry vermouth"], quantity: 15 },
+			{ alcohol: licours["raspberry jam"], quantity: 22.5 },
+			{ alcohol: licours["london dry gin"], quantity: 45 },
+		],
+		ganish: [
+			glassware["coupe - coupette - champagne"].ganish.lima,
+			glassware["coupe - coupette - champagne"].ganish.frambuesa,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: null,
+			alcVol: null,
+		},
+		preparacion: [
+			"enfría previamente una copa",
+			"prepara un poco de cascara de lima y algunas frambuesas",
+		],
+		servir: [
+			"agita los ingredientes con hielo",
+			"vuelve a agitar ahora sin hielo para emulsificar",
+			"cuela en la copa fria",
+		],
+		adorno: [
+			"exprime un poco de la cascara de lima y descarta",
+			"adorna con frambuesas",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#ca6f65",
+	},
+	"martinez": {
+		name: "martinez",
+		glass: {
+			name: "coupe - coupette - champagne",
+			glass: glassware["coupe - coupette - champagne"],
+		},
+		ingredients: [
+			{ alcohol: licours["dry curaçao liqueur"], quantity: 5 },
+			{ alcohol: licours["dry vermouth"], quantity: 7.5 },
+			{ alcohol: licours["rosso vermouth"], quantity: 22.5 },
+			{ alcohol: licours["old genever"], quantity: 60 },
+		],
+		ganish: [
+			glassware["coupe - coupette - champagne"].ganish.orange,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 156,
+			alcVol: 25.68,
+		},
+		preparacion: [
+			"enfría previamente una copa",
+			"prepara un poco de cascara de naranja",
+		],
+		servir: [
+			"mezcla todos los ingredientes con hielo",
+			"cuela en la copa fría",
+		],
+		adorno: [
+			"exprime la cascara de naranja sobre el trago y adorna con la misma",
+		],
+		historia: [
+		],
+		nutricion: [
+			"La receta contiene los siguientes alérgenos: Rosso/rouge/vermut dulce (di Torino), vermut seco — dióxido de azufre/sulfitos",
+		],
+		referencias: [
+		],
+		mix_color: "#851905",
+	},
+	"Pippin no.2": {
+		name: "Pippin no.2",
+		glass: {
+			name: "coupe - coupette - champagne",
+			glass: glassware["coupe - coupette - champagne"],
+		},
+		ingredients: [
+			{ alcohol: licours["campari-style liqueur"], quantity: 7.5 },
+			{ alcohol: licours["maraschino liqueur"], quantity: 7.5 },
+			{ alcohol: licours["rouge light quinquina"], quantity: 30 },
+			{ alcohol: licours["london dry gin"], quantity: 45 },
+		],
+		ganish: [
+			glassware["coupe - coupette - champagne"].ganish.orange,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: null,
+			alcVol: 23.05,
+		},
+		preparacion: [
+			"enfría previamente una copa",
+			"prepara un poco de cascara de naranja",
+		],
+		servir: [
+			"agita todos los ingredientes con hielo",
+			"cuela en una copa fría",
+		],
+		adorno: [
+			"exprime la cascara de naranja y úsala como adorno",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#580c06",
+	},
 };
 
 export default drinks;

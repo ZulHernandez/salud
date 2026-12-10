@@ -139,6 +139,58 @@ const licours = {
 		name: "jarana fino sherry",
 		color: "#ae8654",
 	},
+	"bourbon whiskey": {
+		name: "bourbon whiskey",
+		color: "#ba4804",
+	},
+	"amaretto liqueur": {
+		name: "amaretto liqueur",
+		color: "#a73715",
+	},
+	"madeira wine": {
+		name: "madeira wine",
+		color: "#b12c02",
+	},
+	"plata tequila": {
+		name: "plata tequila",
+		color: "#f7f6f3",
+	},
+	"kummel liqueur": {
+		name: "kummel liqueur",
+		color: "#ebebeb",
+	},
+	"vodka": {
+		name: "vodka",
+		color: "#fdfdfd",
+	},
+	"amber vermouth": {
+		name: "amber vermouth",
+		color: "#f7f5d6",
+	},
+	"d.o.m liqueur": {
+		name: "d.o.m liqueur",
+		color: "#160502",
+	},
+	"falernum liqueur": {
+		name: "falernum liqueur",
+		color: "#fbbc26",
+	},
+	"raspberry jam": {
+		name: "raspberry jam",
+		color: "#943026",
+	},
+	"old genever": {
+		name: "old genever",
+		color: "#d66e03",
+	},
+	"dry curaçao liqueur": {
+		name: "dry curaçao liqueur",
+		color: "#e87405",
+	},
+	"rouge light quinquina": {
+		name: "rouge light quinquina",
+		color: "#510202",
+	},
 };
 
 export default licours;

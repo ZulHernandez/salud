@@ -84,6 +84,8 @@ import granosDeCafe from "../assets/icons/ganish/coffe.svg";
 import almendra from "../assets/icons/ganish/almond.svg";
 import albahaca from "../assets/icons/ganish/basil.svg";
 import lima from "../assets/icons/ganish/lima.svg";
+import aceituna from "../assets/icons/ganish/aceituna.svg";
+import frambuesa from "../assets/icons/ganish/frambuesa.svg";
 
 const glassware = {
 	"absinthe": {
@@ -140,6 +142,14 @@ const glassware = {
 			"lima": {
 				name: "lima",
 				icon: lima,
+			},
+			"aceituna": {
+				name: "aceituna",
+				icon: aceituna,
+			},
+			"frambuesa": {
+				name: "frambuesa",
+				icon: frambuesa,
 			},
 		},
 	},
@@ -198,6 +208,14 @@ const glassware = {
 				name: "lima",
 				icon: lima,
 			},
+			"aceituna": {
+				name: "aceituna",
+				icon: aceituna,
+			},
+			"frambuesa": {
+				name: "frambuesa",
+				icon: frambuesa,
+			},
 		},
 	},
 	"collins": {
@@ -254,6 +272,14 @@ const glassware = {
 			"lima": {
 				name: "lima",
 				icon: lima,
+			},
+			"aceituna": {
+				name: "aceituna",
+				icon: aceituna,
+			},
+			"frambuesa": {
+				name: "frambuesa",
+				icon: frambuesa,
 			},
 		},
 	},
@@ -312,6 +338,14 @@ const glassware = {
 				name: "lima",
 				icon: lima,
 			},
+			"aceituna": {
+				name: "aceituna",
+				icon: aceituna,
+			},
+			"frambuesa": {
+				name: "frambuesa",
+				icon: frambuesa,
+			},
 		},
 	},
 	"coupe - coupette - champagne": {
@@ -368,6 +402,14 @@ const glassware = {
 			"lima": {
 				name: "lima",
 				icon: lima,
+			},
+			"aceituna": {
+				name: "aceituna",
+				icon: aceituna,
+			},
+			"frambuesa": {
+				name: "frambuesa",
+				icon: frambuesa,
 			},
 		},
 	},
@@ -426,6 +468,14 @@ const glassware = {
 				name: "lima",
 				icon: lima,
 			},
+			"aceituna": {
+				name: "aceituna",
+				icon: aceituna,
+			},
+			"frambuesa": {
+				name: "frambuesa",
+				icon: frambuesa,
+			},
 		},
 	},
 	"flute": {
@@ -482,6 +532,14 @@ const glassware = {
 			"lima": {
 				name: "lima",
 				icon: lima,
+			},
+			"aceituna": {
+				name: "aceituna",
+				icon: aceituna,
+			},
+			"frambuesa": {
+				name: "frambuesa",
+				icon: frambuesa,
 			},
 		},
 	},
@@ -540,6 +598,14 @@ const glassware = {
 				name: "lima",
 				icon: lima,
 			},
+			"aceituna": {
+				name: "aceituna",
+				icon: aceituna,
+			},
+			"frambuesa": {
+				name: "frambuesa",
+				icon: frambuesa,
+			},
 		},
 	},
 	"highball - hi ball": {
@@ -596,6 +662,14 @@ const glassware = {
 			"lima": {
 				name: "lima",
 				icon: lima,
+			},
+			"aceituna": {
+				name: "aceituna",
+				icon: aceituna,
+			},
+			"frambuesa": {
+				name: "frambuesa",
+				icon: frambuesa,
 			},
 		},
 	},
@@ -654,6 +728,14 @@ const glassware = {
 				name: "lima",
 				icon: lima,
 			},
+			"aceituna": {
+				name: "aceituna",
+				icon: aceituna,
+			},
+			"frambuesa": {
+				name: "frambuesa",
+				icon: frambuesa,
+			},
 		},
 	},
 	"julep": {
@@ -710,6 +792,14 @@ const glassware = {
 			"lima": {
 				name: "lima",
 				icon: lima,
+			},
+			"aceituna": {
+				name: "aceituna",
+				icon: aceituna,
+			},
+			"frambuesa": {
+				name: "frambuesa",
+				icon: frambuesa,
 			},
 		},
 	},
@@ -768,6 +858,14 @@ const glassware = {
 				name: "lima",
 				icon: lima,
 			},
+			"aceituna": {
+				name: "aceituna",
+				icon: aceituna,
+			},
+			"frambuesa": {
+				name: "frambuesa",
+				icon: frambuesa,
+			},
 		},
 	},
 	"martini": {
@@ -824,6 +922,14 @@ const glassware = {
 			"lima": {
 				name: "lima",
 				icon: lima,
+			},
+			"aceituna": {
+				name: "aceituna",
+				icon: aceituna,
+			},
+			"frambuesa": {
+				name: "frambuesa",
+				icon: frambuesa,
 			},
 		},
 	},
@@ -882,6 +988,14 @@ const glassware = {
 				name: "lima",
 				icon: lima,
 			},
+			"aceituna": {
+				name: "aceituna",
+				icon: aceituna,
+			},
+			"frambuesa": {
+				name: "frambuesa",
+				icon: frambuesa,
+			},
 		},
 	},
 	"nick & nora": {
@@ -938,6 +1052,14 @@ const glassware = {
 			"lima": {
 				name: "lima",
 				icon: lima,
+			},
+			"aceituna": {
+				name: "aceituna",
+				icon: aceituna,
+			},
+			"frambuesa": {
+				name: "frambuesa",
+				icon: frambuesa,
 			},
 		},
 	},
@@ -996,6 +1118,14 @@ const glassware = {
 				name: "lima",
 				icon: lima,
 			},
+			"aceituna": {
+				name: "aceituna",
+				icon: aceituna,
+			},
+			"frambuesa": {
+				name: "frambuesa",
+				icon: frambuesa,
+			},
 		},
 	},
 	"poco grande - piña colada": {
@@ -1052,6 +1182,14 @@ const glassware = {
 			"lima": {
 				name: "lima",
 				icon: lima,
+			},
+			"aceituna": {
+				name: "aceituna",
+				icon: aceituna,
+			},
+			"frambuesa": {
+				name: "frambuesa",
+				icon: frambuesa,
 			},
 		},
 	},
@@ -1110,6 +1248,14 @@ const glassware = {
 				name: "lima",
 				icon: lima,
 			},
+			"aceituna": {
+				name: "aceituna",
+				icon: aceituna,
+			},
+			"frambuesa": {
+				name: "frambuesa",
+				icon: frambuesa,
+			},
 		},
 	},
 	"sling": {
@@ -1166,6 +1312,14 @@ const glassware = {
 			"lima": {
 				name: "lima",
 				icon: lima,
+			},
+			"aceituna": {
+				name: "aceituna",
+				icon: aceituna,
+			},
+			"frambuesa": {
+				name: "frambuesa",
+				icon: frambuesa,
 			},
 		},
 	},
@@ -1224,6 +1378,14 @@ const glassware = {
 				name: "lima",
 				icon: lima,
 			},
+			"aceituna": {
+				name: "aceituna",
+				icon: aceituna,
+			},
+			"frambuesa": {
+				name: "frambuesa",
+				icon: frambuesa,
+			},
 		},
 	},
 	"sour": {
@@ -1280,6 +1442,14 @@ const glassware = {
 			"lima": {
 				name: "lima",
 				icon: lima,
+			},
+			"aceituna": {
+				name: "aceituna",
+				icon: aceituna,
+			},
+			"frambuesa": {
+				name: "frambuesa",
+				icon: frambuesa,
 			},
 		},
 	},
@@ -1338,6 +1508,14 @@ const glassware = {
 				name: "lima",
 				icon: lima,
 			},
+			"aceituna": {
+				name: "aceituna",
+				icon: aceituna,
+			},
+			"frambuesa": {
+				name: "frambuesa",
+				icon: frambuesa,
+			},
 		},
 	},
 	"tiki": {
@@ -1394,6 +1572,14 @@ const glassware = {
 			"lima": {
 				name: "lima",
 				icon: lima,
+			},
+			"aceituna": {
+				name: "aceituna",
+				icon: aceituna,
+			},
+			"frambuesa": {
+				name: "frambuesa",
+				icon: frambuesa,
 			},
 		},
 	},
@@ -1452,6 +1638,14 @@ const glassware = {
 				name: "lima",
 				icon: lima,
 			},
+			"aceituna": {
+				name: "aceituna",
+				icon: aceituna,
+			},
+			"frambuesa": {
+				name: "frambuesa",
+				icon: frambuesa,
+			},
 		},
 	},
 	"rocks": {
@@ -1508,6 +1702,14 @@ const glassware = {
 			"lima": {
 				name: "lima",
 				icon: lima,
+			},
+			"aceituna": {
+				name: "aceituna",
+				icon: aceituna,
+			},
+			"frambuesa": {
+				name: "frambuesa",
+				icon: frambuesa,
 			},
 		},
 	},
