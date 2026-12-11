@@ -227,6 +227,18 @@ const licours = {
 		name: "marsala semisecco",
 		color: "#b22d03",
 	},
+	"caribbean light rum": {
+		name: "caribbean light rum",
+		color: "#eeeeee",
+	},
+	"quinine liqueur": {
+		name: "quinine liqueur",
+		color: "#010101",
+	},
+	"orange juice": {
+		name: "orange juice",
+		color: "#f59a00",
+	},
 };
 
 export default licours;

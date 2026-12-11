@@ -982,8 +982,8 @@ const drinks = {
 		],
 		mix_color: "#580c06",
 	},
-	"fruit Cup No.1 (gin based & Pimm's Cup-like)": {
-		name: "fruit Cup No.1 (gin based & Pimm's Cup-like)",
+	"fruit cup no.1": {
+		name: "fruit cup no.1",
 		glass: {
 			name: "collins",
 			glass: glassware["collins"],
@@ -996,11 +996,11 @@ const drinks = {
 			{ alcohol: licours["london dry gin"], quantity: 22.5 },
 		],
 		ganish: [
+			glassware["collins"].ganish.fresa,
 			glassware["collins"].ganish.ice_cube,
 			glassware["collins"].ganish.lemon,
-			glassware["collins"].ganish.orange,
 			glassware["collins"].ganish.mint,
-			glassware["collins"].ganish.fresa,
+			glassware["collins"].ganish.orange,
 		],
 		unity: "ml",
 		infoAli: {
@@ -1191,52 +1191,6 @@ const drinks = {
 		],
 		mix_color: "#d8d4d1",
 	},
-	"rum fruit cup": {
-		name: "rum fruit cup",
-		glass: {
-			name: "collins",
-			glass: glassware["collins"],
-		},
-		ingredients: [
-			{ alcohol: licours["cola"], quantity: 50 },
-			{ alcohol: licours["ginger ale"], quantity: 50 },
-			{ alcohol: licours["rosso vermouth"], quantity: 25 },
-			{ alcohol: licours["dry curaçao liqueur"], quantity: 25 },
-			{ alcohol: licours["light gold rum"], quantity: 25 },
-		],
-		ganish: [
-			glassware["collins"].ganish.borraja,
-			glassware["collins"].ganish.fresa,
-			glassware["collins"].ganish.lima,
-			glassware["collins"].ganish.mint,
-			glassware["collins"].ganish.orange,
-		],
-		unity: "ml",
-		infoAli: {
-			calories: 212,
-			alcVol: 12.57,
-		},
-		preparacion: [
-			"enfría previamente un collins",
-			"prepara unas rodajas de lima, naranja y fresa, también unas hojas de menta y flores de borraja",
-		],
-		servir: [
-			"vierte los ingredientes al vaso",
-			"llena la mitad el baso con hielo",
-			"añade los cítricos y algunas hojas de menta",
-			"llena el resto del baso con más hielo",
-		],
-		adorno: [
-			"ocupa más de los frutos, flores y hojas para terminar de adornar",
-		],
-		historia: [
-		],
-		nutricion: [
-		],
-		referencias: [
-		],
-		mix_color: "#a32e0a",
-	},
 	"marsala martini": {
 		name: "marsala martini",
 		glass: {
@@ -1275,6 +1229,123 @@ const drinks = {
 		referencias: [
 		],
 		mix_color: "#f5d8a7",
+	},
+	"iron negroni": {
+		name: "iron negroni",
+		glass: {
+			name: "old fashioned",
+			glass: glassware["old fashioned"],
+		},
+		ingredients: [
+			{ alcohol: licours["rosso vermouth"], quantity: 30 },
+			{ alcohol: licours["quinine liqueur"], quantity: 30 },
+			{ alcohol: licours["london dry gin"], quantity: 45 },
+		],
+		ganish: [
+			glassware["old fashioned"].ganish.ice_cube,
+			glassware["old fashioned"].ganish.orange,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 215,
+			alcVol: 22.23,
+		},
+		preparacion: [
+			"enfría previamente un old fashioned",
+			"prepara una poco de cascara de naranja",
+		],
+		servir: [
+			"mezcla todos los ingredientes",
+			"cuela en el vaso lleno de hielo",
+		],
+		adorno: [
+			"exprime un poco de la cascara de naranja y úsala como adorno",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#ae3d07",
+	},
+	"nero neroni": {
+		name: "nero neroni",
+		glass: {
+			name: "old fashioned",
+			glass: glassware["old fashioned"],
+		},
+		ingredients: [
+			{ alcohol: licours["rosso vermouth"], quantity: 30 },
+			{ alcohol: licours["quinine liqueur"], quantity: 30 },
+			{ alcohol: licours["mezcal cristalino"], quantity: 30 },
+		],
+		ganish: [
+			glassware["old fashioned"].ganish.ice_cube,
+			glassware["old fashioned"].ganish.orange,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 179,
+			alcVol: 20.73,
+		},
+		preparacion: [
+			"enfría previamente un old fashioned",
+			"prepara un poco de cascara de naranja",
+		],
+		servir: [
+			"mezcla todos los ingredientes",
+			"cuela en el vaso lleno de hielo",
+		],
+		adorno: [
+			"exprime un poco de la cascara y úsala como adorno",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#952314",
+	},
+	"ferrobaldi cocktail": {
+		name: "ferrobaldi cocktail",
+		glass: {
+			name: "highball - hi ball",
+			glass: glassware["highball - hi ball"],
+		},
+		ingredients: [
+			{ alcohol: licours["orange juice"], quantity: 120 },
+			{ alcohol: licours["quinine liqueur"], quantity: 45 },
+		],
+		ganish: [
+			glassware["highball - hi ball"].ganish.ice_cube,
+			glassware["highball - hi ball"].ganish.orange,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 159,
+			alcVol: 4.51,
+		},
+		preparacion: [
+			"extrae el jugo de naranja sin nada de piel o gajo",
+		],
+		servir: [
+			"revuelve rápidamente el jugo de naranja para hacerlo espumoso",
+			"agrega el licor de quinina",
+			"agrega 2-3 hielos y mezcla una vez más",
+			"agrega el hielo suficiente para llenar el vaso",
+		],
+		adorno: [
+			"adorna con la rodaja de naranja",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#601d01",
 	},
 };
 
