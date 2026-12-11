@@ -1291,5 +1291,138 @@
 		"historia": [],
 		"nutricion": [],
 		"referencias": []
+	},
+	"red snapper": {
+		"glass": "collins",
+		"ingredients": [
+			{
+				"alcohol": "hot pepper sauce",
+				"quantity": 0.5
+			},
+			{
+				"alcohol": "worcestershire sauce",
+				"quantity": 2.5
+			},
+			{
+				"alcohol": "sugar syrup \"rich\"",
+				"quantity": 7.5
+			},
+			{
+				"alcohol": "lemon juice",
+				"quantity": 15
+			},
+			{
+				"alcohol": "tomato juice",
+				"quantity": 120
+			},
+			{
+				"alcohol": "london dry gin",
+				"quantity": 60
+			}
+		],
+		"ganish": [
+			"ice_cube"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": null,
+			"alcVol": null
+		},
+		"mix_color": "#c03b2f",
+		"preparacion": [
+			"enfría previamente un collins"
+		],
+		"servir": [
+			"escarcha el baso con pimienta y sal molidas, usa jugo de naranja o limón",
+			"rota los ingredientes con hielo dentro del shaker",
+			"cuela en el vaso lleno de hielo",
+			"rellena con más hielo hasta el tope"
+		],
+		"adorno": [],
+		"historia": [],
+		"nutricion": [
+			"La receta contiene los siguientes alérgenos: Salsa Worcestershire — Pescado Salsa Worcestershire — Cereales que contienen gluten Apio sal — Apio"
+		],
+		"referencias": []
+	},
+	"tequila martini": {
+		"glass": "coupe - coupette - champagne",
+		"ingredients": [
+			{
+				"alcohol": "bianco vermouth",
+				"quantity": 30
+			},
+			{
+				"alcohol": "plata tequila",
+				"quantity": 60
+			}
+		],
+		"ganish": [
+			"ice_cube",
+			"lemon"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": 176,
+			"alcVol": 24.15
+		},
+		"mix_color": "#d8d4d1",
+		"preparacion": [
+			"enfría previamente una copa",
+			"prepara un trozo de cascara de limón del tamaño de una moneda con un poco de pulpa en ella"
+		],
+		"servir": [
+			"mezcla todos los ingredientes con hielo",
+			"cuela en la copa llena con hielo"
+		],
+		"adorno": [
+			"exprime la pulpa del limón que preparaste y usa la cascara como adorno"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
+	},
+	"rum fruit cup": {
+		"glass": "collins",
+		"ingredients": [
+			{
+				"alcohol": "cola",
+				"quantity": 50
+			},
+			{
+				"alcohol": "ginger ale",
+				"quantity": 50
+			},
+			{
+				"alcohol": "rosso vermouth",
+				"quantity": 25
+			},
+			{
+				"alcohol": "dry curaçao liqueur",
+				"quantity": 25
+			},
+			{
+				"alcohol": "light gold rum",
+				"quantity": 25
+			}
+		],
+		"ganish": [
+			"orange",
+			"mint",
+			"lima",
+			"fresa"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": 212,
+			"alcVol": 12.57
+		},
+		"mix_color": "#a32e0a",
+		"preparacion": [],
+		"servir": [],
+		"adorno": [],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
 	}
 }

@@ -1111,6 +1111,124 @@ const drinks = {
 		],
 		mix_color: "#bc4903",
 	},
+	"red snapper": {
+		name: "red snapper",
+		glass: {
+			name: "collins",
+			glass: glassware["collins"],
+		},
+		ingredients: [
+			{ alcohol: licours["hot pepper sauce"], quantity: 0.5 },
+			{ alcohol: licours["worcestershire sauce"], quantity: 2.5 },
+			{ alcohol: licours["sugar syrup \"rich\""], quantity: 7.5 },
+			{ alcohol: licours["lemon juice"], quantity: 15 },
+			{ alcohol: licours["tomato juice"], quantity: 120 },
+			{ alcohol: licours["london dry gin"], quantity: 60 },
+		],
+		ganish: [
+			glassware["collins"].ganish.ice_cube,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: null,
+			alcVol: null,
+		},
+		preparacion: [
+			"enfría previamente un collins",
+		],
+		servir: [
+			"escarcha el baso con pimienta y sal molidas, usa jugo de naranja o limón",
+			"rota los ingredientes con hielo dentro del shaker",
+			"cuela en el vaso lleno de hielo",
+			"rellena con más hielo hasta el tope",
+		],
+		adorno: [
+		],
+		historia: [
+		],
+		nutricion: [
+			"La receta contiene los siguientes alérgenos: Salsa Worcestershire — Pescado Salsa Worcestershire — Cereales que contienen gluten Apio sal — Apio",
+		],
+		referencias: [
+		],
+		mix_color: "#c03b2f",
+	},
+	"tequila martini": {
+		name: "tequila martini",
+		glass: {
+			name: "coupe - coupette - champagne",
+			glass: glassware["coupe - coupette - champagne"],
+		},
+		ingredients: [
+			{ alcohol: licours["bianco vermouth"], quantity: 30 },
+			{ alcohol: licours["plata tequila"], quantity: 60 },
+		],
+		ganish: [
+			glassware["coupe - coupette - champagne"].ganish.ice_cube,
+			glassware["coupe - coupette - champagne"].ganish.lemon,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 176,
+			alcVol: 24.15,
+		},
+		preparacion: [
+			"enfría previamente una copa",
+			"prepara un trozo de cascara de limón del tamaño de una moneda con un poco de pulpa en ella",
+		],
+		servir: [
+			"mezcla todos los ingredientes con hielo",
+			"cuela en la copa llena con hielo",
+		],
+		adorno: [
+			"exprime la pulpa del limón que preparaste y usa la cascara como adorno",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#d8d4d1",
+	},
+	"rum fruit cup": {
+		name: "rum fruit cup",
+		glass: {
+			name: "collins",
+			glass: glassware["collins"],
+		},
+		ingredients: [
+			{ alcohol: licours["cola"], quantity: 50 },
+			{ alcohol: licours["ginger ale"], quantity: 50 },
+			{ alcohol: licours["rosso vermouth"], quantity: 25 },
+			{ alcohol: licours["dry curaçao liqueur"], quantity: 25 },
+			{ alcohol: licours["light gold rum"], quantity: 25 },
+		],
+		ganish: [
+			glassware["collins"].ganish.orange,
+			glassware["collins"].ganish.mint,
+			glassware["collins"].ganish.lima,
+			glassware["collins"].ganish.fresa,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 212,
+			alcVol: 12.57,
+		},
+		preparacion: [
+		],
+		servir: [
+		],
+		adorno: [
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#a32e0a",
+	},
 };
 
 export default drinks;

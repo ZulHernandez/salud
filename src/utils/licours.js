@@ -207,6 +207,22 @@ const licours = {
 		name: "brown sugar syrup",
 		color: "#973902",
 	},
+	"tomato juice": {
+		name: "tomato juice",
+		color: "#8a2415",
+	},
+	"worcestershire sauce": {
+		name: "worcestershire sauce",
+		color: "#130402",
+	},
+	"hot pepper sauce": {
+		name: "hot pepper sauce",
+		color: "#a91402",
+	},
+	"bianco vermouth": {
+		name: "bianco vermouth",
+		color: "#ede8db",
+	},
 };
 
 export default licours;

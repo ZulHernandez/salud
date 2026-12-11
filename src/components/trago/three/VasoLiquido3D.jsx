@@ -87,10 +87,21 @@ function construirAsa(asa) {
 // "contorno" de un mesh extra como el material de vidrio realista: el
 // shader resuelve los dos a la vez.
 function crearMaterialVidrioFresnel({ colorBase, colorBorde, opacidadBase, opacidadBorde, potenciaFresnel, side = THREE.DoubleSide }) {
+	// `new THREE.Color(hex)` convierte el hex de entrada (sRGB) a espacio
+	// lineal para guardarlo -ColorManagement de three viene activado por
+	// default desde r152-. Este shader es casero (no usa los chunks de
+	// three, como <colorspace_fragment>) y escribe el uniform TAL CUAL a
+	// gl_FragColor, así que sin este `convertLinearToSRGB()` el canvas
+	// termina mostrando ese valor lineal como si ya fuera sRGB -una
+	// conversión de más que nadie deshace-, lo que sale sistemáticamente
+	// más oscuro y más saturado que el hex real (ej. #D55633 se veía como
+	// #aa1808). `convertLinearToSRGB()` deshace esa conversión para que el
+	// passthrough del shader reproduzca el hex de entrada tal cual, igual
+	// que el color plano del 2D (CoViewer, sin ningún ajuste de color).
 	return new THREE.ShaderMaterial({
 		uniforms: {
-			colorBase: { value: new THREE.Color(colorBase) },
-			colorBorde: { value: new THREE.Color(colorBorde) },
+			colorBase: { value: new THREE.Color(colorBase).convertLinearToSRGB() },
+			colorBorde: { value: new THREE.Color(colorBorde).convertLinearToSRGB() },
 			opacidadBase: { value: opacidadBase },
 			opacidadBorde: { value: opacidadBorde },
 			potenciaFresnel: { value: potenciaFresnel },
@@ -167,12 +178,18 @@ function construirBandaLiquido(perfil, yBottom, yTop, segmentos = 14, inset = 0.
 // borde (fresnel) sale un poco más claro/menos saturado y más opaco que
 // el centro, como el filo de una lámina de vidrio de color agarrando luz.
 function materialLiquido(color, opacidadBaseInicial) {
-	// Empujón chico de saturación/luminosidad: a opacidad < 1 contra un
-	// fondo claro, el color se percibe más lavado que en la versión 2D
-	// (color plano, sin opacidad) -esto acerca el tono percibido sin
-	// renunciar a la transparencia ya pedida-.
+	// Empujón de saturación/luminosidad PROPORCIONAL a qué tan transparente
+	// sale esta capa (factor = 1 - opacidadBaseInicial): a opacidad < 1
+	// contra un fondo claro, el color se percibe más lavado que en la
+	// versión 2D (color plano, sin opacidad) -esto acerca el tono percibido
+	// sin renunciar a la transparencia ya pedida-. A opacidad 1 el factor da
+	// 0 y el color queda intacto -antes el empujón era fijo sin importar la
+	// opacidad, así que el cuerpo "mezclado" (siempre a opacidadBaseInicial
+	// 1, ver materialMezcla más abajo) salía más saturado que su propio
+	// mix_color, el mismo que pinta el 2D (CoViewer) plano y sin ajustar-.
+	const factorEmpujon = 1 - opacidadBaseInicial;
 	const colorVivido = new THREE.Color(color);
-	colorVivido.offsetHSL(0, 0.12, -0.02);
+	colorVivido.offsetHSL(0, 0.12 * factorEmpujon, -0.02 * factorEmpujon);
 	const colorBorde = colorVivido.clone().offsetHSL(0, -0.08, 0.12);
 	return crearMaterialVidrioFresnel({
 		colorBase: colorVivido,
