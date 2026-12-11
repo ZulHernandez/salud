@@ -199,6 +199,14 @@ const licours = {
 		name: "cola",
 		color: "#370202",
 	},
+	"brandy": {
+		name: "brandy",
+		color: "#a52303",
+	},
+	"brown sugar syrup": {
+		name: "brown sugar syrup",
+		color: "#973902",
+	},
 };
 
 export default licours;

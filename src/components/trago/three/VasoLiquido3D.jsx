@@ -266,15 +266,32 @@ const VasoLiquido3D = ({ perfil, bandas, mixColor, exploded }) => {
 					}),
 		[tieneGrosorReal],
 	);
+	// FrontSide (no el DoubleSide por defecto) + opacidad base baja (0.22,
+	// igual que el shell delgado de abajo): el cascarón con grosor real son
+	// DOS superficies independientes (exterior + interior, ver
+	// construirCascaronGrosorReal), y con DoubleSide cada una dibuja tanto
+	// su pared cercana a la cámara como la lejana -4 capas semitransparentes
+	// apiladas en total a lo largo de un rayo que atraviesa el vaso de lado,
+	// el mismo problema de sobre-apilado que ya se evitó en el líquido (ver
+	// el comentario de materialLiquido más abajo)-. Esas 4 capas, aunque
+	// cada una es parcialmente transparente, se combinan hasta quedar casi
+	// opacas y tapan el líquido de adentro, dejando ver solo la superficie
+	// de la boca abierta desde arriba. FrontSide pinta solo la pared que de
+	// verdad mira a la cámara (2 capas en vez de 4), y bajar la opacidad
+	// base deja pasar el color del líquido a través del cristal "de frente"
+	// sin perder el brillo fresnel en el borde/silueta (opacidadBorde se
+	// deja alto a propósito, para que el filo del vaso se siga leyendo
+	// como vidrio).
 	const cascaronMaterialGrosorReal = useMemo(
 		() =>
 			tieneGrosorReal
 				? crearMaterialVidrioFresnel({
 						colorBase: 0xf1f1f1,
 						colorBorde: 0xc9c9c9,
-						opacidadBase: 0.5,
+						opacidadBase: 0.22,
 						opacidadBorde: 0.95,
 						potenciaFresnel: 2.2,
+						side: THREE.FrontSide,
 					})
 				: null,
 		[tieneGrosorReal],

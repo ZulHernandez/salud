@@ -1208,5 +1208,88 @@
 			"La receta contiene los siguientes alérgenos: Rosso/rouge/vermut dulce (di Torino) — Dióxido de azufre/Sulfitos"
 		],
 		"referencias": []
+	},
+	"Dry Martini Montgomery's": {
+		"glass": "martini",
+		"ingredients": [
+			{
+				"alcohol": "dry vermouth",
+				"quantity": 5
+			},
+			{
+				"alcohol": "london dry gin",
+				"quantity": 75
+			}
+		],
+		"ganish": [
+			"orange"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": 171,
+			"alcVol": 29.2
+		},
+		"mix_color": "#d8cec6",
+		"preparacion": [
+			"enfría previamente un vaso de martini",
+			"prepara un poco de cáscara de naranja"
+		],
+		"servir": [
+			"agita todos los ingredientes con hielo",
+			"cuela en el vaso frío"
+		],
+		"adorno": [
+			"exprime un poco de la cascara y adorna con la misma"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
+	},
+	"prescription julep": {
+		"glass": "julep",
+		"ingredients": [
+			{
+				"alcohol": "brown sugar syrup",
+				"quantity": 7.5
+			},
+			{
+				"alcohol": "straight rye whiskey",
+				"quantity": 15
+			},
+			{
+				"alcohol": "brandy",
+				"quantity": 45
+			}
+		],
+		"ganish": [
+			"ice_cube",
+			"orange",
+			"mint",
+			"azucar_glas"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": null,
+			"alcVol": null
+		},
+		"mix_color": "#bc4903",
+		"preparacion": [
+			"enfría previamente una julep",
+			"prepara un poco de cascara de naranja, algunas hojas de menta y azúcar glas"
+		],
+		"servir": [
+			"aplasta ligeramente las hojas de menta en el fondo del shaker para soltar aroma",
+			"agrega el resto de ingredientes y agita con hielo",
+			"cuela en el julep con hielo en trozado",
+			"revuelve con una cuchara para distribuir uniformemente el hielo",
+			"agrega más hielo de ser necesario hasta llenar el julep"
+		],
+		"adorno": [
+			"exprime un poco de la cascara de naranja sobre el coctel y descarta",
+			"decora con hojas de menta y un poco de azúcar glas"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
 	}
 }

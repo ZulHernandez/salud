@@ -87,6 +87,7 @@ import lima from "../assets/icons/ganish/lima.svg";
 import aceituna from "../assets/icons/ganish/aceituna.svg";
 import frambuesa from "../assets/icons/ganish/frambuesa.svg";
 import fresa from "../assets/icons/ganish/fresa.svg";
+import azucarGlas from "../assets/icons/ganish/azucar-glas.svg";
 
 const glassware = {
 	"absinthe": {
@@ -155,6 +156,10 @@ const glassware = {
 			"fresa": {
 				name: "fresa",
 				icon: fresa,
+			},
+			"azucar_glas": {
+				name: "azúcar glas",
+				icon: azucarGlas,
 			},
 		},
 	},
@@ -225,6 +230,10 @@ const glassware = {
 				name: "fresa",
 				icon: fresa,
 			},
+			"azucar_glas": {
+				name: "azúcar glas",
+				icon: azucarGlas,
+			},
 		},
 	},
 	"collins": {
@@ -293,6 +302,10 @@ const glassware = {
 			"fresa": {
 				name: "fresa",
 				icon: fresa,
+			},
+			"azucar_glas": {
+				name: "azúcar glas",
+				icon: azucarGlas,
 			},
 		},
 	},
@@ -363,6 +376,10 @@ const glassware = {
 				name: "fresa",
 				icon: fresa,
 			},
+			"azucar_glas": {
+				name: "azúcar glas",
+				icon: azucarGlas,
+			},
 		},
 	},
 	"coupe - coupette - champagne": {
@@ -431,6 +448,10 @@ const glassware = {
 			"fresa": {
 				name: "fresa",
 				icon: fresa,
+			},
+			"azucar_glas": {
+				name: "azúcar glas",
+				icon: azucarGlas,
 			},
 		},
 	},
@@ -501,6 +522,10 @@ const glassware = {
 				name: "fresa",
 				icon: fresa,
 			},
+			"azucar_glas": {
+				name: "azúcar glas",
+				icon: azucarGlas,
+			},
 		},
 	},
 	"flute": {
@@ -569,6 +594,10 @@ const glassware = {
 			"fresa": {
 				name: "fresa",
 				icon: fresa,
+			},
+			"azucar_glas": {
+				name: "azúcar glas",
+				icon: azucarGlas,
 			},
 		},
 	},
@@ -639,6 +668,10 @@ const glassware = {
 				name: "fresa",
 				icon: fresa,
 			},
+			"azucar_glas": {
+				name: "azúcar glas",
+				icon: azucarGlas,
+			},
 		},
 	},
 	"highball - hi ball": {
@@ -707,6 +740,10 @@ const glassware = {
 			"fresa": {
 				name: "fresa",
 				icon: fresa,
+			},
+			"azucar_glas": {
+				name: "azúcar glas",
+				icon: azucarGlas,
 			},
 		},
 	},
@@ -777,6 +814,10 @@ const glassware = {
 				name: "fresa",
 				icon: fresa,
 			},
+			"azucar_glas": {
+				name: "azúcar glas",
+				icon: azucarGlas,
+			},
 		},
 	},
 	"julep": {
@@ -845,6 +886,10 @@ const glassware = {
 			"fresa": {
 				name: "fresa",
 				icon: fresa,
+			},
+			"azucar_glas": {
+				name: "azúcar glas",
+				icon: azucarGlas,
 			},
 		},
 	},
@@ -915,6 +960,10 @@ const glassware = {
 				name: "fresa",
 				icon: fresa,
 			},
+			"azucar_glas": {
+				name: "azúcar glas",
+				icon: azucarGlas,
+			},
 		},
 	},
 	"martini": {
@@ -983,6 +1032,10 @@ const glassware = {
 			"fresa": {
 				name: "fresa",
 				icon: fresa,
+			},
+			"azucar_glas": {
+				name: "azúcar glas",
+				icon: azucarGlas,
 			},
 		},
 	},
@@ -1053,6 +1106,10 @@ const glassware = {
 				name: "fresa",
 				icon: fresa,
 			},
+			"azucar_glas": {
+				name: "azúcar glas",
+				icon: azucarGlas,
+			},
 		},
 	},
 	"nick & nora": {
@@ -1121,6 +1178,10 @@ const glassware = {
 			"fresa": {
 				name: "fresa",
 				icon: fresa,
+			},
+			"azucar_glas": {
+				name: "azúcar glas",
+				icon: azucarGlas,
 			},
 		},
 	},
@@ -1191,6 +1252,10 @@ const glassware = {
 				name: "fresa",
 				icon: fresa,
 			},
+			"azucar_glas": {
+				name: "azúcar glas",
+				icon: azucarGlas,
+			},
 		},
 	},
 	"poco grande - piña colada": {
@@ -1259,6 +1324,10 @@ const glassware = {
 			"fresa": {
 				name: "fresa",
 				icon: fresa,
+			},
+			"azucar_glas": {
+				name: "azúcar glas",
+				icon: azucarGlas,
 			},
 		},
 	},
@@ -1329,6 +1398,10 @@ const glassware = {
 				name: "fresa",
 				icon: fresa,
 			},
+			"azucar_glas": {
+				name: "azúcar glas",
+				icon: azucarGlas,
+			},
 		},
 	},
 	"sling": {
@@ -1397,6 +1470,10 @@ const glassware = {
 			"fresa": {
 				name: "fresa",
 				icon: fresa,
+			},
+			"azucar_glas": {
+				name: "azúcar glas",
+				icon: azucarGlas,
 			},
 		},
 	},
@@ -1467,6 +1544,10 @@ const glassware = {
 				name: "fresa",
 				icon: fresa,
 			},
+			"azucar_glas": {
+				name: "azúcar glas",
+				icon: azucarGlas,
+			},
 		},
 	},
 	"sour": {
@@ -1535,6 +1616,10 @@ const glassware = {
 			"fresa": {
 				name: "fresa",
 				icon: fresa,
+			},
+			"azucar_glas": {
+				name: "azúcar glas",
+				icon: azucarGlas,
 			},
 		},
 	},
@@ -1605,6 +1690,10 @@ const glassware = {
 				name: "fresa",
 				icon: fresa,
 			},
+			"azucar_glas": {
+				name: "azúcar glas",
+				icon: azucarGlas,
+			},
 		},
 	},
 	"tiki": {
@@ -1673,6 +1762,10 @@ const glassware = {
 			"fresa": {
 				name: "fresa",
 				icon: fresa,
+			},
+			"azucar_glas": {
+				name: "azúcar glas",
+				icon: azucarGlas,
 			},
 		},
 	},
@@ -1743,6 +1836,10 @@ const glassware = {
 				name: "fresa",
 				icon: fresa,
 			},
+			"azucar_glas": {
+				name: "azúcar glas",
+				icon: azucarGlas,
+			},
 		},
 	},
 	"rocks": {
@@ -1811,6 +1908,10 @@ const glassware = {
 			"fresa": {
 				name: "fresa",
 				icon: fresa,
+			},
+			"azucar_glas": {
+				name: "azúcar glas",
+				icon: azucarGlas,
 			},
 		},
 	},

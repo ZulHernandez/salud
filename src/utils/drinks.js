@@ -1029,6 +1029,88 @@ const drinks = {
 		],
 		mix_color: "#7f2d08",
 	},
+	"Dry Martini Montgomery's": {
+		name: "Dry Martini Montgomery's",
+		glass: {
+			name: "martini",
+			glass: glassware["martini"],
+		},
+		ingredients: [
+			{ alcohol: licours["dry vermouth"], quantity: 5 },
+			{ alcohol: licours["london dry gin"], quantity: 75 },
+		],
+		ganish: [
+			glassware["martini"].ganish.orange,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 171,
+			alcVol: 29.2,
+		},
+		preparacion: [
+			"enfría previamente un vaso de martini",
+			"prepara un poco de cáscara de naranja",
+		],
+		servir: [
+			"agita todos los ingredientes con hielo",
+			"cuela en el vaso frío",
+		],
+		adorno: [
+			"exprime un poco de la cascara y adorna con la misma",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#d8cec6",
+	},
+	"prescription julep": {
+		name: "prescription julep",
+		glass: {
+			name: "julep",
+			glass: glassware["julep"],
+		},
+		ingredients: [
+			{ alcohol: licours["brown sugar syrup"], quantity: 7.5 },
+			{ alcohol: licours["straight rye whiskey"], quantity: 15 },
+			{ alcohol: licours["brandy"], quantity: 45 },
+		],
+		ganish: [
+			glassware["julep"].ganish.ice_cube,
+			glassware["julep"].ganish.orange,
+			glassware["julep"].ganish.mint,
+			glassware["julep"].ganish.azucar_glas,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: null,
+			alcVol: null,
+		},
+		preparacion: [
+			"enfría previamente una julep",
+			"prepara un poco de cascara de naranja, algunas hojas de menta y azúcar glas",
+		],
+		servir: [
+			"aplasta ligeramente las hojas de menta en el fondo del shaker para soltar aroma",
+			"agrega el resto de ingredientes y agita con hielo",
+			"cuela en el julep con hielo en trozado",
+			"revuelve con una cuchara para distribuir uniformemente el hielo",
+			"agrega más hielo de ser necesario hasta llenar el julep",
+		],
+		adorno: [
+			"exprime un poco de la cascara de naranja sobre el coctel y descarta",
+			"decora con hojas de menta y un poco de azúcar glas",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#bc4903",
+	},
 };
 
 export default drinks;
