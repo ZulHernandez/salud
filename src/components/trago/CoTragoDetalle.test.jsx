@@ -18,9 +18,12 @@ vi.mock("./CoTragoViewer3D", () => ({
 // Trago de fixture con la misma forma que produce useDrinkBySlug/
 // hydrateDrinks en producción (incluye `.key`, a diferencia de
 // hydrateDrinks.js solo, ver notas de la sesión). Dos ingredientes, un
-// adorno y una sola sección de contenido con datos (historia) -el resto
-// se deja vacío a propósito para probar que una sección vacía no se
-// pinta-.
+// adorno y una sola sección de contenido con datos (preparación) -el
+// resto se deja vacío a propósito para probar que una sección vacía no se
+// pinta-. Ya no hay historia/nutrición(texto)/referencias: esas secciones
+// se quitaron de la ficha (y del editor); "nutricion" ahora solo muestra
+// infoAli (calorías/% alc. vol.), por eso no depende de ningún arreglo de
+// texto.
 function crearTragoFixture(overrides = {}) {
 	return {
 		key: "negroni-test",
@@ -42,15 +45,10 @@ function crearTragoFixture(overrides = {}) {
 			},
 		],
 		ganish: [{ name: "naranja", icon: "naranja.svg" }],
-		preparacion: [],
+		preparacion: ["Un paso de preparación de prueba."],
 		servir: [],
 		adorno: [],
-		historia: ["Un párrafo de historia de prueba."],
-		nutricion: [],
-		referencias: [
-			{ texto: "IBA", url: "https://iba-world.com" },
-			{ texto: "Fuente sin link", url: null },
-		],
+		infoAli: {},
 		...overrides,
 	};
 }
@@ -71,11 +69,12 @@ describe("CoTragoDetalle", () => {
 	it("pinta solo las secciones con contenido", () => {
 		renderDetalle(crearTragoFixture());
 
-		// "historia" tiene contenido -> su sección existe.
-		expect(document.getElementById("historia")).not.toBeNull();
-		// "preparacion"/"servir"/"adorno"/"nutricion" están vacíos -> no se
-		// pintan en absoluto (ni siquiera el <section> vacío).
-		expect(document.getElementById("preparacion")).toBeNull();
+		// "preparacion" tiene contenido -> su sección existe.
+		expect(document.getElementById("preparacion")).not.toBeNull();
+		// "servir"/"adorno" están vacíos -> no se pintan en absoluto (ni
+		// siquiera el <section> vacío). "nutricion" depende de `infoAli`
+		// (ver siguiente test), y la fixture base no trae calorías/alc.
+		// vol., así que tampoco se pinta acá.
 		expect(document.getElementById("servir")).toBeNull();
 		expect(document.getElementById("adorno")).toBeNull();
 		expect(document.getElementById("nutricion")).toBeNull();
@@ -99,20 +98,12 @@ describe("CoTragoDetalle", () => {
 		expect(screen.getAllByText("30 ml").length).toBe(2);
 	});
 
-	it("historia se pinta como párrafos", () => {
-		renderDetalle(crearTragoFixture());
-		const parrafo = screen.getByText("Un párrafo de historia de prueba.");
-		expect(parrafo.tagName).toBe("P");
-	});
+	it("nutricion se pinta solo con calorías/% alc. vol., sin texto extra", () => {
+		renderDetalle(crearTragoFixture({ infoAli: { calories: 150, alcVol: 12.5 } }));
 
-	it("referencias: con url es un link, sin url es texto plano", () => {
-		renderDetalle(crearTragoFixture());
-
-		const link = screen.getByRole("link", { name: "IBA" });
-		expect(link.getAttribute("href")).toBe("https://iba-world.com");
-
-		const textoPlano = screen.getByText("Fuente sin link");
-		expect(textoPlano.tagName).not.toBe("A");
+		expect(document.getElementById("nutricion")).not.toBeNull();
+		expect(screen.getByText("150")).toBeTruthy();
+		expect(screen.getByText("12.5%")).toBeTruthy();
 	});
 
 	it("monta el visor 3D (mockeado) dentro de la ficha", () => {

@@ -1205,10 +1205,11 @@ const drinks = {
 			{ alcohol: licours["light gold rum"], quantity: 25 },
 		],
 		ganish: [
-			glassware["collins"].ganish.orange,
-			glassware["collins"].ganish.mint,
-			glassware["collins"].ganish.lima,
+			glassware["collins"].ganish.borraja,
 			glassware["collins"].ganish.fresa,
+			glassware["collins"].ganish.lima,
+			glassware["collins"].ganish.mint,
+			glassware["collins"].ganish.orange,
 		],
 		unity: "ml",
 		infoAli: {
@@ -1216,10 +1217,17 @@ const drinks = {
 			alcVol: 12.57,
 		},
 		preparacion: [
+			"enfría previamente un collins",
+			"prepara unas rodajas de lima, naranja y fresa, también unas hojas de menta y flores de borraja",
 		],
 		servir: [
+			"vierte los ingredientes al vaso",
+			"llena la mitad el baso con hielo",
+			"añade los cítricos y algunas hojas de menta",
+			"llena el resto del baso con más hielo",
 		],
 		adorno: [
+			"ocupa más de los frutos, flores y hojas para terminar de adornar",
 		],
 		historia: [
 		],
@@ -1228,6 +1236,45 @@ const drinks = {
 		referencias: [
 		],
 		mix_color: "#a32e0a",
+	},
+	"marsala martini": {
+		name: "marsala martini",
+		glass: {
+			name: "nick & nora",
+			glass: glassware["nick & nora"],
+		},
+		ingredients: [
+			{ alcohol: licours["dry vermouth"], quantity: 5 },
+			{ alcohol: licours["amaretto liqueur"], quantity: 7.5 },
+			{ alcohol: licours["marsala semisecco"], quantity: 10 },
+			{ alcohol: licours["london dry gin"], quantity: 50 },
+		],
+		ganish: [
+			glassware["nick & nora"].ganish.almendras_en_salmuera,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 163,
+			alcVol: 27.7,
+		},
+		preparacion: [
+			"enfría previamente un nick & nora",
+			"prepara algunas almendras en salmuera",
+		],
+		servir: [
+			"mezcla todos los ingredeintes con hielo",
+			"cuela en el vaso frío",
+		],
+		adorno: [
+			"adorna con algunas almendras en salmuera",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#f5d8a7",
 	},
 };
 

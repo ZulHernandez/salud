@@ -1407,10 +1407,11 @@
 			}
 		],
 		"ganish": [
-			"orange",
-			"mint",
+			"borraja",
+			"fresa",
 			"lima",
-			"fresa"
+			"mint",
+			"orange"
 		],
 		"unity": "ml",
 		"infoAli": {
@@ -1418,9 +1419,63 @@
 			"alcVol": 12.57
 		},
 		"mix_color": "#a32e0a",
-		"preparacion": [],
-		"servir": [],
-		"adorno": [],
+		"preparacion": [
+			"enfría previamente un collins",
+			"prepara unas rodajas de lima, naranja y fresa, también unas hojas de menta y flores de borraja"
+		],
+		"servir": [
+			"vierte los ingredientes al vaso",
+			"llena la mitad el baso con hielo",
+			"añade los cítricos y algunas hojas de menta",
+			"llena el resto del baso con más hielo"
+		],
+		"adorno": [
+			"ocupa más de los frutos, flores y hojas para terminar de adornar"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
+	},
+	"marsala martini": {
+		"glass": "nick & nora",
+		"ingredients": [
+			{
+				"alcohol": "dry vermouth",
+				"quantity": 5
+			},
+			{
+				"alcohol": "amaretto liqueur",
+				"quantity": 7.5
+			},
+			{
+				"alcohol": "marsala semisecco",
+				"quantity": 10
+			},
+			{
+				"alcohol": "london dry gin",
+				"quantity": 50
+			}
+		],
+		"ganish": [
+			"almendras_en_salmuera"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": 163,
+			"alcVol": 27.7
+		},
+		"mix_color": "#f5d8a7",
+		"preparacion": [
+			"enfría previamente un nick & nora",
+			"prepara algunas almendras en salmuera"
+		],
+		"servir": [
+			"mezcla todos los ingredeintes con hielo",
+			"cuela en el vaso frío"
+		],
+		"adorno": [
+			"adorna con algunas almendras en salmuera"
+		],
 		"historia": [],
 		"nutricion": [],
 		"referencias": []

@@ -88,6 +88,8 @@ import aceituna from "../assets/icons/ganish/aceituna.svg";
 import frambuesa from "../assets/icons/ganish/frambuesa.svg";
 import fresa from "../assets/icons/ganish/fresa.svg";
 import azucarGlas from "../assets/icons/ganish/azucar-glas.svg";
+import borraja from "../assets/icons/ganish/borraja.svg";
+import almendrasEnSalmuera from "../assets/icons/ganish/almendras-en-salmuera.svg";
 
 const glassware = {
 	"absinthe": {
@@ -160,6 +162,14 @@ const glassware = {
 			"azucar_glas": {
 				name: "azúcar glas",
 				icon: azucarGlas,
+			},
+			"borraja": {
+				name: "borraja",
+				icon: borraja,
+			},
+			"almendras_en_salmuera": {
+				name: "almendras en salmuera",
+				icon: almendrasEnSalmuera,
 			},
 		},
 	},
@@ -234,6 +244,14 @@ const glassware = {
 				name: "azúcar glas",
 				icon: azucarGlas,
 			},
+			"borraja": {
+				name: "borraja",
+				icon: borraja,
+			},
+			"almendras_en_salmuera": {
+				name: "almendras en salmuera",
+				icon: almendrasEnSalmuera,
+			},
 		},
 	},
 	"collins": {
@@ -306,6 +324,14 @@ const glassware = {
 			"azucar_glas": {
 				name: "azúcar glas",
 				icon: azucarGlas,
+			},
+			"borraja": {
+				name: "borraja",
+				icon: borraja,
+			},
+			"almendras_en_salmuera": {
+				name: "almendras en salmuera",
+				icon: almendrasEnSalmuera,
 			},
 		},
 	},
@@ -380,6 +406,14 @@ const glassware = {
 				name: "azúcar glas",
 				icon: azucarGlas,
 			},
+			"borraja": {
+				name: "borraja",
+				icon: borraja,
+			},
+			"almendras_en_salmuera": {
+				name: "almendras en salmuera",
+				icon: almendrasEnSalmuera,
+			},
 		},
 	},
 	"coupe - coupette - champagne": {
@@ -452,6 +486,14 @@ const glassware = {
 			"azucar_glas": {
 				name: "azúcar glas",
 				icon: azucarGlas,
+			},
+			"borraja": {
+				name: "borraja",
+				icon: borraja,
+			},
+			"almendras_en_salmuera": {
+				name: "almendras en salmuera",
+				icon: almendrasEnSalmuera,
 			},
 		},
 	},
@@ -526,6 +568,14 @@ const glassware = {
 				name: "azúcar glas",
 				icon: azucarGlas,
 			},
+			"borraja": {
+				name: "borraja",
+				icon: borraja,
+			},
+			"almendras_en_salmuera": {
+				name: "almendras en salmuera",
+				icon: almendrasEnSalmuera,
+			},
 		},
 	},
 	"flute": {
@@ -598,6 +648,14 @@ const glassware = {
 			"azucar_glas": {
 				name: "azúcar glas",
 				icon: azucarGlas,
+			},
+			"borraja": {
+				name: "borraja",
+				icon: borraja,
+			},
+			"almendras_en_salmuera": {
+				name: "almendras en salmuera",
+				icon: almendrasEnSalmuera,
 			},
 		},
 	},
@@ -672,6 +730,14 @@ const glassware = {
 				name: "azúcar glas",
 				icon: azucarGlas,
 			},
+			"borraja": {
+				name: "borraja",
+				icon: borraja,
+			},
+			"almendras_en_salmuera": {
+				name: "almendras en salmuera",
+				icon: almendrasEnSalmuera,
+			},
 		},
 	},
 	"highball - hi ball": {
@@ -744,6 +810,14 @@ const glassware = {
 			"azucar_glas": {
 				name: "azúcar glas",
 				icon: azucarGlas,
+			},
+			"borraja": {
+				name: "borraja",
+				icon: borraja,
+			},
+			"almendras_en_salmuera": {
+				name: "almendras en salmuera",
+				icon: almendrasEnSalmuera,
 			},
 		},
 	},
@@ -818,6 +892,14 @@ const glassware = {
 				name: "azúcar glas",
 				icon: azucarGlas,
 			},
+			"borraja": {
+				name: "borraja",
+				icon: borraja,
+			},
+			"almendras_en_salmuera": {
+				name: "almendras en salmuera",
+				icon: almendrasEnSalmuera,
+			},
 		},
 	},
 	"julep": {
@@ -890,6 +972,14 @@ const glassware = {
 			"azucar_glas": {
 				name: "azúcar glas",
 				icon: azucarGlas,
+			},
+			"borraja": {
+				name: "borraja",
+				icon: borraja,
+			},
+			"almendras_en_salmuera": {
+				name: "almendras en salmuera",
+				icon: almendrasEnSalmuera,
 			},
 		},
 	},
@@ -964,6 +1054,14 @@ const glassware = {
 				name: "azúcar glas",
 				icon: azucarGlas,
 			},
+			"borraja": {
+				name: "borraja",
+				icon: borraja,
+			},
+			"almendras_en_salmuera": {
+				name: "almendras en salmuera",
+				icon: almendrasEnSalmuera,
+			},
 		},
 	},
 	"martini": {
@@ -1036,6 +1134,14 @@ const glassware = {
 			"azucar_glas": {
 				name: "azúcar glas",
 				icon: azucarGlas,
+			},
+			"borraja": {
+				name: "borraja",
+				icon: borraja,
+			},
+			"almendras_en_salmuera": {
+				name: "almendras en salmuera",
+				icon: almendrasEnSalmuera,
 			},
 		},
 	},
@@ -1110,6 +1216,14 @@ const glassware = {
 				name: "azúcar glas",
 				icon: azucarGlas,
 			},
+			"borraja": {
+				name: "borraja",
+				icon: borraja,
+			},
+			"almendras_en_salmuera": {
+				name: "almendras en salmuera",
+				icon: almendrasEnSalmuera,
+			},
 		},
 	},
 	"nick & nora": {
@@ -1182,6 +1296,14 @@ const glassware = {
 			"azucar_glas": {
 				name: "azúcar glas",
 				icon: azucarGlas,
+			},
+			"borraja": {
+				name: "borraja",
+				icon: borraja,
+			},
+			"almendras_en_salmuera": {
+				name: "almendras en salmuera",
+				icon: almendrasEnSalmuera,
 			},
 		},
 	},
@@ -1256,6 +1378,14 @@ const glassware = {
 				name: "azúcar glas",
 				icon: azucarGlas,
 			},
+			"borraja": {
+				name: "borraja",
+				icon: borraja,
+			},
+			"almendras_en_salmuera": {
+				name: "almendras en salmuera",
+				icon: almendrasEnSalmuera,
+			},
 		},
 	},
 	"poco grande - piña colada": {
@@ -1328,6 +1458,14 @@ const glassware = {
 			"azucar_glas": {
 				name: "azúcar glas",
 				icon: azucarGlas,
+			},
+			"borraja": {
+				name: "borraja",
+				icon: borraja,
+			},
+			"almendras_en_salmuera": {
+				name: "almendras en salmuera",
+				icon: almendrasEnSalmuera,
 			},
 		},
 	},
@@ -1402,6 +1540,14 @@ const glassware = {
 				name: "azúcar glas",
 				icon: azucarGlas,
 			},
+			"borraja": {
+				name: "borraja",
+				icon: borraja,
+			},
+			"almendras_en_salmuera": {
+				name: "almendras en salmuera",
+				icon: almendrasEnSalmuera,
+			},
 		},
 	},
 	"sling": {
@@ -1474,6 +1620,14 @@ const glassware = {
 			"azucar_glas": {
 				name: "azúcar glas",
 				icon: azucarGlas,
+			},
+			"borraja": {
+				name: "borraja",
+				icon: borraja,
+			},
+			"almendras_en_salmuera": {
+				name: "almendras en salmuera",
+				icon: almendrasEnSalmuera,
 			},
 		},
 	},
@@ -1548,6 +1702,14 @@ const glassware = {
 				name: "azúcar glas",
 				icon: azucarGlas,
 			},
+			"borraja": {
+				name: "borraja",
+				icon: borraja,
+			},
+			"almendras_en_salmuera": {
+				name: "almendras en salmuera",
+				icon: almendrasEnSalmuera,
+			},
 		},
 	},
 	"sour": {
@@ -1620,6 +1782,14 @@ const glassware = {
 			"azucar_glas": {
 				name: "azúcar glas",
 				icon: azucarGlas,
+			},
+			"borraja": {
+				name: "borraja",
+				icon: borraja,
+			},
+			"almendras_en_salmuera": {
+				name: "almendras en salmuera",
+				icon: almendrasEnSalmuera,
 			},
 		},
 	},
@@ -1694,6 +1864,14 @@ const glassware = {
 				name: "azúcar glas",
 				icon: azucarGlas,
 			},
+			"borraja": {
+				name: "borraja",
+				icon: borraja,
+			},
+			"almendras_en_salmuera": {
+				name: "almendras en salmuera",
+				icon: almendrasEnSalmuera,
+			},
 		},
 	},
 	"tiki": {
@@ -1766,6 +1944,14 @@ const glassware = {
 			"azucar_glas": {
 				name: "azúcar glas",
 				icon: azucarGlas,
+			},
+			"borraja": {
+				name: "borraja",
+				icon: borraja,
+			},
+			"almendras_en_salmuera": {
+				name: "almendras en salmuera",
+				icon: almendrasEnSalmuera,
 			},
 		},
 	},
@@ -1840,6 +2026,14 @@ const glassware = {
 				name: "azúcar glas",
 				icon: azucarGlas,
 			},
+			"borraja": {
+				name: "borraja",
+				icon: borraja,
+			},
+			"almendras_en_salmuera": {
+				name: "almendras en salmuera",
+				icon: almendrasEnSalmuera,
+			},
 		},
 	},
 	"rocks": {
@@ -1912,6 +2106,14 @@ const glassware = {
 			"azucar_glas": {
 				name: "azúcar glas",
 				icon: azucarGlas,
+			},
+			"borraja": {
+				name: "borraja",
+				icon: borraja,
+			},
+			"almendras_en_salmuera": {
+				name: "almendras en salmuera",
+				icon: almendrasEnSalmuera,
 			},
 		},
 	},

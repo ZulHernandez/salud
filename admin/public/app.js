@@ -402,30 +402,6 @@ function crearListaDinamica(container, valoresIniciales, placeholder) {
 	};
 }
 
-function crearListaReferencias(container, valoresIniciales) {
-	function agregarFila(ref = { texto: "", url: "" }) {
-		const fila = document.createElement("div");
-		fila.className = "fila-referencia";
-		fila.innerHTML = `
-			<input type="text" placeholder="Texto de la referencia" value="${escapeHtml(ref.texto)}" style="flex:2" />
-			<input type="text" placeholder="URL (opcional)" value="${escapeHtml(ref.url || "")}" style="flex:1.5" />
-			<button type="button" class="boton boton--chico">✕</button>`;
-		fila.querySelector("button").addEventListener("click", () => fila.remove());
-		container.appendChild(fila);
-	}
-	(valoresIniciales && valoresIniciales.length ? valoresIniciales : []).forEach(agregarFila);
-	return {
-		agregarFila,
-		getValues: () =>
-			Array.from(container.querySelectorAll(".fila-referencia"))
-				.map((fila) => {
-					const [texto, url] = fila.querySelectorAll("input");
-					return { texto: texto.value.trim(), url: url.value.trim() || null };
-				})
-				.filter((r) => r.texto),
-	};
-}
-
 function crearListaIngredientes(container, valoresIniciales) {
 	function agregarFila(ing = { alcohol: "", quantity: "", chill: false }) {
 		const fila = document.createElement("div");
@@ -537,18 +513,6 @@ function renderFormTrago(key) {
 		<div class="campo" id="cont-adorno"></div>
 		<button type="button" class="boton boton--chico" data-add-lista="adorno">+ línea</button>
 
-		<div class="seccion-titulo">Historia</div>
-		<div class="campo" id="cont-historia"></div>
-		<button type="button" class="boton boton--chico" data-add-lista="historia">+ párrafo</button>
-
-		<div class="seccion-titulo">Nutrición (texto)</div>
-		<div class="campo" id="cont-nutricion"></div>
-		<button type="button" class="boton boton--chico" data-add-lista="nutricion">+ párrafo</button>
-
-		<div class="seccion-titulo">Referencias</div>
-		<div class="campo" id="cont-referencias"></div>
-		<button type="button" class="boton boton--chico" id="btn-add-referencia">+ referencia</button>
-
 		<div class="form-acciones">
 			<button type="submit" class="boton boton--primario">Guardar</button>
 			${key ? `<button type="button" class="boton boton--peligro" data-borrar>Borrar</button>` : ""}
@@ -559,15 +523,12 @@ function renderFormTrago(key) {
 	$("#btn-add-ingrediente").addEventListener("click", () => ingredientes.agregarFila());
 
 	const listasTexto = {};
-	["preparacion", "servir", "adorno", "historia", "nutricion"].forEach((campo) => {
+	["preparacion", "servir", "adorno"].forEach((campo) => {
 		listasTexto[campo] = crearListaDinamica($(`#cont-${campo}`), data[campo], "texto...");
 	});
 	form.querySelectorAll("[data-add-lista]").forEach((btn) => {
 		btn.addEventListener("click", () => listasTexto[btn.dataset.addLista].agregarFila());
 	});
-
-	const referencias = crearListaReferencias($("#cont-referencias"), data.referencias);
-	$("#btn-add-referencia").addEventListener("click", () => referencias.agregarFila());
 
 	const colorPicker = form.querySelector('[name="mixColor"]');
 	const colorTexto = form.querySelector('[name="mixColorTexto"]');
@@ -599,9 +560,9 @@ function renderFormTrago(key) {
 			preparacion: listasTexto.preparacion.getValues(),
 			servir: listasTexto.servir.getValues(),
 			adorno: listasTexto.adorno.getValues(),
-			historia: listasTexto.historia.getValues(),
-			nutricion: listasTexto.nutricion.getValues(),
-			referencias: referencias.getValues(),
+			historia: data.historia || [],
+			nutricion: data.nutricion || [],
+			referencias: data.referencias || [],
 			mixColor: fd.get("mixColorTexto").trim(),
 		};
 		try {

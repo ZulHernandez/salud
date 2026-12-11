@@ -15,9 +15,7 @@ import iconoIngredientes from "../../assets/icons/drink-detail/ingredients.svg";
 import iconoPreparacion from "../../assets/icons/drink-detail/coocking.svg";
 import iconoServir from "../../assets/icons/drink-detail/serveit.svg";
 import iconoAdorno from "../../assets/icons/drink-detail/topping.svg";
-import iconoHistoria from "../../assets/icons/drink-detail/history.svg";
 import iconoNutricion from "../../assets/icons/drink-detail/nutrimental.svg";
-import iconoReferencias from "../../assets/icons/drink-detail/references.svg";
 
 // three.js + react-three-fiber + drei pesan bastante del bundle principal
 // (ver warning de Rollup en el build); como el visor 3D solo hace falta
@@ -35,9 +33,7 @@ const SECCIONES = [
 	{ id: "preparacion", campo: "preparacion", tituloKey: "trago-detalle__preparacion", icono: iconoPreparacion },
 	{ id: "servir", campo: "servir", tituloKey: "trago-detalle__servir", icono: iconoServir },
 	{ id: "adorno", campo: "adorno", tituloKey: "trago-detalle__adorna", icono: iconoAdorno },
-	{ id: "historia", campo: "historia", tituloKey: "trago-detalle__historia", icono: iconoHistoria },
 	{ id: "nutricion", campo: "nutricion", tituloKey: "trago-detalle__nutricion", icono: iconoNutricion },
-	{ id: "referencias", campo: "referencias", tituloKey: "trago-detalle__referencias", icono: iconoReferencias },
 ];
 
 const CoTragoDetalle = ({ drink, onCerrar, variante = "pagina", scrollRootRef }) => {
@@ -74,8 +70,17 @@ const CoTragoDetalle = ({ drink, onCerrar, variante = "pagina", scrollRootRef })
 		}
 	}, [drink, language, t]);
 
+	// "nutricion" es especial: ya no tiene texto largo, solo calorías/
+	// % alc. vol. (ver render más abajo), así que se decide por `infoAli`
+	// en vez de por un arreglo -el resto de las secciones sigue el mismo
+	// criterio de siempre (arreglo con contenido)-.
 	const seccionesConContenido = useMemo(
-		() => SECCIONES.filter((s) => Array.isArray(drink[s.campo]) && drink[s.campo].length > 0),
+		() =>
+			SECCIONES.filter((s) =>
+				s.campo === "nutricion"
+					? drink.infoAli?.calories != null || drink.infoAli?.alcVol != null
+					: Array.isArray(drink[s.campo]) && drink[s.campo].length > 0,
+			),
 		[drink],
 	);
 
@@ -210,52 +215,31 @@ const CoTragoDetalle = ({ drink, onCerrar, variante = "pagina", scrollRootRef })
 						<h2>
 							<img src={s.icono} alt="" /> {t(s.tituloKey)}
 						</h2>
-						{s.campo === "referencias" ? (
-							<ul className="trago-detalle-referencias">
-								{drink.referencias.map((ref, index) => (
-									<li key={index}>
-										{ref.url ? (
-											<a href={ref.url} target="_blank" rel="noreferrer">
-												{ref.texto}
-											</a>
-										) : (
-											ref.texto
-										)}
-									</li>
-								))}
-							</ul>
-						) : s.campo === "nutricion" ? (
-							<>
-								{drink.infoAli && (
-									<div className="trago-detalle-info-ali">
-										{drink.infoAli.calories != null && (
-											<span>
-												{drink.infoAli.calories} <span>{t("list-info-ali--kcal")}</span>
-											</span>
-										)}
-										{drink.infoAli.alcVol != null && (
-											<span>
-												{language === "ja" ? (
-													<>
-														<span>アルコール分</span> {drink.infoAli.alcVol}%
-													</>
-												) : language === "ru" ? (
-													<>
-														{drink.infoAli.alcVol}% <span>алк./об.</span>
-													</>
-												) : (
-													<>
-														{drink.infoAli.alcVol}% <span>alc./vol.</span>
-													</>
-												)}
-											</span>
-										)}
-									</div>
+						{s.campo === "nutricion" ? (
+							<div className="trago-detalle-info-ali">
+								{drink.infoAli.calories != null && (
+									<span>
+										{drink.infoAli.calories} <span>{t("list-info-ali--kcal")}</span>
+									</span>
 								)}
-								{drink[s.campo].map((parrafo, index) => <p key={index}>{parrafo}</p>)}
-							</>
-						) : s.campo === "historia" ? (
-							drink[s.campo].map((parrafo, index) => <p key={index}>{parrafo}</p>)
+								{drink.infoAli.alcVol != null && (
+									<span>
+										{language === "ja" ? (
+											<>
+												<span>アルコール分</span> {drink.infoAli.alcVol}%
+											</>
+										) : language === "ru" ? (
+											<>
+												{drink.infoAli.alcVol}% <span>алк./об.</span>
+											</>
+										) : (
+											<>
+												{drink.infoAli.alcVol}% <span>alc./vol.</span>
+											</>
+										)}
+									</span>
+								)}
+							</div>
 						) : (
 							<ol>
 								{drink[s.campo].map((paso, index) => (

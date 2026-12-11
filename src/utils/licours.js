@@ -223,6 +223,10 @@ const licours = {
 		name: "bianco vermouth",
 		color: "#ede8db",
 	},
+	"marsala semisecco": {
+		name: "marsala semisecco",
+		color: "#b22d03",
+	},
 };
 
 export default licours;
