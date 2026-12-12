@@ -403,7 +403,7 @@
 				"quantity": 22.5
 			},
 			{
-				"alcohol": "clara de huevo",
+				"alcohol": "egg white",
 				"quantity": 15
 			},
 			{
@@ -1013,7 +1013,7 @@
 		"glass": "coupe - coupette - champagne",
 		"ingredients": [
 			{
-				"alcohol": "clara de huevo",
+				"alcohol": "egg white",
 				"quantity": 10
 			},
 			{
@@ -1541,6 +1541,803 @@
 		],
 		"adorno": [
 			"adorna con la rodaja de naranja"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
+	},
+	"paper plane": {
+		"glass": "coupe - coupette - champagne",
+		"ingredients": [
+			{
+				"alcohol": "lemon juice",
+				"quantity": 22.5
+			},
+			{
+				"alcohol": "aperol-style liqueur",
+				"quantity": 22.5
+			},
+			{
+				"alcohol": "quintessentia",
+				"quantity": 22.5
+			},
+			{
+				"alcohol": "bourbon whiskey",
+				"quantity": 22.5
+			}
+		],
+		"ganish": [
+			"lima",
+			"paper_plane"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": 168,
+			"alcVol": 16.73
+		},
+		"mix_color": "#c03f02",
+		"preparacion": [
+			"enfría previamente una copa",
+			"arma un pequeño avión de papel o un poco de cascara de lima"
+		],
+		"servir": [
+			"agita todos los ingredientes con hielo",
+			"cuela todo en el vaso frío"
+		],
+		"adorno": [
+			"adorna con el avión de papel en un palillo o deja la cascara de lima flotar"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
+	},
+	"vieux carré cocktail": {
+		"glass": "old fashioned",
+		"ingredients": [
+			{
+				"alcohol": "d.o.m liqueur",
+				"quantity": 10
+			},
+			{
+				"alcohol": "rosso vermouth",
+				"quantity": 22.5
+			},
+			{
+				"alcohol": "brandy",
+				"quantity": 22.5
+			},
+			{
+				"alcohol": "straight rye whiskey",
+				"quantity": 22.5
+			}
+		],
+		"ganish": [
+			"ice_cube",
+			"lima"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": 169,
+			"alcVol": 28.35
+		},
+		"mix_color": "#d04d00",
+		"preparacion": [
+			"enfría previamente un old fashioned",
+			"prepara una poco de cascara de lima"
+		],
+		"servir": [
+			"mezcla todos los ingredientes con hielo",
+			"cuela en el vaso lleno de hielo"
+		],
+		"adorno": [
+			"exprime un poco de la cascara en el trago y usa como adorno"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
+	},
+	"whiskey sour": {
+		"glass": "old fashioned",
+		"ingredients": [
+			{
+				"alcohol": "egg white",
+				"quantity": 15
+			},
+			{
+				"alcohol": "saline solution",
+				"quantity": 0.5
+			},
+			{
+				"alcohol": "sugar syrup \"rich\"",
+				"quantity": 20.5
+			},
+			{
+				"alcohol": "lemon juice",
+				"quantity": 30
+			},
+			{
+				"alcohol": "bourbon whiskey",
+				"quantity": 60
+			}
+		],
+		"ganish": [
+			"cherries",
+			"lima"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": 227,
+			"alcVol": 16
+		},
+		"mix_color": "#d49645",
+		"preparacion": [
+			"enfría previamente un old fashioned",
+			"prepara una rodaja de lima y algunas cerezas macraschino"
+		],
+		"servir": [
+			"agita todos los ingredientes con hielo",
+			"regresa el trago al shaker y vuelve a agitar sin hielo",
+			"cuela en el vaso lleno de hielo"
+		],
+		"adorno": [
+			"adorna con la rodaja de lima y las cerezas"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
+	},
+	"espresso martini": {
+		"glass": "martini",
+		"ingredients": [
+			{
+				"alcohol": "saline solution",
+				"quantity": 0.5
+			},
+			{
+				"alcohol": "espresso coffee liqueur",
+				"quantity": 20
+			},
+			{
+				"alcohol": "espresso coffee",
+				"quantity": 30
+			},
+			{
+				"alcohol": "vodka",
+				"quantity": 45
+			}
+		],
+		"ganish": [
+			"coffe_beans",
+			"lima"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": 175,
+			"alcVol": 18.57
+		},
+		"mix_color": "#2f1106",
+		"preparacion": [
+			"enfría previamente un martini",
+			"prepara una cascara de lima y algunos granos de cafe tostado"
+		],
+		"servir": [
+			"agita todos los ingredientes con hielo",
+			"cuela en el vaso frío"
+		],
+		"adorno": [
+			"exprime la cascara en el trago",
+			"adorna con granos de café en forma de flor al centro"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
+	},
+	"enzoni": {
+		"glass": "old fashioned",
+		"ingredients": [
+			{
+				"alcohol": "sugar syrup \"rich\"",
+				"quantity": 15
+			},
+			{
+				"alcohol": "lemon juice",
+				"quantity": 20
+			},
+			{
+				"alcohol": "campari-style liqueur",
+				"quantity": 30
+			},
+			{
+				"alcohol": "london dry gin",
+				"quantity": 30
+			}
+		],
+		"ganish": [
+			"ice_cube",
+			"orange",
+			"uva_sin_semilla"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": null,
+			"alcVol": null
+		},
+		"mix_color": "#c6482d",
+		"preparacion": [
+			"enfría previamente un old fashioned",
+			"prepara una rodaja de naranja y algunas uvas verdes sin semilla"
+		],
+		"servir": [
+			"macera algunas uvas en la base del shaker",
+			"agrega el resto de ingredientes y agita con hielo",
+			"cuela en el vaso lleno de hielo"
+		],
+		"adorno": [
+			"adorna con la cascara de naranja y algunas uvas"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
+	},
+	"mojito": {
+		"glass": "collins",
+		"ingredients": [
+			{
+				"alcohol": "soda water",
+				"quantity": 15
+			},
+			{
+				"alcohol": "sugar syrup \"rich\"",
+				"quantity": 10
+			},
+			{
+				"alcohol": "lime juice",
+				"quantity": 15
+			},
+			{
+				"alcohol": "light gold rum",
+				"quantity": 60
+			}
+		],
+		"ganish": [
+			"lemon",
+			"mint"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": null,
+			"alcVol": null
+		},
+		"mix_color": "#bfc3ad",
+		"preparacion": [
+			"enfría previamente un collins",
+			"prepara algunas hojas de menta"
+		],
+		"servir": [
+			"agrega las hojas de menta, el ron, el jugo de limón y el sirope de azúcar al vaso lleno a 2/3 de hielo triturado",
+			"mezcla todo con una cuchara",
+			"rellena el vaso con más hielo triturado",
+			"termina de llenar el vaso con agua gasificada"
+		],
+		"adorno": [
+			"adorna con más hojas de menta"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
+	},
+	"singapore sling": {
+		"glass": "collins",
+		"ingredients": [
+			{
+				"alcohol": "grenadine",
+				"quantity": 2.5
+			},
+			{
+				"alcohol": "lime juice",
+				"quantity": 15
+			},
+			{
+				"alcohol": "pinapple juice",
+				"quantity": 45
+			},
+			{
+				"alcohol": "triple sec liqueur",
+				"quantity": 7.5
+			},
+			{
+				"alcohol": "d.o.m liqueur",
+				"quantity": 7.5
+			},
+			{
+				"alcohol": "cherry liqueur",
+				"quantity": 15
+			},
+			{
+				"alcohol": "london dry gin",
+				"quantity": 45
+			}
+		],
+		"ganish": [
+			"cherries",
+			"ice_cube",
+			"pina"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": 226,
+			"alcVol": 15.09
+		},
+		"mix_color": "#d76a16",
+		"preparacion": [
+			"enfría previamente un collins",
+			"prepara un trozo (aprox. 1/8 de rodaja) de piña y algunas cerezas maraschino"
+		],
+		"servir": [
+			"agita todos los ingredientes con hielo",
+			"cuela en el vaso lleno de hielo"
+		],
+		"adorno": [
+			"adorna con la piña y algunas cerezas"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
+	},
+	"ultima palabra": {
+		"glass": "coupe - coupette - champagne",
+		"ingredients": [
+			{
+				"alcohol": "mineral water",
+				"quantity": 10,
+				"chill": true
+			},
+			{
+				"alcohol": "lime juice",
+				"quantity": 22.5
+			},
+			{
+				"alcohol": "pinapple juice",
+				"quantity": 22.5
+			},
+			{
+				"alcohol": "maraschino liqueur",
+				"quantity": 22.5
+			},
+			{
+				"alcohol": "herbal liqueur",
+				"quantity": 22.5
+			},
+			{
+				"alcohol": "mezcal cristalino",
+				"quantity": 22.5
+			}
+		],
+		"ganish": [
+			"tomillo"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": 193,
+			"alcVol": 17.42
+		},
+		"mix_color": "#d5cb55",
+		"preparacion": [
+			"enfría previamente una copa",
+			"prepara algunas ramitas pequeñas de tomillo"
+		],
+		"servir": [
+			"agita todos los ingredientes con hielo",
+			"cuela en la copa fría"
+		],
+		"adorno": [
+			"adorna con el tomillo"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
+	},
+	"caipirinha": {
+		"glass": "highball - hi ball",
+		"ingredients": [
+			{
+				"alcohol": "agave syrup",
+				"quantity": 12
+			}
+		],
+		"ganish": [
+			"azucar_glas",
+			"ice_cube",
+			"lemon",
+			"palito_de_paleta",
+			"pina"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": null,
+			"alcVol": null
+		},
+		"mix_color": "#ddcca4",
+		"preparacion": [
+			"enfría previamente un highball",
+			"ten a la mano un palito de paleta"
+		],
+		"servir": [
+			"corta un limón de polo a polo y retira el centro cortando en V",
+			"corta de nuevo en rodajas a mitades hasta tener entre 6-8 rodajas en la base del shaker",
+			"agrega 3 cucharaditas de azúcar glas y macera",
+			"agrega un poco de hielo",
+			"una vez que el azúcar y el jugo de limón estén bien integrados viértelos al vaso",
+			"agrega la cachaça al shaker para recoger el resto del jugo de limón con azúcar que quedo revolviendo un poco y viértelo al vaso",
+			"llena a la mitad el vaso con hielo trozado y mezcla con una cuchara",
+			"termina de llenar el vaso con más hielo y agua mineral"
+		],
+		"adorno": [
+			"agrega el palito de paleta como adorno"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
+	},
+	"well oiled mai tai": {
+		"glass": "double old fashioned",
+		"ingredients": [
+			{
+				"alcohol": "lime juice",
+				"quantity": 22.5
+			},
+			{
+				"alcohol": "almond sugar syrup",
+				"quantity": 15
+			},
+			{
+				"alcohol": "falernum liqueur",
+				"quantity": 7.5
+			},
+			{
+				"alcohol": "caribbean blended rum",
+				"quantity": 60
+			}
+		],
+		"ganish": [
+			"pina"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": 245,
+			"alcVol": 17.84
+		},
+		"mix_color": "#cbb378",
+		"preparacion": [
+			"enfría previamente un double old fashioned",
+			"prepara una mitad de cascara de limón, hojas de menta, un cubito de piña y algunas cerezas maraschino"
+		],
+		"servir": [
+			"agita todos los ingredientes con hielo",
+			"cuela en el vaso lleno de hielo trozado"
+		],
+		"adorno": [
+			"adorna con la cascarade limón, bastante hojas de menta y el trozo de piña"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
+	},
+	"tommy's margarita": {
+		"glass": "old fashioned",
+		"ingredients": [
+			{
+				"alcohol": "agave syrup",
+				"quantity": 15
+			},
+			{
+				"alcohol": "lime juice",
+				"quantity": 30
+			},
+			{
+				"alcohol": "reposado tequila",
+				"quantity": 60
+			}
+		],
+		"ganish": [
+			"ice_cube",
+			"lemon"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": 180,
+			"alcVol": 15.97
+		},
+		"mix_color": "#c6c09b",
+		"preparacion": [
+			"enfría previamente un old fashioned",
+			"prepara una rodaja de limón"
+		],
+		"servir": [
+			"agita todos los ingredientes",
+			"cuela en el vaso lleno de hielo"
+		],
+		"adorno": [
+			"usa la cascara como adorno"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
+	},
+	"old fashioned cocktail": {
+		"glass": "old fashioned",
+		"ingredients": [
+			{
+				"alcohol": "saline solution",
+				"quantity": 0.5
+			},
+			{
+				"alcohol": "brown sugar syrup",
+				"quantity": 10
+			},
+			{
+				"alcohol": "straight rye whiskey",
+				"quantity": 30
+			},
+			{
+				"alcohol": "bourbon whiskey",
+				"quantity": 45
+			}
+		],
+		"ganish": [
+			"orange"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": 213,
+			"alcVol": 32.62
+		},
+		"mix_color": "#d29e39",
+		"preparacion": [
+			"enfría previamente un old fashioned",
+			"prepara un poco de cascara de naranja"
+		],
+		"servir": [
+			"mezcla los ingredientes con hielo",
+			"cuela en el baso con un bloque grande de hielo"
+		],
+		"adorno": [
+			"exprime un poco de la cascara y úsala como adorno"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
+	},
+	"ruby": {
+		"glass": "coupe - coupette - champagne",
+		"ingredients": [
+			{
+				"alcohol": "saline solution",
+				"quantity": 0.5
+			},
+			{
+				"alcohol": "egg white",
+				"quantity": 15
+			},
+			{
+				"alcohol": "lemon juice",
+				"quantity": 22.5
+			},
+			{
+				"alcohol": "grapefruit juice",
+				"quantity": 22.5
+			},
+			{
+				"alcohol": "aperol-style liqueur",
+				"quantity": 15
+			},
+			{
+				"alcohol": "elderflower liqueur",
+				"quantity": 22.5
+			},
+			{
+				"alcohol": "vodka",
+				"quantity": 45
+			}
+		],
+		"ganish": [
+			"toronja"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": 208,
+			"alcVol": 12.47
+		},
+		"mix_color": "#da6f3d",
+		"preparacion": [
+			"enfría previamente una copa",
+			"prepara un poco de cascara de toronja"
+		],
+		"servir": [
+			"agita todos los ingredientes con hielo",
+			"vuelve a agitar ahora sin hielo",
+			"cuela en la copa fría"
+		],
+		"adorno": [
+			"exprime un poco de la cascara sobre el coctel y úsala como adorno"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
+	},
+	"pisco sour": {
+		"glass": "coupe - coupette - champagne",
+		"ingredients": [
+			{
+				"alcohol": "saline solution",
+				"quantity": 0.5
+			},
+			{
+				"alcohol": "blossom water",
+				"quantity": 2.5
+			},
+			{
+				"alcohol": "egg white",
+				"quantity": 20
+			},
+			{
+				"alcohol": "sugar syrup \"rich\"",
+				"quantity": 15
+			},
+			{
+				"alcohol": "lemon juice",
+				"quantity": 7.5
+			},
+			{
+				"alcohol": "lime juice",
+				"quantity": 15
+			},
+			{
+				"alcohol": "pisco",
+				"quantity": 60
+			}
+		],
+		"ganish": [],
+		"unity": "ml",
+		"infoAli": {
+			"calories": 155,
+			"alcVol": 14.7
+		},
+		"mix_color": "#f2deb1",
+		"preparacion": [
+			"enfría previamente una copa",
+			"prepara unas gotas de aromatico"
+		],
+		"servir": [
+			"agita todos los ingredientes con hielo",
+			"vuelve a agitar sin hielo",
+			"cuela en la copa fría"
+		],
+		"adorno": [
+			"agrega el aromático hasta arriba de la espuma"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
+	},
+	"ramos gin fizz": {
+		"glass": "collins",
+		"ingredients": [
+			{
+				"alcohol": "soda water",
+				"quantity": 10
+			},
+			{
+				"alcohol": "crema batida",
+				"quantity": 22.5
+			},
+			{
+				"alcohol": "egg white",
+				"quantity": 22.5
+			},
+			{
+				"alcohol": "extracto de vainilla",
+				"quantity": 0.5
+			},
+			{
+				"alcohol": "blossom water",
+				"quantity": 1.5
+			},
+			{
+				"alcohol": "sugar syrup \"rich\"",
+				"quantity": 22.5
+			},
+			{
+				"alcohol": "lime juice",
+				"quantity": 15
+			},
+			{
+				"alcohol": "lemon juice",
+				"quantity": 15
+			},
+			{
+				"alcohol": "gin",
+				"quantity": 60
+			}
+		],
+		"ganish": [
+			"orange"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": 292,
+			"alcVol": 11.5
+		},
+		"mix_color": "#fbf1ce",
+		"preparacion": [
+			"enfría previamente un collins",
+			"prepara una rodaja de naranja y unas hojas de menta"
+		],
+		"servir": [
+			"agita todos los ingredientes exceptuando el agua gasificada con hielo",
+			"agita una vez más ahora sin hielo para emulsificar",
+			"vierte lentamente 2/3 de la mezcla en el vaso frio al mismo tiempo que agregar agua gasificada para mezclar perfectamente. No llenes el baso, deja espacio para el resto de mezcla",
+			"deja reposar el trago 1 minuto mientras mantienes la temperatura del vaso en un refrigerador",
+			"termina de verter el resto de la mezcla al vaso"
+		],
+		"adorno": [
+			"adora con un cuarto de la rodaja de naranja y algunas hojas de menta"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
+	},
+	"rum swizzle": {
+		"glass": "collins",
+		"ingredients": [
+			{
+				"alcohol": "aromatic bitters",
+				"quantity": 1
+			},
+			{
+				"alcohol": "brown sugar syrup",
+				"quantity": 15
+			},
+			{
+				"alcohol": "lemon juice",
+				"quantity": 7.5
+			},
+			{
+				"alcohol": "lime juice",
+				"quantity": 15
+			},
+			{
+				"alcohol": "falernum liqueur",
+				"quantity": 20
+			},
+			{
+				"alcohol": "caribbean blended rum",
+				"quantity": 60
+			}
+		],
+		"ganish": [
+			"mint",
+			"orange",
+			"popote"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": 285,
+			"alcVol": 21.41
+		},
+		"mix_color": "#dab337",
+		"preparacion": [
+			"enfría previamente un collins",
+			"prepara una rodaja de naranja y unas hojas de menta"
+		],
+		"servir": [
+			"vierte los ingredientes en el vaso frio",
+			"rellena 2/3 del vaso con hielo triturado y mezcla",
+			"agrega más hielo triturada y vuelve a mezclar"
+		],
+		"adorno": [
+			"adorna con la naranja y las hojas de menta",
+			"sirve con un popote para beber mejor"
 		],
 		"historia": [],
 		"nutricion": [],

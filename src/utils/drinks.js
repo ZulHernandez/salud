@@ -345,7 +345,7 @@ const drinks = {
 		},
 		ingredients: [
 			{ alcohol: licours["vino espumoso"], quantity: 22.5 },
-			{ alcohol: licours["clara de huevo"], quantity: 15 },
+			{ alcohol: licours["egg white"], quantity: 15 },
 			{ alcohol: licours["sugar syrup \"rich\""], quantity: 10 },
 			{ alcohol: licours["lemon juice"], quantity: 22.5 },
 			{ alcohol: licours["triple sec liqueur"], quantity: 22.5 },
@@ -867,7 +867,7 @@ const drinks = {
 			glass: glassware["coupe - coupette - champagne"],
 		},
 		ingredients: [
-			{ alcohol: licours["clara de huevo"], quantity: 10 },
+			{ alcohol: licours["egg white"], quantity: 10 },
 			{ alcohol: licours["lemon juice"], quantity: 22.5 },
 			{ alcohol: licours["dry vermouth"], quantity: 15 },
 			{ alcohol: licours["raspberry jam"], quantity: 22.5 },
@@ -1346,6 +1346,678 @@ const drinks = {
 		referencias: [
 		],
 		mix_color: "#601d01",
+	},
+	"paper plane": {
+		name: "paper plane",
+		glass: {
+			name: "coupe - coupette - champagne",
+			glass: glassware["coupe - coupette - champagne"],
+		},
+		ingredients: [
+			{ alcohol: licours["lemon juice"], quantity: 22.5 },
+			{ alcohol: licours["aperol-style liqueur"], quantity: 22.5 },
+			{ alcohol: licours["quintessentia"], quantity: 22.5 },
+			{ alcohol: licours["bourbon whiskey"], quantity: 22.5 },
+		],
+		ganish: [
+			glassware["coupe - coupette - champagne"].ganish.lima,
+			glassware["coupe - coupette - champagne"].ganish.paper_plane,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 168,
+			alcVol: 16.73,
+		},
+		preparacion: [
+			"enfría previamente una copa",
+			"arma un pequeño avión de papel o un poco de cascara de lima",
+		],
+		servir: [
+			"agita todos los ingredientes con hielo",
+			"cuela todo en el vaso frío",
+		],
+		adorno: [
+			"adorna con el avión de papel en un palillo o deja la cascara de lima flotar",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#c03f02",
+	},
+	"vieux carré cocktail": {
+		name: "vieux carré cocktail",
+		glass: {
+			name: "old fashioned",
+			glass: glassware["old fashioned"],
+		},
+		ingredients: [
+			{ alcohol: licours["d.o.m liqueur"], quantity: 10 },
+			{ alcohol: licours["rosso vermouth"], quantity: 22.5 },
+			{ alcohol: licours["brandy"], quantity: 22.5 },
+			{ alcohol: licours["straight rye whiskey"], quantity: 22.5 },
+		],
+		ganish: [
+			glassware["old fashioned"].ganish.ice_cube,
+			glassware["old fashioned"].ganish.lima,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 169,
+			alcVol: 28.35,
+		},
+		preparacion: [
+			"enfría previamente un old fashioned",
+			"prepara una poco de cascara de lima",
+		],
+		servir: [
+			"mezcla todos los ingredientes con hielo",
+			"cuela en el vaso lleno de hielo",
+		],
+		adorno: [
+			"exprime un poco de la cascara en el trago y usa como adorno",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#d04d00",
+	},
+	"whiskey sour": {
+		name: "whiskey sour",
+		glass: {
+			name: "old fashioned",
+			glass: glassware["old fashioned"],
+		},
+		ingredients: [
+			{ alcohol: licours["egg white"], quantity: 15 },
+			{ alcohol: licours["saline solution"], quantity: 0.5 },
+			{ alcohol: licours["sugar syrup \"rich\""], quantity: 20.5 },
+			{ alcohol: licours["lemon juice"], quantity: 30 },
+			{ alcohol: licours["bourbon whiskey"], quantity: 60 },
+		],
+		ganish: [
+			glassware["old fashioned"].ganish.cherries,
+			glassware["old fashioned"].ganish.lima,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 227,
+			alcVol: 16,
+		},
+		preparacion: [
+			"enfría previamente un old fashioned",
+			"prepara una rodaja de lima y algunas cerezas macraschino",
+		],
+		servir: [
+			"agita todos los ingredientes con hielo",
+			"regresa el trago al shaker y vuelve a agitar sin hielo",
+			"cuela en el vaso lleno de hielo",
+		],
+		adorno: [
+			"adorna con la rodaja de lima y las cerezas",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#d49645",
+	},
+	"espresso martini": {
+		name: "espresso martini",
+		glass: {
+			name: "martini",
+			glass: glassware["martini"],
+		},
+		ingredients: [
+			{ alcohol: licours["saline solution"], quantity: 0.5 },
+			{ alcohol: licours["espresso coffee liqueur"], quantity: 20 },
+			{ alcohol: licours["espresso coffee"], quantity: 30 },
+			{ alcohol: licours["vodka"], quantity: 45 },
+		],
+		ganish: [
+			glassware["martini"].ganish.coffe_beans,
+			glassware["martini"].ganish.lima,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 175,
+			alcVol: 18.57,
+		},
+		preparacion: [
+			"enfría previamente un martini",
+			"prepara una cascara de lima y algunos granos de cafe tostado",
+		],
+		servir: [
+			"agita todos los ingredientes con hielo",
+			"cuela en el vaso frío",
+		],
+		adorno: [
+			"exprime la cascara en el trago",
+			"adorna con granos de café en forma de flor al centro",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#2f1106",
+	},
+	"enzoni": {
+		name: "enzoni",
+		glass: {
+			name: "old fashioned",
+			glass: glassware["old fashioned"],
+		},
+		ingredients: [
+			{ alcohol: licours["sugar syrup \"rich\""], quantity: 15 },
+			{ alcohol: licours["lemon juice"], quantity: 20 },
+			{ alcohol: licours["campari-style liqueur"], quantity: 30 },
+			{ alcohol: licours["london dry gin"], quantity: 30 },
+		],
+		ganish: [
+			glassware["old fashioned"].ganish.ice_cube,
+			glassware["old fashioned"].ganish.orange,
+			glassware["old fashioned"].ganish.uva_sin_semilla,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: null,
+			alcVol: null,
+		},
+		preparacion: [
+			"enfría previamente un old fashioned",
+			"prepara una rodaja de naranja y algunas uvas verdes sin semilla",
+		],
+		servir: [
+			"macera algunas uvas en la base del shaker",
+			"agrega el resto de ingredientes y agita con hielo",
+			"cuela en el vaso lleno de hielo",
+		],
+		adorno: [
+			"adorna con la cascara de naranja y algunas uvas",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#c6482d",
+	},
+	"mojito": {
+		name: "mojito",
+		glass: {
+			name: "collins",
+			glass: glassware["collins"],
+		},
+		ingredients: [
+			{ alcohol: licours["soda water"], quantity: 15 },
+			{ alcohol: licours["sugar syrup \"rich\""], quantity: 10 },
+			{ alcohol: licours["lime juice"], quantity: 15 },
+			{ alcohol: licours["light gold rum"], quantity: 60 },
+		],
+		ganish: [
+			glassware["collins"].ganish.lemon,
+			glassware["collins"].ganish.mint,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: null,
+			alcVol: null,
+		},
+		preparacion: [
+			"enfría previamente un collins",
+			"prepara algunas hojas de menta",
+		],
+		servir: [
+			"agrega las hojas de menta, el ron, el jugo de limón y el sirope de azúcar al vaso lleno a 2/3 de hielo triturado",
+			"mezcla todo con una cuchara",
+			"rellena el vaso con más hielo triturado",
+			"termina de llenar el vaso con agua gasificada",
+		],
+		adorno: [
+			"adorna con más hojas de menta",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#bfc3ad",
+	},
+	"singapore sling": {
+		name: "singapore sling",
+		glass: {
+			name: "collins",
+			glass: glassware["collins"],
+		},
+		ingredients: [
+			{ alcohol: licours["grenadine"], quantity: 2.5 },
+			{ alcohol: licours["lime juice"], quantity: 15 },
+			{ alcohol: licours["pinapple juice"], quantity: 45 },
+			{ alcohol: licours["triple sec liqueur"], quantity: 7.5 },
+			{ alcohol: licours["d.o.m liqueur"], quantity: 7.5 },
+			{ alcohol: licours["cherry liqueur"], quantity: 15 },
+			{ alcohol: licours["london dry gin"], quantity: 45 },
+		],
+		ganish: [
+			glassware["collins"].ganish.cherries,
+			glassware["collins"].ganish.ice_cube,
+			glassware["collins"].ganish.pina,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 226,
+			alcVol: 15.09,
+		},
+		preparacion: [
+			"enfría previamente un collins",
+			"prepara un trozo (aprox. 1/8 de rodaja) de piña y algunas cerezas maraschino",
+		],
+		servir: [
+			"agita todos los ingredientes con hielo",
+			"cuela en el vaso lleno de hielo",
+		],
+		adorno: [
+			"adorna con la piña y algunas cerezas",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#d76a16",
+	},
+	"ultima palabra": {
+		name: "ultima palabra",
+		glass: {
+			name: "coupe - coupette - champagne",
+			glass: glassware["coupe - coupette - champagne"],
+		},
+		ingredients: [
+			{ alcohol: licours["mineral water"], quantity: 10, chill: true },
+			{ alcohol: licours["lime juice"], quantity: 22.5 },
+			{ alcohol: licours["pinapple juice"], quantity: 22.5 },
+			{ alcohol: licours["maraschino liqueur"], quantity: 22.5 },
+			{ alcohol: licours["herbal liqueur"], quantity: 22.5 },
+			{ alcohol: licours["mezcal cristalino"], quantity: 22.5 },
+		],
+		ganish: [
+			glassware["coupe - coupette - champagne"].ganish.tomillo,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 193,
+			alcVol: 17.42,
+		},
+		preparacion: [
+			"enfría previamente una copa",
+			"prepara algunas ramitas pequeñas de tomillo",
+		],
+		servir: [
+			"agita todos los ingredientes con hielo",
+			"cuela en la copa fría",
+		],
+		adorno: [
+			"adorna con el tomillo",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#d5cb55",
+	},
+	"caipirinha": {
+		name: "caipirinha",
+		glass: {
+			name: "highball - hi ball",
+			glass: glassware["highball - hi ball"],
+		},
+		ingredients: [
+			{ alcohol: licours["agave syrup"], quantity: 12 },
+		],
+		ganish: [
+			glassware["highball - hi ball"].ganish.azucar_glas,
+			glassware["highball - hi ball"].ganish.ice_cube,
+			glassware["highball - hi ball"].ganish.lemon,
+			glassware["highball - hi ball"].ganish.palito_de_paleta,
+			glassware["highball - hi ball"].ganish.pina,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: null,
+			alcVol: null,
+		},
+		preparacion: [
+			"enfría previamente un highball",
+			"ten a la mano un palito de paleta",
+		],
+		servir: [
+			"corta un limón de polo a polo y retira el centro cortando en V",
+			"corta de nuevo en rodajas a mitades hasta tener entre 6-8 rodajas en la base del shaker",
+			"agrega 3 cucharaditas de azúcar glas y macera",
+			"agrega un poco de hielo",
+			"una vez que el azúcar y el jugo de limón estén bien integrados viértelos al vaso",
+			"agrega la cachaça al shaker para recoger el resto del jugo de limón con azúcar que quedo revolviendo un poco y viértelo al vaso",
+			"llena a la mitad el vaso con hielo trozado y mezcla con una cuchara",
+			"termina de llenar el vaso con más hielo y agua mineral",
+		],
+		adorno: [
+			"agrega el palito de paleta como adorno",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#ddcca4",
+	},
+	"well oiled mai tai": {
+		name: "well oiled mai tai",
+		glass: {
+			name: "double old fashioned",
+			glass: glassware["double old fashioned"],
+		},
+		ingredients: [
+			{ alcohol: licours["lime juice"], quantity: 22.5 },
+			{ alcohol: licours["almond sugar syrup"], quantity: 15 },
+			{ alcohol: licours["falernum liqueur"], quantity: 7.5 },
+			{ alcohol: licours["caribbean blended rum"], quantity: 60 },
+		],
+		ganish: [
+			glassware["double old fashioned"].ganish.pina,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 245,
+			alcVol: 17.84,
+		},
+		preparacion: [
+			"enfría previamente un double old fashioned",
+			"prepara una mitad de cascara de limón, hojas de menta, un cubito de piña y algunas cerezas maraschino",
+		],
+		servir: [
+			"agita todos los ingredientes con hielo",
+			"cuela en el vaso lleno de hielo trozado",
+		],
+		adorno: [
+			"adorna con la cascarade limón, bastante hojas de menta y el trozo de piña",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#cbb378",
+	},
+	"tommy's margarita": {
+		name: "tommy's margarita",
+		glass: {
+			name: "old fashioned",
+			glass: glassware["old fashioned"],
+		},
+		ingredients: [
+			{ alcohol: licours["agave syrup"], quantity: 15 },
+			{ alcohol: licours["lime juice"], quantity: 30 },
+			{ alcohol: licours["reposado tequila"], quantity: 60 },
+		],
+		ganish: [
+			glassware["old fashioned"].ganish.ice_cube,
+			glassware["old fashioned"].ganish.lemon,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 180,
+			alcVol: 15.97,
+		},
+		preparacion: [
+			"enfría previamente un old fashioned",
+			"prepara una rodaja de limón",
+		],
+		servir: [
+			"agita todos los ingredientes",
+			"cuela en el vaso lleno de hielo",
+		],
+		adorno: [
+			"usa la cascara como adorno",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#c6c09b",
+	},
+	"old fashioned cocktail": {
+		name: "old fashioned cocktail",
+		glass: {
+			name: "old fashioned",
+			glass: glassware["old fashioned"],
+		},
+		ingredients: [
+			{ alcohol: licours["saline solution"], quantity: 0.5 },
+			{ alcohol: licours["brown sugar syrup"], quantity: 10 },
+			{ alcohol: licours["straight rye whiskey"], quantity: 30 },
+			{ alcohol: licours["bourbon whiskey"], quantity: 45 },
+		],
+		ganish: [
+			glassware["old fashioned"].ganish.orange,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 213,
+			alcVol: 32.62,
+		},
+		preparacion: [
+			"enfría previamente un old fashioned",
+			"prepara un poco de cascara de naranja",
+		],
+		servir: [
+			"mezcla los ingredientes con hielo",
+			"cuela en el baso con un bloque grande de hielo",
+		],
+		adorno: [
+			"exprime un poco de la cascara y úsala como adorno",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#d29e39",
+	},
+	"ruby": {
+		name: "ruby",
+		glass: {
+			name: "coupe - coupette - champagne",
+			glass: glassware["coupe - coupette - champagne"],
+		},
+		ingredients: [
+			{ alcohol: licours["saline solution"], quantity: 0.5 },
+			{ alcohol: licours["egg white"], quantity: 15 },
+			{ alcohol: licours["lemon juice"], quantity: 22.5 },
+			{ alcohol: licours["grapefruit juice"], quantity: 22.5 },
+			{ alcohol: licours["aperol-style liqueur"], quantity: 15 },
+			{ alcohol: licours["elderflower liqueur"], quantity: 22.5 },
+			{ alcohol: licours["vodka"], quantity: 45 },
+		],
+		ganish: [
+			glassware["coupe - coupette - champagne"].ganish.toronja,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 208,
+			alcVol: 12.47,
+		},
+		preparacion: [
+			"enfría previamente una copa",
+			"prepara un poco de cascara de toronja",
+		],
+		servir: [
+			"agita todos los ingredientes con hielo",
+			"vuelve a agitar ahora sin hielo",
+			"cuela en la copa fría",
+		],
+		adorno: [
+			"exprime un poco de la cascara sobre el coctel y úsala como adorno",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#da6f3d",
+	},
+	"pisco sour": {
+		name: "pisco sour",
+		glass: {
+			name: "coupe - coupette - champagne",
+			glass: glassware["coupe - coupette - champagne"],
+		},
+		ingredients: [
+			{ alcohol: licours["saline solution"], quantity: 0.5 },
+			{ alcohol: licours["blossom water"], quantity: 2.5 },
+			{ alcohol: licours["egg white"], quantity: 20 },
+			{ alcohol: licours["sugar syrup \"rich\""], quantity: 15 },
+			{ alcohol: licours["lemon juice"], quantity: 7.5 },
+			{ alcohol: licours["lime juice"], quantity: 15 },
+			{ alcohol: licours["pisco"], quantity: 60 },
+		],
+		ganish: [
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 155,
+			alcVol: 14.7,
+		},
+		preparacion: [
+			"enfría previamente una copa",
+			"prepara unas gotas de aromatico",
+		],
+		servir: [
+			"agita todos los ingredientes con hielo",
+			"vuelve a agitar sin hielo",
+			"cuela en la copa fría",
+		],
+		adorno: [
+			"agrega el aromático hasta arriba de la espuma",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#f2deb1",
+	},
+	"ramos gin fizz": {
+		name: "ramos gin fizz",
+		glass: {
+			name: "collins",
+			glass: glassware["collins"],
+		},
+		ingredients: [
+			{ alcohol: licours["soda water"], quantity: 10 },
+			{ alcohol: licours["crema batida"], quantity: 22.5 },
+			{ alcohol: licours["egg white"], quantity: 22.5 },
+			{ alcohol: licours["extracto de vainilla"], quantity: 0.5 },
+			{ alcohol: licours["blossom water"], quantity: 1.5 },
+			{ alcohol: licours["sugar syrup \"rich\""], quantity: 22.5 },
+			{ alcohol: licours["lime juice"], quantity: 15 },
+			{ alcohol: licours["lemon juice"], quantity: 15 },
+			{ alcohol: licours["gin"], quantity: 60 },
+		],
+		ganish: [
+			glassware["collins"].ganish.orange,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 292,
+			alcVol: 11.5,
+		},
+		preparacion: [
+			"enfría previamente un collins",
+			"prepara una rodaja de naranja y unas hojas de menta",
+		],
+		servir: [
+			"agita todos los ingredientes exceptuando el agua gasificada con hielo",
+			"agita una vez más ahora sin hielo para emulsificar",
+			"vierte lentamente 2/3 de la mezcla en el vaso frio al mismo tiempo que agregar agua gasificada para mezclar perfectamente. No llenes el baso, deja espacio para el resto de mezcla",
+			"deja reposar el trago 1 minuto mientras mantienes la temperatura del vaso en un refrigerador",
+			"termina de verter el resto de la mezcla al vaso",
+		],
+		adorno: [
+			"adora con un cuarto de la rodaja de naranja y algunas hojas de menta",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#fbf1ce",
+	},
+	"rum swizzle": {
+		name: "rum swizzle",
+		glass: {
+			name: "collins",
+			glass: glassware["collins"],
+		},
+		ingredients: [
+			{ alcohol: licours["aromatic bitters"], quantity: 1 },
+			{ alcohol: licours["brown sugar syrup"], quantity: 15 },
+			{ alcohol: licours["lemon juice"], quantity: 7.5 },
+			{ alcohol: licours["lime juice"], quantity: 15 },
+			{ alcohol: licours["falernum liqueur"], quantity: 20 },
+			{ alcohol: licours["caribbean blended rum"], quantity: 60 },
+		],
+		ganish: [
+			glassware["collins"].ganish.mint,
+			glassware["collins"].ganish.orange,
+			glassware["collins"].ganish.popote,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 285,
+			alcVol: 21.41,
+		},
+		preparacion: [
+			"enfría previamente un collins",
+			"prepara una rodaja de naranja y unas hojas de menta",
+		],
+		servir: [
+			"vierte los ingredientes en el vaso frio",
+			"rellena 2/3 del vaso con hielo triturado y mezcla",
+			"agrega más hielo triturada y vuelve a mezclar",
+		],
+		adorno: [
+			"adorna con la naranja y las hojas de menta",
+			"sirve con un popote para beber mejor",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#dab337",
 	},
 };
 

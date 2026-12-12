@@ -91,10 +91,6 @@ const licours = {
 		name: "soda water",
 		color: "#f6f6f6",
 	},
-	"clara de huevo": {
-		name: "clara de huevo",
-		color: "#f6d38a",
-	},
 	"vino espumoso": {
 		name: "vino espumoso",
 		color: "#ebb89d",
@@ -238,6 +234,74 @@ const licours = {
 	"orange juice": {
 		name: "orange juice",
 		color: "#f59a00",
+	},
+	"quintessentia": {
+		name: "quintessentia",
+		color: "#be1f0c",
+	},
+	"espresso coffee": {
+		name: "espresso coffee",
+		color: "#11090a",
+	},
+	"espresso coffee liqueur": {
+		name: "espresso coffee liqueur",
+		color: "#3c2621",
+	},
+	"cherry liqueur": {
+		name: "cherry liqueur",
+		color: "#410210",
+	},
+	"pinapple juice": {
+		name: "pinapple juice",
+		color: "#f9da5c",
+	},
+	"grenadine": {
+		name: "grenadine",
+		color: "#b00208",
+	},
+	"cachaça": {
+		name: "cachaça",
+		color: "#e9e9e9",
+	},
+	"caribbean blended rum": {
+		name: "caribbean blended rum",
+		color: "#f09702",
+	},
+	"almond sugar syrup": {
+		name: "almond sugar syrup",
+		color: "#ece5d7",
+	},
+	"egg white": {
+		name: "egg white",
+		color: "#f6d38a",
+	},
+	"grapefruit juice": {
+		name: "grapefruit juice",
+		color: "#da4f38",
+	},
+	"blossom water": {
+		name: "blossom water",
+		color: "#e3e3e3",
+	},
+	"aromatic bitters": {
+		name: "aromatic bitters",
+		color: "#2b0202",
+	},
+	"pisco": {
+		name: "pisco",
+		color: "#efefef",
+	},
+	"extracto de vainilla": {
+		name: "extracto de vainilla",
+		color: "#2c0e0b",
+	},
+	"crema batida": {
+		name: "crema batida",
+		color: "#dfdcd2",
+	},
+	"gin": {
+		name: "gin",
+		color: "#dadada",
 	},
 };
 

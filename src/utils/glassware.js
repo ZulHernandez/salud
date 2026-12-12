@@ -90,6 +90,13 @@ import fresa from "../assets/icons/ganish/fresa.svg";
 import azucarGlas from "../assets/icons/ganish/azucar-glas.svg";
 import borraja from "../assets/icons/ganish/borraja.svg";
 import almendrasEnSalmuera from "../assets/icons/ganish/almendras-en-salmuera.svg";
+import paperPlane from "../assets/icons/ganish/paper-plane.svg";
+import uvaVerdeSinSemilla from "../assets/icons/ganish/uva-sin-semilla.svg";
+import tomillo from "../assets/icons/ganish/tomillo.svg";
+import palitoDePaleta from "../assets/icons/ganish/palito-de-paleta.svg";
+import pina from "../assets/icons/ganish/pina.svg";
+import toronja from "../assets/icons/ganish/toronja.svg";
+import popote from "../assets/icons/ganish/popote.svg";
 
 const glassware = {
 	"absinthe": {
@@ -170,6 +177,34 @@ const glassware = {
 			"almendras_en_salmuera": {
 				name: "almendras en salmuera",
 				icon: almendrasEnSalmuera,
+			},
+			"paper_plane": {
+				name: "paper plane",
+				icon: paperPlane,
+			},
+			"uva_sin_semilla": {
+				name: "uva verde sin semilla",
+				icon: uvaVerdeSinSemilla,
+			},
+			"tomillo": {
+				name: "tomillo",
+				icon: tomillo,
+			},
+			"palito_de_paleta": {
+				name: "palito de paleta",
+				icon: palitoDePaleta,
+			},
+			"pina": {
+				name: "piña",
+				icon: pina,
+			},
+			"toronja": {
+				name: "toronja",
+				icon: toronja,
+			},
+			"popote": {
+				name: "popote",
+				icon: popote,
 			},
 		},
 	},
@@ -252,6 +287,34 @@ const glassware = {
 				name: "almendras en salmuera",
 				icon: almendrasEnSalmuera,
 			},
+			"paper_plane": {
+				name: "paper plane",
+				icon: paperPlane,
+			},
+			"uva_sin_semilla": {
+				name: "uva verde sin semilla",
+				icon: uvaVerdeSinSemilla,
+			},
+			"tomillo": {
+				name: "tomillo",
+				icon: tomillo,
+			},
+			"palito_de_paleta": {
+				name: "palito de paleta",
+				icon: palitoDePaleta,
+			},
+			"pina": {
+				name: "piña",
+				icon: pina,
+			},
+			"toronja": {
+				name: "toronja",
+				icon: toronja,
+			},
+			"popote": {
+				name: "popote",
+				icon: popote,
+			},
 		},
 	},
 	"collins": {
@@ -332,6 +395,34 @@ const glassware = {
 			"almendras_en_salmuera": {
 				name: "almendras en salmuera",
 				icon: almendrasEnSalmuera,
+			},
+			"paper_plane": {
+				name: "paper plane",
+				icon: paperPlane,
+			},
+			"uva_sin_semilla": {
+				name: "uva verde sin semilla",
+				icon: uvaVerdeSinSemilla,
+			},
+			"tomillo": {
+				name: "tomillo",
+				icon: tomillo,
+			},
+			"palito_de_paleta": {
+				name: "palito de paleta",
+				icon: palitoDePaleta,
+			},
+			"pina": {
+				name: "piña",
+				icon: pina,
+			},
+			"toronja": {
+				name: "toronja",
+				icon: toronja,
+			},
+			"popote": {
+				name: "popote",
+				icon: popote,
 			},
 		},
 	},
@@ -414,6 +505,34 @@ const glassware = {
 				name: "almendras en salmuera",
 				icon: almendrasEnSalmuera,
 			},
+			"paper_plane": {
+				name: "paper plane",
+				icon: paperPlane,
+			},
+			"uva_sin_semilla": {
+				name: "uva verde sin semilla",
+				icon: uvaVerdeSinSemilla,
+			},
+			"tomillo": {
+				name: "tomillo",
+				icon: tomillo,
+			},
+			"palito_de_paleta": {
+				name: "palito de paleta",
+				icon: palitoDePaleta,
+			},
+			"pina": {
+				name: "piña",
+				icon: pina,
+			},
+			"toronja": {
+				name: "toronja",
+				icon: toronja,
+			},
+			"popote": {
+				name: "popote",
+				icon: popote,
+			},
 		},
 	},
 	"coupe - coupette - champagne": {
@@ -494,6 +613,34 @@ const glassware = {
 			"almendras_en_salmuera": {
 				name: "almendras en salmuera",
 				icon: almendrasEnSalmuera,
+			},
+			"paper_plane": {
+				name: "paper plane",
+				icon: paperPlane,
+			},
+			"uva_sin_semilla": {
+				name: "uva verde sin semilla",
+				icon: uvaVerdeSinSemilla,
+			},
+			"tomillo": {
+				name: "tomillo",
+				icon: tomillo,
+			},
+			"palito_de_paleta": {
+				name: "palito de paleta",
+				icon: palitoDePaleta,
+			},
+			"pina": {
+				name: "piña",
+				icon: pina,
+			},
+			"toronja": {
+				name: "toronja",
+				icon: toronja,
+			},
+			"popote": {
+				name: "popote",
+				icon: popote,
 			},
 		},
 	},
@@ -576,6 +723,34 @@ const glassware = {
 				name: "almendras en salmuera",
 				icon: almendrasEnSalmuera,
 			},
+			"paper_plane": {
+				name: "paper plane",
+				icon: paperPlane,
+			},
+			"uva_sin_semilla": {
+				name: "uva verde sin semilla",
+				icon: uvaVerdeSinSemilla,
+			},
+			"tomillo": {
+				name: "tomillo",
+				icon: tomillo,
+			},
+			"palito_de_paleta": {
+				name: "palito de paleta",
+				icon: palitoDePaleta,
+			},
+			"pina": {
+				name: "piña",
+				icon: pina,
+			},
+			"toronja": {
+				name: "toronja",
+				icon: toronja,
+			},
+			"popote": {
+				name: "popote",
+				icon: popote,
+			},
 		},
 	},
 	"flute": {
@@ -656,6 +831,34 @@ const glassware = {
 			"almendras_en_salmuera": {
 				name: "almendras en salmuera",
 				icon: almendrasEnSalmuera,
+			},
+			"paper_plane": {
+				name: "paper plane",
+				icon: paperPlane,
+			},
+			"uva_sin_semilla": {
+				name: "uva verde sin semilla",
+				icon: uvaVerdeSinSemilla,
+			},
+			"tomillo": {
+				name: "tomillo",
+				icon: tomillo,
+			},
+			"palito_de_paleta": {
+				name: "palito de paleta",
+				icon: palitoDePaleta,
+			},
+			"pina": {
+				name: "piña",
+				icon: pina,
+			},
+			"toronja": {
+				name: "toronja",
+				icon: toronja,
+			},
+			"popote": {
+				name: "popote",
+				icon: popote,
 			},
 		},
 	},
@@ -738,6 +941,34 @@ const glassware = {
 				name: "almendras en salmuera",
 				icon: almendrasEnSalmuera,
 			},
+			"paper_plane": {
+				name: "paper plane",
+				icon: paperPlane,
+			},
+			"uva_sin_semilla": {
+				name: "uva verde sin semilla",
+				icon: uvaVerdeSinSemilla,
+			},
+			"tomillo": {
+				name: "tomillo",
+				icon: tomillo,
+			},
+			"palito_de_paleta": {
+				name: "palito de paleta",
+				icon: palitoDePaleta,
+			},
+			"pina": {
+				name: "piña",
+				icon: pina,
+			},
+			"toronja": {
+				name: "toronja",
+				icon: toronja,
+			},
+			"popote": {
+				name: "popote",
+				icon: popote,
+			},
 		},
 	},
 	"highball - hi ball": {
@@ -818,6 +1049,34 @@ const glassware = {
 			"almendras_en_salmuera": {
 				name: "almendras en salmuera",
 				icon: almendrasEnSalmuera,
+			},
+			"paper_plane": {
+				name: "paper plane",
+				icon: paperPlane,
+			},
+			"uva_sin_semilla": {
+				name: "uva verde sin semilla",
+				icon: uvaVerdeSinSemilla,
+			},
+			"tomillo": {
+				name: "tomillo",
+				icon: tomillo,
+			},
+			"palito_de_paleta": {
+				name: "palito de paleta",
+				icon: palitoDePaleta,
+			},
+			"pina": {
+				name: "piña",
+				icon: pina,
+			},
+			"toronja": {
+				name: "toronja",
+				icon: toronja,
+			},
+			"popote": {
+				name: "popote",
+				icon: popote,
 			},
 		},
 	},
@@ -900,6 +1159,34 @@ const glassware = {
 				name: "almendras en salmuera",
 				icon: almendrasEnSalmuera,
 			},
+			"paper_plane": {
+				name: "paper plane",
+				icon: paperPlane,
+			},
+			"uva_sin_semilla": {
+				name: "uva verde sin semilla",
+				icon: uvaVerdeSinSemilla,
+			},
+			"tomillo": {
+				name: "tomillo",
+				icon: tomillo,
+			},
+			"palito_de_paleta": {
+				name: "palito de paleta",
+				icon: palitoDePaleta,
+			},
+			"pina": {
+				name: "piña",
+				icon: pina,
+			},
+			"toronja": {
+				name: "toronja",
+				icon: toronja,
+			},
+			"popote": {
+				name: "popote",
+				icon: popote,
+			},
 		},
 	},
 	"julep": {
@@ -980,6 +1267,34 @@ const glassware = {
 			"almendras_en_salmuera": {
 				name: "almendras en salmuera",
 				icon: almendrasEnSalmuera,
+			},
+			"paper_plane": {
+				name: "paper plane",
+				icon: paperPlane,
+			},
+			"uva_sin_semilla": {
+				name: "uva verde sin semilla",
+				icon: uvaVerdeSinSemilla,
+			},
+			"tomillo": {
+				name: "tomillo",
+				icon: tomillo,
+			},
+			"palito_de_paleta": {
+				name: "palito de paleta",
+				icon: palitoDePaleta,
+			},
+			"pina": {
+				name: "piña",
+				icon: pina,
+			},
+			"toronja": {
+				name: "toronja",
+				icon: toronja,
+			},
+			"popote": {
+				name: "popote",
+				icon: popote,
 			},
 		},
 	},
@@ -1062,6 +1377,34 @@ const glassware = {
 				name: "almendras en salmuera",
 				icon: almendrasEnSalmuera,
 			},
+			"paper_plane": {
+				name: "paper plane",
+				icon: paperPlane,
+			},
+			"uva_sin_semilla": {
+				name: "uva verde sin semilla",
+				icon: uvaVerdeSinSemilla,
+			},
+			"tomillo": {
+				name: "tomillo",
+				icon: tomillo,
+			},
+			"palito_de_paleta": {
+				name: "palito de paleta",
+				icon: palitoDePaleta,
+			},
+			"pina": {
+				name: "piña",
+				icon: pina,
+			},
+			"toronja": {
+				name: "toronja",
+				icon: toronja,
+			},
+			"popote": {
+				name: "popote",
+				icon: popote,
+			},
 		},
 	},
 	"martini": {
@@ -1142,6 +1485,34 @@ const glassware = {
 			"almendras_en_salmuera": {
 				name: "almendras en salmuera",
 				icon: almendrasEnSalmuera,
+			},
+			"paper_plane": {
+				name: "paper plane",
+				icon: paperPlane,
+			},
+			"uva_sin_semilla": {
+				name: "uva verde sin semilla",
+				icon: uvaVerdeSinSemilla,
+			},
+			"tomillo": {
+				name: "tomillo",
+				icon: tomillo,
+			},
+			"palito_de_paleta": {
+				name: "palito de paleta",
+				icon: palitoDePaleta,
+			},
+			"pina": {
+				name: "piña",
+				icon: pina,
+			},
+			"toronja": {
+				name: "toronja",
+				icon: toronja,
+			},
+			"popote": {
+				name: "popote",
+				icon: popote,
 			},
 		},
 	},
@@ -1224,6 +1595,34 @@ const glassware = {
 				name: "almendras en salmuera",
 				icon: almendrasEnSalmuera,
 			},
+			"paper_plane": {
+				name: "paper plane",
+				icon: paperPlane,
+			},
+			"uva_sin_semilla": {
+				name: "uva verde sin semilla",
+				icon: uvaVerdeSinSemilla,
+			},
+			"tomillo": {
+				name: "tomillo",
+				icon: tomillo,
+			},
+			"palito_de_paleta": {
+				name: "palito de paleta",
+				icon: palitoDePaleta,
+			},
+			"pina": {
+				name: "piña",
+				icon: pina,
+			},
+			"toronja": {
+				name: "toronja",
+				icon: toronja,
+			},
+			"popote": {
+				name: "popote",
+				icon: popote,
+			},
 		},
 	},
 	"nick & nora": {
@@ -1304,6 +1703,34 @@ const glassware = {
 			"almendras_en_salmuera": {
 				name: "almendras en salmuera",
 				icon: almendrasEnSalmuera,
+			},
+			"paper_plane": {
+				name: "paper plane",
+				icon: paperPlane,
+			},
+			"uva_sin_semilla": {
+				name: "uva verde sin semilla",
+				icon: uvaVerdeSinSemilla,
+			},
+			"tomillo": {
+				name: "tomillo",
+				icon: tomillo,
+			},
+			"palito_de_paleta": {
+				name: "palito de paleta",
+				icon: palitoDePaleta,
+			},
+			"pina": {
+				name: "piña",
+				icon: pina,
+			},
+			"toronja": {
+				name: "toronja",
+				icon: toronja,
+			},
+			"popote": {
+				name: "popote",
+				icon: popote,
 			},
 		},
 	},
@@ -1386,6 +1813,34 @@ const glassware = {
 				name: "almendras en salmuera",
 				icon: almendrasEnSalmuera,
 			},
+			"paper_plane": {
+				name: "paper plane",
+				icon: paperPlane,
+			},
+			"uva_sin_semilla": {
+				name: "uva verde sin semilla",
+				icon: uvaVerdeSinSemilla,
+			},
+			"tomillo": {
+				name: "tomillo",
+				icon: tomillo,
+			},
+			"palito_de_paleta": {
+				name: "palito de paleta",
+				icon: palitoDePaleta,
+			},
+			"pina": {
+				name: "piña",
+				icon: pina,
+			},
+			"toronja": {
+				name: "toronja",
+				icon: toronja,
+			},
+			"popote": {
+				name: "popote",
+				icon: popote,
+			},
 		},
 	},
 	"poco grande - piña colada": {
@@ -1466,6 +1921,34 @@ const glassware = {
 			"almendras_en_salmuera": {
 				name: "almendras en salmuera",
 				icon: almendrasEnSalmuera,
+			},
+			"paper_plane": {
+				name: "paper plane",
+				icon: paperPlane,
+			},
+			"uva_sin_semilla": {
+				name: "uva verde sin semilla",
+				icon: uvaVerdeSinSemilla,
+			},
+			"tomillo": {
+				name: "tomillo",
+				icon: tomillo,
+			},
+			"palito_de_paleta": {
+				name: "palito de paleta",
+				icon: palitoDePaleta,
+			},
+			"pina": {
+				name: "piña",
+				icon: pina,
+			},
+			"toronja": {
+				name: "toronja",
+				icon: toronja,
+			},
+			"popote": {
+				name: "popote",
+				icon: popote,
 			},
 		},
 	},
@@ -1548,6 +2031,34 @@ const glassware = {
 				name: "almendras en salmuera",
 				icon: almendrasEnSalmuera,
 			},
+			"paper_plane": {
+				name: "paper plane",
+				icon: paperPlane,
+			},
+			"uva_sin_semilla": {
+				name: "uva verde sin semilla",
+				icon: uvaVerdeSinSemilla,
+			},
+			"tomillo": {
+				name: "tomillo",
+				icon: tomillo,
+			},
+			"palito_de_paleta": {
+				name: "palito de paleta",
+				icon: palitoDePaleta,
+			},
+			"pina": {
+				name: "piña",
+				icon: pina,
+			},
+			"toronja": {
+				name: "toronja",
+				icon: toronja,
+			},
+			"popote": {
+				name: "popote",
+				icon: popote,
+			},
 		},
 	},
 	"sling": {
@@ -1628,6 +2139,34 @@ const glassware = {
 			"almendras_en_salmuera": {
 				name: "almendras en salmuera",
 				icon: almendrasEnSalmuera,
+			},
+			"paper_plane": {
+				name: "paper plane",
+				icon: paperPlane,
+			},
+			"uva_sin_semilla": {
+				name: "uva verde sin semilla",
+				icon: uvaVerdeSinSemilla,
+			},
+			"tomillo": {
+				name: "tomillo",
+				icon: tomillo,
+			},
+			"palito_de_paleta": {
+				name: "palito de paleta",
+				icon: palitoDePaleta,
+			},
+			"pina": {
+				name: "piña",
+				icon: pina,
+			},
+			"toronja": {
+				name: "toronja",
+				icon: toronja,
+			},
+			"popote": {
+				name: "popote",
+				icon: popote,
 			},
 		},
 	},
@@ -1710,6 +2249,34 @@ const glassware = {
 				name: "almendras en salmuera",
 				icon: almendrasEnSalmuera,
 			},
+			"paper_plane": {
+				name: "paper plane",
+				icon: paperPlane,
+			},
+			"uva_sin_semilla": {
+				name: "uva verde sin semilla",
+				icon: uvaVerdeSinSemilla,
+			},
+			"tomillo": {
+				name: "tomillo",
+				icon: tomillo,
+			},
+			"palito_de_paleta": {
+				name: "palito de paleta",
+				icon: palitoDePaleta,
+			},
+			"pina": {
+				name: "piña",
+				icon: pina,
+			},
+			"toronja": {
+				name: "toronja",
+				icon: toronja,
+			},
+			"popote": {
+				name: "popote",
+				icon: popote,
+			},
 		},
 	},
 	"sour": {
@@ -1790,6 +2357,34 @@ const glassware = {
 			"almendras_en_salmuera": {
 				name: "almendras en salmuera",
 				icon: almendrasEnSalmuera,
+			},
+			"paper_plane": {
+				name: "paper plane",
+				icon: paperPlane,
+			},
+			"uva_sin_semilla": {
+				name: "uva verde sin semilla",
+				icon: uvaVerdeSinSemilla,
+			},
+			"tomillo": {
+				name: "tomillo",
+				icon: tomillo,
+			},
+			"palito_de_paleta": {
+				name: "palito de paleta",
+				icon: palitoDePaleta,
+			},
+			"pina": {
+				name: "piña",
+				icon: pina,
+			},
+			"toronja": {
+				name: "toronja",
+				icon: toronja,
+			},
+			"popote": {
+				name: "popote",
+				icon: popote,
 			},
 		},
 	},
@@ -1872,6 +2467,34 @@ const glassware = {
 				name: "almendras en salmuera",
 				icon: almendrasEnSalmuera,
 			},
+			"paper_plane": {
+				name: "paper plane",
+				icon: paperPlane,
+			},
+			"uva_sin_semilla": {
+				name: "uva verde sin semilla",
+				icon: uvaVerdeSinSemilla,
+			},
+			"tomillo": {
+				name: "tomillo",
+				icon: tomillo,
+			},
+			"palito_de_paleta": {
+				name: "palito de paleta",
+				icon: palitoDePaleta,
+			},
+			"pina": {
+				name: "piña",
+				icon: pina,
+			},
+			"toronja": {
+				name: "toronja",
+				icon: toronja,
+			},
+			"popote": {
+				name: "popote",
+				icon: popote,
+			},
 		},
 	},
 	"tiki": {
@@ -1952,6 +2575,34 @@ const glassware = {
 			"almendras_en_salmuera": {
 				name: "almendras en salmuera",
 				icon: almendrasEnSalmuera,
+			},
+			"paper_plane": {
+				name: "paper plane",
+				icon: paperPlane,
+			},
+			"uva_sin_semilla": {
+				name: "uva verde sin semilla",
+				icon: uvaVerdeSinSemilla,
+			},
+			"tomillo": {
+				name: "tomillo",
+				icon: tomillo,
+			},
+			"palito_de_paleta": {
+				name: "palito de paleta",
+				icon: palitoDePaleta,
+			},
+			"pina": {
+				name: "piña",
+				icon: pina,
+			},
+			"toronja": {
+				name: "toronja",
+				icon: toronja,
+			},
+			"popote": {
+				name: "popote",
+				icon: popote,
 			},
 		},
 	},
@@ -2034,6 +2685,34 @@ const glassware = {
 				name: "almendras en salmuera",
 				icon: almendrasEnSalmuera,
 			},
+			"paper_plane": {
+				name: "paper plane",
+				icon: paperPlane,
+			},
+			"uva_sin_semilla": {
+				name: "uva verde sin semilla",
+				icon: uvaVerdeSinSemilla,
+			},
+			"tomillo": {
+				name: "tomillo",
+				icon: tomillo,
+			},
+			"palito_de_paleta": {
+				name: "palito de paleta",
+				icon: palitoDePaleta,
+			},
+			"pina": {
+				name: "piña",
+				icon: pina,
+			},
+			"toronja": {
+				name: "toronja",
+				icon: toronja,
+			},
+			"popote": {
+				name: "popote",
+				icon: popote,
+			},
 		},
 	},
 	"rocks": {
@@ -2114,6 +2793,34 @@ const glassware = {
 			"almendras_en_salmuera": {
 				name: "almendras en salmuera",
 				icon: almendrasEnSalmuera,
+			},
+			"paper_plane": {
+				name: "paper plane",
+				icon: paperPlane,
+			},
+			"uva_sin_semilla": {
+				name: "uva verde sin semilla",
+				icon: uvaVerdeSinSemilla,
+			},
+			"tomillo": {
+				name: "tomillo",
+				icon: tomillo,
+			},
+			"palito_de_paleta": {
+				name: "palito de paleta",
+				icon: palitoDePaleta,
+			},
+			"pina": {
+				name: "piña",
+				icon: pina,
+			},
+			"toronja": {
+				name: "toronja",
+				icon: toronja,
+			},
+			"popote": {
+				name: "popote",
+				icon: popote,
 			},
 		},
 	},
