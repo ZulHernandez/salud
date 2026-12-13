@@ -10,6 +10,7 @@ import {
 	toIdentifier,
 	identificadorUnico,
 	slugify,
+	optimizarSvg,
 } from "./util.mjs";
 
 registrarLoaderDeAssets();
@@ -62,7 +63,7 @@ function slugUnico(nombre, dir, extension = ".svg") {
 function guardarSvg(contenidoSvg, dirAbsoluto, nombreArchivoSinExt, dirRelativoDesdeUtils) {
 	const archivo = path.join(dirAbsoluto, `${nombreArchivoSinExt}.svg`);
 	fs.mkdirSync(dirAbsoluto, { recursive: true });
-	fs.writeFileSync(archivo, contenidoSvg, "utf-8");
+	fs.writeFileSync(archivo, optimizarSvg(contenidoSvg), "utf-8");
 	return `../assets/icons/${dirRelativoDesdeUtils}/${nombreArchivoSinExt}.svg`;
 }
 

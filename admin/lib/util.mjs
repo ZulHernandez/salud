@@ -1,6 +1,7 @@
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { register } from "node:module";
+import { optimize } from "svgo";
 
 // Raíz del proyecto (un nivel arriba de admin/).
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
@@ -97,4 +98,23 @@ export function snakeKeyUnico(usados, base) {
 		n++;
 	}
 	return candidato;
+}
+
+// Optimiza un SVG con svgo (preset por defecto: baja precisión decimal,
+// fusiona <path> del mismo color, limpia metadata sobrante, etc.) para
+// bajar el peso de íconos exportados con de más -algo común al exportar
+// desde herramientas de vectorizado-, sin alterar visualmente el dibujo
+// -verificado a mano comparando render antes/después en varios íconos-.
+// Se aplica automáticamente a CADA ícono SVG que se guarda desde el admin
+// -ver guardarSvg() en glassware.mjs-, así que no hace falta acordarse de
+// optimizar manualmente cada vez que se sube uno nuevo. Si algo sale mal
+// con svgo (SVG raro que no puede parsear), se guarda el original tal
+// cual en vez de tronar la subida.
+export function optimizarSvg(contenidoSvg) {
+	try {
+		const resultado = optimize(contenidoSvg, { multipass: true });
+		return resultado.data || contenidoSvg;
+	} catch {
+		return contenidoSvg;
+	}
 }
