@@ -9,7 +9,7 @@ const drinks = {
 			glass: glassware["double old fashioned"],
 		},
 		ingredients: [
-			{ alcohol: licours["vermouth Rosso"], quantity: 30 },
+			{ alcohol: licours["rosso vermouth"], quantity: 30 },
 			{ alcohol: licours["campari-style liqueur"], quantity: 30 },
 			{ alcohol: licours["london dry gin"], quantity: 30 },
 		],
@@ -23,7 +23,7 @@ const drinks = {
 			alcVol: 21.57,
 		},
 		preparacion: [
-			"enfría un old-fashined previo a la preparación",
+			"enfría un old fashioned previo a la preparación",
 			"prepara una rodaja de naranja o un poco de rayadura de naranja",
 		],
 		servir: [
@@ -68,15 +68,15 @@ const drinks = {
 		},
 		preparacion: [
 			"enfría una coupe previamente",
-			"prepara un poco de ralladura de limón y ensarta algunas cerezas marrasquino en un palito como topping",
+			"prepara un poco de ralladura de limón y ensarta algunas cerezas maraschino en un palito como topping",
 		],
 		servir: [
 			"agita todos los ingredientes con hielo",
 			"cuela el líquido en la copa fría",
 		],
 		adorno: [
-			"exprime un poco de la cascara de limón sobre el trago y descarta",
-			"coloca las cereza ensartadas como adorno final",
+			"exprime un poco de la cáscara de limón sobre el trago y descarta",
+			"coloca las cerezas ensartadas como adorno final",
 		],
 		historia: [
 			"La referencia escrita más antigua conocida a la Última Palabra se encuentra entre una lista de nombres de cócteles en un menú de recuerdo enviado a los miembros del Detroit Athletic Club con la edición de julio-agosto de 1916 de su revista. No hay receta adjunta, solo el nombre del cóctel y su precio respectivo entre los demás cócteles enumerados. A 35 centavos, la última palabra cuesta el doble del precio de un Manhattan.",
@@ -149,14 +149,14 @@ const drinks = {
 		},
 		preparacion: [
 			"enfría previamente una coupe",
-			"prepara un poco de cascara de limón y na rodaja de limón",
+			"prepara un poco de cáscara de limón y una rodaja de limón",
 		],
 		servir: [
 			"agita todos los ingredientes con hielo",
-			"cuela el liquido en la copa fría",
+			"cuela el líquido en la copa fría",
 		],
 		adorno: [
-			"exprime un poco de cascara sobre el coctel y descarta",
+			"exprime un poco de cáscara sobre el coctel y descarta",
 			"adorna con una rodaja de limón",
 		],
 		historia: [
@@ -191,14 +191,14 @@ const drinks = {
 		},
 		preparacion: [
 			"enfría previamente un old fashioned glass",
-			"prepara un poco de gengibre azucarado como tooping",
+			"prepara un poco de jengibre azucarado como topping",
 		],
 		servir: [
 			"agita todos los ingredientes con hielo",
-			"cuela el liquido en el vaso pre-enfriado, preferentemente sobre un bloque de hielo grande para mantener la temperatura",
+			"cuela el líquido en el vaso pre-enfriado, preferentemente sobre un bloque de hielo grande para mantener la temperatura",
 		],
 		adorno: [
-			"adorna con el cubo de gengibre azucarado",
+			"adorna con el cubo de jengibre azucarado",
 		],
 		historia: [
 			"adaptado de una receta de 2005 creada por Sam Ross en Milk & Honey en Manhattan, Nueva York. La receta original de Sam (abajo) requiere ¾ oz de jarabe de miel y jengibre en lugar de licor de jengibre y miel (ver más abajo).",
@@ -253,8 +253,8 @@ const drinks = {
 		],
 		mix_color: "#c6beaa",
 	},
-	"South Side Rickey": {
-		name: "South Side Rickey",
+	"south side rickey": {
+		name: "south side rickey",
 		glass: {
 			name: "collins",
 			glass: glassware["collins"],
@@ -285,7 +285,7 @@ const drinks = {
 			"termina de llenar el vaso con agua gasificada",
 		],
 		adorno: [
-			"adrona con un rodaja de limón y algunas hojas de menta",
+			"adorna con una rodaja de limón y algunas hojas de menta",
 		],
 		historia: [
 			"El clásico South Side Fizz sirvió como Ricky. (Las efervescencias se sirven en vasos altos sin hielo, mientras que los Rickeys se sirven sobre hielo picado)",
@@ -361,7 +361,7 @@ const drinks = {
 		},
 		preparacion: [
 			"enfría previamente la copa",
-			"prepara una adorno de cascara de lima",
+			"prepara un adorno de cáscara de lima",
 		],
 		servir: [
 			"agita el gin, el triple sec liqueur, el jugo de lima, el sirope de azucar y las claras de huevo con hielo",
@@ -370,7 +370,7 @@ const drinks = {
 			"termina de llenar la copa con vino espumoso",
 		],
 		adorno: [
-			"exprime un poco de la cascara de lima sobre el trago y usa la cascara como adorno",
+			"exprime un poco de la cáscara de lima sobre el trago y usa la cáscara como adorno",
 		],
 		historia: [
 		],
@@ -402,14 +402,14 @@ const drinks = {
 		},
 		preparacion: [
 			"enfría previamente una copa",
-			"prepara una cascara de limón enredada",
+			"prepara una cáscara de limón enredada",
 		],
 		servir: [
 			"mezcla todos los ingredientes con hielo",
 			"cuela en la copa fría",
 		],
 		adorno: [
-			"exprime un poc de la cascara en el trago y usa la cascara como adorno",
+			"exprime un poco de la cáscara en el trago y usa la cáscara como adorno",
 		],
 		historia: [
 		],
@@ -434,7 +434,7 @@ const drinks = {
 		],
 		ganish: [
 			glassware["coupe - coupette - champagne"].ganish.orange,
-			glassware["coupe - coupette - champagne"].ganish.coffe_beans,
+			glassware["coupe - coupette - champagne"].ganish.coffee_beans,
 			glassware["coupe - coupette - champagne"].ganish.lima,
 		],
 		unity: "ml",
@@ -444,14 +444,14 @@ const drinks = {
 		},
 		preparacion: [
 			"enfría previamente una copa",
-			"prepara cascara de lima, cascara de naranja y granos de cafe tostado",
+			"prepara cáscara de lima, cáscara de naranja y granos de café tostado",
 		],
 		servir: [
 			"mezcla todos los ingredientes con hielo",
 			"cuela en la copa fría",
 		],
 		adorno: [
-			"exprime la cascara de naranja y lima y descarta",
+			"exprime la cáscara de naranja y lima y descarta",
 			"agrega 3 granos de café tostado como topping",
 		],
 		historia: [
@@ -555,7 +555,7 @@ const drinks = {
 			{ alcohol: licours["sake"], quantity: 45, chill: true },
 		],
 		ganish: [
-			glassware["martini"].ganish.olives_chesse,
+			glassware["martini"].ganish.olives_cheese,
 		],
 		unity: "ml",
 		infoAli: {
@@ -564,7 +564,7 @@ const drinks = {
 		},
 		preparacion: [
 			"enfría previamente un vaso martini",
-			"prepara una aceitunas verdes con centro relleno de queso azul",
+			"prepara unas aceitunas verdes con centro relleno de queso azul",
 		],
 		servir: [
 			"mezcla los ingredientes con hielo",
@@ -648,7 +648,7 @@ const drinks = {
 			"prepara algunas hojas de albahaca",
 		],
 		servir: [
-			"agitar todos los ingredientes con hielo",
+			"agita todos los ingredientes con hielo",
 			"cuela en la copa fría",
 		],
 		adorno: [
@@ -686,7 +686,7 @@ const drinks = {
 		},
 		preparacion: [
 			"enfría previamente una copa",
-			"prepara una hojas de albahaca",
+			"prepara unas hojas de albahaca",
 		],
 		servir: [
 			"agita todos los ingredientes",
@@ -715,7 +715,7 @@ const drinks = {
 			{ alcohol: licours["vodka"], quantity: 30, chill: true },
 		],
 		ganish: [
-			glassware["shot"].ganish.olives_chesse,
+			glassware["shot"].ganish.olives_cheese,
 		],
 		unity: "ml",
 		infoAli: {
@@ -728,7 +728,7 @@ const drinks = {
 		],
 		servir: [
 			"mezcla los ingredientes con hielo",
-			"cuela en un vaso frio o congelado de shot",
+			"cuela en un vaso frío o congelado de shot",
 		],
 		adorno: [
 			"adorna con la aceituna rellena de queso",
@@ -763,14 +763,14 @@ const drinks = {
 		},
 		preparacion: [
 			"enfría previamente una copa",
-			"prepara una cascara de lima",
+			"prepara una cáscara de lima",
 		],
 		servir: [
 			"mezcla todos los ingredientes con hielo",
 			"cuela en la copa fría",
 		],
 		adorno: [
-			"exprime la cascara sobre el trago y adorna con la misma",
+			"exprime la cáscara sobre el trago y adorna con la misma",
 		],
 		historia: [
 		],
@@ -801,14 +801,14 @@ const drinks = {
 		},
 		preparacion: [
 			"enfría previamente un vaso para martini",
-			"prepara algunas aceitunas y cascara de lima",
+			"prepara algunas aceitunas y cáscara de lima",
 		],
 		servir: [
 			"mezcla todos los ingredientes con hielo",
-			"cuela en el vaso frio",
+			"cuela en el vaso frío",
 		],
 		adorno: [
-			"exprime un poco de la cascara de lima en el trago y descarta",
+			"exprime un poco de la cáscara de lima en el trago y descarta",
 			"agrega la aceituna fría al trago",
 		],
 		historia: [
@@ -884,15 +884,15 @@ const drinks = {
 		},
 		preparacion: [
 			"enfría previamente una copa",
-			"prepara un poco de cascara de lima y algunas frambuesas",
+			"prepara un poco de cáscara de lima y algunas frambuesas",
 		],
 		servir: [
 			"agita los ingredientes con hielo",
 			"vuelve a agitar ahora sin hielo para emulsificar",
-			"cuela en la copa fria",
+			"cuela en la copa fría",
 		],
 		adorno: [
-			"exprime un poco de la cascara de lima y descarta",
+			"exprime un poco de la cáscara de lima y descarta",
 			"adorna con frambuesas",
 		],
 		historia: [
@@ -925,14 +925,14 @@ const drinks = {
 		},
 		preparacion: [
 			"enfría previamente una copa",
-			"prepara un poco de cascara de naranja",
+			"prepara un poco de cáscara de naranja",
 		],
 		servir: [
 			"mezcla todos los ingredientes con hielo",
 			"cuela en la copa fría",
 		],
 		adorno: [
-			"exprime la cascara de naranja sobre el trago y adorna con la misma",
+			"exprime la cáscara de naranja sobre el trago y adorna con la misma",
 		],
 		historia: [
 		],
@@ -943,8 +943,8 @@ const drinks = {
 		],
 		mix_color: "#851905",
 	},
-	"Pippin no.2": {
-		name: "Pippin no.2",
+	"pippin no. 2": {
+		name: "pippin no. 2",
 		glass: {
 			name: "coupe - coupette - champagne",
 			glass: glassware["coupe - coupette - champagne"],
@@ -965,14 +965,14 @@ const drinks = {
 		},
 		preparacion: [
 			"enfría previamente una copa",
-			"prepara un poco de cascara de naranja",
+			"prepara un poco de cáscara de naranja",
 		],
 		servir: [
 			"agita todos los ingredientes con hielo",
 			"cuela en una copa fría",
 		],
 		adorno: [
-			"exprime la cascara de naranja y úsala como adorno",
+			"exprime la cáscara de naranja y úsala como adorno",
 		],
 		historia: [
 		],
@@ -982,8 +982,8 @@ const drinks = {
 		],
 		mix_color: "#580c06",
 	},
-	"fruit cup no.1": {
-		name: "fruit cup no.1",
+	"fruit cup no. 1": {
+		name: "fruit cup no. 1",
 		glass: {
 			name: "collins",
 			glass: glassware["collins"],
@@ -1029,8 +1029,8 @@ const drinks = {
 		],
 		mix_color: "#7f2d08",
 	},
-	"Dry Martini Montgomery's": {
-		name: "Dry Martini Montgomery's",
+	"dry martini montgomery's": {
+		name: "dry martini montgomery's",
 		glass: {
 			name: "martini",
 			glass: glassware["martini"],
@@ -1056,7 +1056,7 @@ const drinks = {
 			"cuela en el vaso frío",
 		],
 		adorno: [
-			"exprime un poco de la cascara y adorna con la misma",
+			"exprime un poco de la cáscara y adorna con la misma",
 		],
 		historia: [
 		],
@@ -1090,17 +1090,17 @@ const drinks = {
 		},
 		preparacion: [
 			"enfría previamente una julep",
-			"prepara un poco de cascara de naranja, algunas hojas de menta y azúcar glas",
+			"prepara un poco de cáscara de naranja, algunas hojas de menta y azúcar glas",
 		],
 		servir: [
 			"aplasta ligeramente las hojas de menta en el fondo del shaker para soltar aroma",
 			"agrega el resto de ingredientes y agita con hielo",
-			"cuela en el julep con hielo en trozado",
+			"cuela en el julep con hielo troceado",
 			"revuelve con una cuchara para distribuir uniformemente el hielo",
 			"agrega más hielo de ser necesario hasta llenar el julep",
 		],
 		adorno: [
-			"exprime un poco de la cascara de naranja sobre el coctel y descarta",
+			"exprime un poco de la cáscara de naranja sobre el coctel y descarta",
 			"decora con hojas de menta y un poco de azúcar glas",
 		],
 		historia: [
@@ -1137,7 +1137,7 @@ const drinks = {
 			"enfría previamente un collins",
 		],
 		servir: [
-			"escarcha el baso con pimienta y sal molidas, usa jugo de naranja o limón",
+			"escarcha el vaso con pimienta y sal molidas, usa jugo de naranja o limón",
 			"rota los ingredientes con hielo dentro del shaker",
 			"cuela en el vaso lleno de hielo",
 			"rellena con más hielo hasta el tope",
@@ -1174,14 +1174,14 @@ const drinks = {
 		},
 		preparacion: [
 			"enfría previamente una copa",
-			"prepara un trozo de cascara de limón del tamaño de una moneda con un poco de pulpa en ella",
+			"prepara un trozo de cáscara de limón del tamaño de una moneda con un poco de pulpa en ella",
 		],
 		servir: [
 			"mezcla todos los ingredientes con hielo",
 			"cuela en la copa llena con hielo",
 		],
 		adorno: [
-			"exprime la pulpa del limón que preparaste y usa la cascara como adorno",
+			"exprime la pulpa del limón que preparaste y usa la cáscara como adorno",
 		],
 		historia: [
 		],
@@ -1216,7 +1216,7 @@ const drinks = {
 			"prepara algunas almendras en salmuera",
 		],
 		servir: [
-			"mezcla todos los ingredeintes con hielo",
+			"mezcla todos los ingredientes con hielo",
 			"cuela en el vaso frío",
 		],
 		adorno: [
@@ -1252,14 +1252,14 @@ const drinks = {
 		},
 		preparacion: [
 			"enfría previamente un old fashioned",
-			"prepara una poco de cascara de naranja",
+			"prepara un poco de cáscara de naranja",
 		],
 		servir: [
 			"mezcla todos los ingredientes",
 			"cuela en el vaso lleno de hielo",
 		],
 		adorno: [
-			"exprime un poco de la cascara de naranja y úsala como adorno",
+			"exprime un poco de la cáscara de naranja y úsala como adorno",
 		],
 		historia: [
 		],
@@ -1291,14 +1291,14 @@ const drinks = {
 		},
 		preparacion: [
 			"enfría previamente un old fashioned",
-			"prepara un poco de cascara de naranja",
+			"prepara un poco de cáscara de naranja",
 		],
 		servir: [
 			"mezcla todos los ingredientes",
 			"cuela en el vaso lleno de hielo",
 		],
 		adorno: [
-			"exprime un poco de la cascara y úsala como adorno",
+			"exprime un poco de la cáscara y úsala como adorno",
 		],
 		historia: [
 		],
@@ -1370,14 +1370,14 @@ const drinks = {
 		},
 		preparacion: [
 			"enfría previamente una copa",
-			"arma un pequeño avión de papel o un poco de cascara de lima",
+			"arma un pequeño avión de papel o un poco de cáscara de lima",
 		],
 		servir: [
 			"agita todos los ingredientes con hielo",
 			"cuela todo en el vaso frío",
 		],
 		adorno: [
-			"adorna con el avión de papel en un palillo o deja la cascara de lima flotar",
+			"adorna con el avión de papel en un palillo o deja la cáscara de lima flotar",
 		],
 		historia: [
 		],
@@ -1410,14 +1410,14 @@ const drinks = {
 		},
 		preparacion: [
 			"enfría previamente un old fashioned",
-			"prepara una poco de cascara de lima",
+			"prepara un poco de cáscara de lima",
 		],
 		servir: [
 			"mezcla todos los ingredientes con hielo",
 			"cuela en el vaso lleno de hielo",
 		],
 		adorno: [
-			"exprime un poco de la cascara en el trago y usa como adorno",
+			"exprime un poco de la cáscara en el trago y usa como adorno",
 		],
 		historia: [
 		],
@@ -1451,7 +1451,7 @@ const drinks = {
 		},
 		preparacion: [
 			"enfría previamente un old fashioned",
-			"prepara una rodaja de lima y algunas cerezas macraschino",
+			"prepara una rodaja de lima y algunas cerezas maraschino",
 		],
 		servir: [
 			"agita todos los ingredientes con hielo",
@@ -1482,7 +1482,7 @@ const drinks = {
 			{ alcohol: licours["vodka"], quantity: 45 },
 		],
 		ganish: [
-			glassware["martini"].ganish.coffe_beans,
+			glassware["martini"].ganish.coffee_beans,
 			glassware["martini"].ganish.lima,
 		],
 		unity: "ml",
@@ -1492,14 +1492,14 @@ const drinks = {
 		},
 		preparacion: [
 			"enfría previamente un martini",
-			"prepara una cascara de lima y algunos granos de cafe tostado",
+			"prepara una cáscara de lima y algunos granos de café tostado",
 		],
 		servir: [
 			"agita todos los ingredientes con hielo",
 			"cuela en el vaso frío",
 		],
 		adorno: [
-			"exprime la cascara en el trago",
+			"exprime la cáscara en el trago",
 			"adorna con granos de café en forma de flor al centro",
 		],
 		historia: [
@@ -1542,7 +1542,7 @@ const drinks = {
 			"cuela en el vaso lleno de hielo",
 		],
 		adorno: [
-			"adorna con la cascara de naranja y algunas uvas",
+			"adorna con la cáscara de naranja y algunas uvas",
 		],
 		historia: [
 		],
@@ -1603,7 +1603,7 @@ const drinks = {
 		ingredients: [
 			{ alcohol: licours["grenadine"], quantity: 2.5 },
 			{ alcohol: licours["lime juice"], quantity: 15 },
-			{ alcohol: licours["pinapple juice"], quantity: 45 },
+			{ alcohol: licours["pineapple juice"], quantity: 45 },
 			{ alcohol: licours["triple sec liqueur"], quantity: 7.5 },
 			{ alcohol: licours["d.o.m liqueur"], quantity: 7.5 },
 			{ alcohol: licours["cherry liqueur"], quantity: 15 },
@@ -1638,8 +1638,8 @@ const drinks = {
 		],
 		mix_color: "#d76a16",
 	},
-	"ultima palabra": {
-		name: "ultima palabra",
+	"última palabra": {
+		name: "última palabra",
 		glass: {
 			name: "coupe - coupette - champagne",
 			glass: glassware["coupe - coupette - champagne"],
@@ -1647,7 +1647,7 @@ const drinks = {
 		ingredients: [
 			{ alcohol: licours["mineral water"], quantity: 10, chill: true },
 			{ alcohol: licours["lime juice"], quantity: 22.5 },
-			{ alcohol: licours["pinapple juice"], quantity: 22.5 },
+			{ alcohol: licours["pineapple juice"], quantity: 22.5 },
 			{ alcohol: licours["maraschino liqueur"], quantity: 22.5 },
 			{ alcohol: licours["herbal liqueur"], quantity: 22.5 },
 			{ alcohol: licours["mezcal cristalino"], quantity: 22.5 },
@@ -1710,7 +1710,7 @@ const drinks = {
 			"agrega 3 cucharaditas de azúcar glas y macera",
 			"agrega un poco de hielo",
 			"una vez que el azúcar y el jugo de limón estén bien integrados viértelos al vaso",
-			"agrega la cachaça al shaker para recoger el resto del jugo de limón con azúcar que quedo revolviendo un poco y viértelo al vaso",
+			"agrega la cachaça al shaker para recoger el resto del jugo de limón con azúcar que quedó revolviendo un poco y viértelo al vaso",
 			"llena a la mitad el vaso con hielo trozado y mezcla con una cuchara",
 			"termina de llenar el vaso con más hielo y agua mineral",
 		],
@@ -1747,14 +1747,14 @@ const drinks = {
 		},
 		preparacion: [
 			"enfría previamente un double old fashioned",
-			"prepara una mitad de cascara de limón, hojas de menta, un cubito de piña y algunas cerezas maraschino",
+			"prepara una mitad de cáscara de limón, hojas de menta, un cubito de piña y algunas cerezas maraschino",
 		],
 		servir: [
 			"agita todos los ingredientes con hielo",
 			"cuela en el vaso lleno de hielo trozado",
 		],
 		adorno: [
-			"adorna con la cascarade limón, bastante hojas de menta y el trozo de piña",
+			"adorna con la cáscara de limón, bastantes hojas de menta y el trozo de piña",
 		],
 		historia: [
 		],
@@ -1786,14 +1786,14 @@ const drinks = {
 		},
 		preparacion: [
 			"enfría previamente un old fashioned",
-			"prepara una rodaja de limón",
+			"prepara una cáscara de limón",
 		],
 		servir: [
 			"agita todos los ingredientes",
 			"cuela en el vaso lleno de hielo",
 		],
 		adorno: [
-			"usa la cascara como adorno",
+			"usa la cáscara como adorno",
 		],
 		historia: [
 		],
@@ -1825,14 +1825,14 @@ const drinks = {
 		},
 		preparacion: [
 			"enfría previamente un old fashioned",
-			"prepara un poco de cascara de naranja",
+			"prepara un poco de cáscara de naranja",
 		],
 		servir: [
 			"mezcla los ingredientes con hielo",
-			"cuela en el baso con un bloque grande de hielo",
+			"cuela en el vaso con un bloque grande de hielo",
 		],
 		adorno: [
-			"exprime un poco de la cascara y úsala como adorno",
+			"exprime un poco de la cáscara y úsala como adorno",
 		],
 		historia: [
 		],
@@ -1867,7 +1867,7 @@ const drinks = {
 		},
 		preparacion: [
 			"enfría previamente una copa",
-			"prepara un poco de cascara de toronja",
+			"prepara un poco de cáscara de toronja",
 		],
 		servir: [
 			"agita todos los ingredientes con hielo",
@@ -1875,7 +1875,7 @@ const drinks = {
 			"cuela en la copa fría",
 		],
 		adorno: [
-			"exprime un poco de la cascara sobre el coctel y úsala como adorno",
+			"exprime un poco de la cáscara sobre el coctel y úsala como adorno",
 		],
 		historia: [
 		],
@@ -1909,7 +1909,7 @@ const drinks = {
 		},
 		preparacion: [
 			"enfría previamente una copa",
-			"prepara unas gotas de aromatico",
+			"prepara unas gotas de aromático",
 		],
 		servir: [
 			"agita todos los ingredientes con hielo",
@@ -1959,12 +1959,12 @@ const drinks = {
 		servir: [
 			"agita todos los ingredientes exceptuando el agua gasificada con hielo",
 			"agita una vez más ahora sin hielo para emulsificar",
-			"vierte lentamente 2/3 de la mezcla en el vaso frio al mismo tiempo que agregar agua gasificada para mezclar perfectamente. No llenes el baso, deja espacio para el resto de mezcla",
+			"vierte lentamente 2/3 de la mezcla en el vaso frío al mismo tiempo que agregas agua gasificada para mezclar perfectamente. No llenes el vaso, deja espacio para el resto de mezcla",
 			"deja reposar el trago 1 minuto mientras mantienes la temperatura del vaso en un refrigerador",
 			"termina de verter el resto de la mezcla al vaso",
 		],
 		adorno: [
-			"adora con un cuarto de la rodaja de naranja y algunas hojas de menta",
+			"adorna con un cuarto de la rodaja de naranja y algunas hojas de menta",
 		],
 		historia: [
 		],
@@ -2003,9 +2003,9 @@ const drinks = {
 			"prepara una rodaja de naranja y unas hojas de menta",
 		],
 		servir: [
-			"vierte los ingredientes en el vaso frio",
+			"vierte los ingredientes en el vaso frío",
 			"rellena 2/3 del vaso con hielo triturado y mezcla",
-			"agrega más hielo triturada y vuelve a mezclar",
+			"agrega más hielo triturado y vuelve a mezclar",
 		],
 		adorno: [
 			"adorna con la naranja y las hojas de menta",
@@ -2018,6 +2018,47 @@ const drinks = {
 		referencias: [
 		],
 		mix_color: "#dab337",
+	},
+	"winter": {
+		name: "winter",
+		glass: {
+			name: "coupe - coupette - champagne",
+			glass: glassware["coupe - coupette - champagne"],
+		},
+		ingredients: [
+			{ alcohol: licours["aromatic bitters"], quantity: 0.5 },
+			{ alcohol: licours["allspice liqueur"], quantity: 5 },
+			{ alcohol: licours["ginger liqueur"], quantity: 5 },
+			{ alcohol: licours["sugar syrup \"rich\""], quantity: 15 },
+			{ alcohol: licours["lime juice"], quantity: 22.5 },
+			{ alcohol: licours["jamaican rum"], quantity: 60 },
+		],
+		ganish: [
+			glassware["coupe - coupette - champagne"].ganish.ginger,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 208,
+			alcVol: 18.23,
+		},
+		preparacion: [
+			"enfría previamente una copa",
+			"prepara un cubo de jengibre con azúcar escarchada",
+		],
+		servir: [
+			"agita todos los ingredientes con hielo",
+			"cuela en la copa fría",
+		],
+		adorno: [
+			"usa el jengibre como adorno",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#ab570d",
 	},
 };
 

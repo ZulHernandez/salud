@@ -58,6 +58,7 @@
         // crezca el tamaño.
         h3 {
             @include fnFont(3rem, 900, normal, -0.24rem, $negro);
+            text-transform: lowercase;
         }
         .grid-viewer {
             scale: 1.1;
@@ -83,6 +84,7 @@
     h3 {
         @include fnFont(3rem, 700, normal, -0.24rem, $negro);
         text-align: center;
+        text-transform: lowercase;
         transition: all 0.3s ease;
         // A 3rem, un nombre largo ("maduraised old fashioned godfather")
         // se parte en 3 líneas dentro de las ~15-20rem de ancho que deja

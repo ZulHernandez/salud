@@ -51,6 +51,7 @@
         .list-info {
             h3 {
                 @include fnFont(4.8rem, 900, normal, -0.24rem, $negro);
+                text-transform: lowercase;
             }
             &-ingredients-text {
                 // Ver la nota equivalente en card.scss: este crecimiento
@@ -112,6 +113,7 @@
         h3 {
             @include fnFont(4.8rem, 700, normal, -0.24rem, $negro);
             transition: all 0.3s ease;
+            text-transform: lowercase;
         }
         &-ingredients {
             @include fnFlex(row, flex-start, center, 2rem);

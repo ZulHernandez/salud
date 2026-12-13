@@ -126,7 +126,7 @@ const glassware = {
 				name: "cerezas",
 				icon: cerezas,
 			},
-			"olives_chesse": {
+			"olives_cheese": {
 				name: "aceitunas con queso",
 				icon: aceitunasConQueso,
 			},
@@ -138,7 +138,7 @@ const glassware = {
 				name: "menta",
 				icon: menta,
 			},
-			"coffe_beans": {
+			"coffee_beans": {
 				name: "granos de café",
 				icon: granosDeCafe,
 			},
@@ -235,7 +235,7 @@ const glassware = {
 				name: "cerezas",
 				icon: cerezas,
 			},
-			"olives_chesse": {
+			"olives_cheese": {
 				name: "aceitunas con queso",
 				icon: aceitunasConQueso,
 			},
@@ -247,7 +247,7 @@ const glassware = {
 				name: "menta",
 				icon: menta,
 			},
-			"coffe_beans": {
+			"coffee_beans": {
 				name: "granos de café",
 				icon: granosDeCafe,
 			},
@@ -344,7 +344,7 @@ const glassware = {
 				name: "cerezas",
 				icon: cerezas,
 			},
-			"olives_chesse": {
+			"olives_cheese": {
 				name: "aceitunas con queso",
 				icon: aceitunasConQueso,
 			},
@@ -356,7 +356,7 @@ const glassware = {
 				name: "menta",
 				icon: menta,
 			},
-			"coffe_beans": {
+			"coffee_beans": {
 				name: "granos de café",
 				icon: granosDeCafe,
 			},
@@ -453,7 +453,7 @@ const glassware = {
 				name: "cerezas",
 				icon: cerezas,
 			},
-			"olives_chesse": {
+			"olives_cheese": {
 				name: "aceitunas con queso",
 				icon: aceitunasConQueso,
 			},
@@ -465,7 +465,7 @@ const glassware = {
 				name: "menta",
 				icon: menta,
 			},
-			"coffe_beans": {
+			"coffee_beans": {
 				name: "granos de café",
 				icon: granosDeCafe,
 			},
@@ -562,7 +562,7 @@ const glassware = {
 				name: "cerezas",
 				icon: cerezas,
 			},
-			"olives_chesse": {
+			"olives_cheese": {
 				name: "aceitunas con queso",
 				icon: aceitunasConQueso,
 			},
@@ -574,7 +574,7 @@ const glassware = {
 				name: "menta",
 				icon: menta,
 			},
-			"coffe_beans": {
+			"coffee_beans": {
 				name: "granos de café",
 				icon: granosDeCafe,
 			},
@@ -671,7 +671,7 @@ const glassware = {
 				name: "cerezas",
 				icon: cerezas,
 			},
-			"olives_chesse": {
+			"olives_cheese": {
 				name: "aceitunas con queso",
 				icon: aceitunasConQueso,
 			},
@@ -683,7 +683,7 @@ const glassware = {
 				name: "menta",
 				icon: menta,
 			},
-			"coffe_beans": {
+			"coffee_beans": {
 				name: "granos de café",
 				icon: granosDeCafe,
 			},
@@ -780,7 +780,7 @@ const glassware = {
 				name: "cerezas",
 				icon: cerezas,
 			},
-			"olives_chesse": {
+			"olives_cheese": {
 				name: "aceitunas con queso",
 				icon: aceitunasConQueso,
 			},
@@ -792,7 +792,7 @@ const glassware = {
 				name: "menta",
 				icon: menta,
 			},
-			"coffe_beans": {
+			"coffee_beans": {
 				name: "granos de café",
 				icon: granosDeCafe,
 			},
@@ -889,7 +889,7 @@ const glassware = {
 				name: "cerezas",
 				icon: cerezas,
 			},
-			"olives_chesse": {
+			"olives_cheese": {
 				name: "aceitunas con queso",
 				icon: aceitunasConQueso,
 			},
@@ -901,7 +901,7 @@ const glassware = {
 				name: "menta",
 				icon: menta,
 			},
-			"coffe_beans": {
+			"coffee_beans": {
 				name: "granos de café",
 				icon: granosDeCafe,
 			},
@@ -998,7 +998,7 @@ const glassware = {
 				name: "cerezas",
 				icon: cerezas,
 			},
-			"olives_chesse": {
+			"olives_cheese": {
 				name: "aceitunas con queso",
 				icon: aceitunasConQueso,
 			},
@@ -1010,7 +1010,7 @@ const glassware = {
 				name: "menta",
 				icon: menta,
 			},
-			"coffe_beans": {
+			"coffee_beans": {
 				name: "granos de café",
 				icon: granosDeCafe,
 			},
@@ -1107,7 +1107,7 @@ const glassware = {
 				name: "cerezas",
 				icon: cerezas,
 			},
-			"olives_chesse": {
+			"olives_cheese": {
 				name: "aceitunas con queso",
 				icon: aceitunasConQueso,
 			},
@@ -1119,7 +1119,7 @@ const glassware = {
 				name: "menta",
 				icon: menta,
 			},
-			"coffe_beans": {
+			"coffee_beans": {
 				name: "granos de café",
 				icon: granosDeCafe,
 			},
@@ -1216,7 +1216,7 @@ const glassware = {
 				name: "cerezas",
 				icon: cerezas,
 			},
-			"olives_chesse": {
+			"olives_cheese": {
 				name: "aceitunas con queso",
 				icon: aceitunasConQueso,
 			},
@@ -1228,7 +1228,7 @@ const glassware = {
 				name: "menta",
 				icon: menta,
 			},
-			"coffe_beans": {
+			"coffee_beans": {
 				name: "granos de café",
 				icon: granosDeCafe,
 			},
@@ -1325,7 +1325,7 @@ const glassware = {
 				name: "cerezas",
 				icon: cerezas,
 			},
-			"olives_chesse": {
+			"olives_cheese": {
 				name: "aceitunas con queso",
 				icon: aceitunasConQueso,
 			},
@@ -1337,7 +1337,7 @@ const glassware = {
 				name: "menta",
 				icon: menta,
 			},
-			"coffe_beans": {
+			"coffee_beans": {
 				name: "granos de café",
 				icon: granosDeCafe,
 			},
@@ -1434,7 +1434,7 @@ const glassware = {
 				name: "cerezas",
 				icon: cerezas,
 			},
-			"olives_chesse": {
+			"olives_cheese": {
 				name: "aceitunas con queso",
 				icon: aceitunasConQueso,
 			},
@@ -1446,7 +1446,7 @@ const glassware = {
 				name: "menta",
 				icon: menta,
 			},
-			"coffe_beans": {
+			"coffee_beans": {
 				name: "granos de café",
 				icon: granosDeCafe,
 			},
@@ -1543,7 +1543,7 @@ const glassware = {
 				name: "cerezas",
 				icon: cerezas,
 			},
-			"olives_chesse": {
+			"olives_cheese": {
 				name: "aceitunas con queso",
 				icon: aceitunasConQueso,
 			},
@@ -1555,7 +1555,7 @@ const glassware = {
 				name: "menta",
 				icon: menta,
 			},
-			"coffe_beans": {
+			"coffee_beans": {
 				name: "granos de café",
 				icon: granosDeCafe,
 			},
@@ -1652,7 +1652,7 @@ const glassware = {
 				name: "cerezas",
 				icon: cerezas,
 			},
-			"olives_chesse": {
+			"olives_cheese": {
 				name: "aceitunas con queso",
 				icon: aceitunasConQueso,
 			},
@@ -1664,7 +1664,7 @@ const glassware = {
 				name: "menta",
 				icon: menta,
 			},
-			"coffe_beans": {
+			"coffee_beans": {
 				name: "granos de café",
 				icon: granosDeCafe,
 			},
@@ -1761,7 +1761,7 @@ const glassware = {
 				name: "cerezas",
 				icon: cerezas,
 			},
-			"olives_chesse": {
+			"olives_cheese": {
 				name: "aceitunas con queso",
 				icon: aceitunasConQueso,
 			},
@@ -1773,7 +1773,7 @@ const glassware = {
 				name: "menta",
 				icon: menta,
 			},
-			"coffe_beans": {
+			"coffee_beans": {
 				name: "granos de café",
 				icon: granosDeCafe,
 			},
@@ -1870,7 +1870,7 @@ const glassware = {
 				name: "cerezas",
 				icon: cerezas,
 			},
-			"olives_chesse": {
+			"olives_cheese": {
 				name: "aceitunas con queso",
 				icon: aceitunasConQueso,
 			},
@@ -1882,7 +1882,7 @@ const glassware = {
 				name: "menta",
 				icon: menta,
 			},
-			"coffe_beans": {
+			"coffee_beans": {
 				name: "granos de café",
 				icon: granosDeCafe,
 			},
@@ -1979,7 +1979,7 @@ const glassware = {
 				name: "cerezas",
 				icon: cerezas,
 			},
-			"olives_chesse": {
+			"olives_cheese": {
 				name: "aceitunas con queso",
 				icon: aceitunasConQueso,
 			},
@@ -1991,7 +1991,7 @@ const glassware = {
 				name: "menta",
 				icon: menta,
 			},
-			"coffe_beans": {
+			"coffee_beans": {
 				name: "granos de café",
 				icon: granosDeCafe,
 			},
@@ -2088,7 +2088,7 @@ const glassware = {
 				name: "cerezas",
 				icon: cerezas,
 			},
-			"olives_chesse": {
+			"olives_cheese": {
 				name: "aceitunas con queso",
 				icon: aceitunasConQueso,
 			},
@@ -2100,7 +2100,7 @@ const glassware = {
 				name: "menta",
 				icon: menta,
 			},
-			"coffe_beans": {
+			"coffee_beans": {
 				name: "granos de café",
 				icon: granosDeCafe,
 			},
@@ -2197,7 +2197,7 @@ const glassware = {
 				name: "cerezas",
 				icon: cerezas,
 			},
-			"olives_chesse": {
+			"olives_cheese": {
 				name: "aceitunas con queso",
 				icon: aceitunasConQueso,
 			},
@@ -2209,7 +2209,7 @@ const glassware = {
 				name: "menta",
 				icon: menta,
 			},
-			"coffe_beans": {
+			"coffee_beans": {
 				name: "granos de café",
 				icon: granosDeCafe,
 			},
@@ -2306,7 +2306,7 @@ const glassware = {
 				name: "cerezas",
 				icon: cerezas,
 			},
-			"olives_chesse": {
+			"olives_cheese": {
 				name: "aceitunas con queso",
 				icon: aceitunasConQueso,
 			},
@@ -2318,7 +2318,7 @@ const glassware = {
 				name: "menta",
 				icon: menta,
 			},
-			"coffe_beans": {
+			"coffee_beans": {
 				name: "granos de café",
 				icon: granosDeCafe,
 			},
@@ -2415,7 +2415,7 @@ const glassware = {
 				name: "cerezas",
 				icon: cerezas,
 			},
-			"olives_chesse": {
+			"olives_cheese": {
 				name: "aceitunas con queso",
 				icon: aceitunasConQueso,
 			},
@@ -2427,7 +2427,7 @@ const glassware = {
 				name: "menta",
 				icon: menta,
 			},
-			"coffe_beans": {
+			"coffee_beans": {
 				name: "granos de café",
 				icon: granosDeCafe,
 			},
@@ -2524,7 +2524,7 @@ const glassware = {
 				name: "cerezas",
 				icon: cerezas,
 			},
-			"olives_chesse": {
+			"olives_cheese": {
 				name: "aceitunas con queso",
 				icon: aceitunasConQueso,
 			},
@@ -2536,7 +2536,7 @@ const glassware = {
 				name: "menta",
 				icon: menta,
 			},
-			"coffe_beans": {
+			"coffee_beans": {
 				name: "granos de café",
 				icon: granosDeCafe,
 			},
@@ -2633,7 +2633,7 @@ const glassware = {
 				name: "cerezas",
 				icon: cerezas,
 			},
-			"olives_chesse": {
+			"olives_cheese": {
 				name: "aceitunas con queso",
 				icon: aceitunasConQueso,
 			},
@@ -2645,7 +2645,7 @@ const glassware = {
 				name: "menta",
 				icon: menta,
 			},
-			"coffe_beans": {
+			"coffee_beans": {
 				name: "granos de café",
 				icon: granosDeCafe,
 			},
@@ -2742,7 +2742,7 @@ const glassware = {
 				name: "cerezas",
 				icon: cerezas,
 			},
-			"olives_chesse": {
+			"olives_cheese": {
 				name: "aceitunas con queso",
 				icon: aceitunasConQueso,
 			},
@@ -2754,7 +2754,7 @@ const glassware = {
 				name: "menta",
 				icon: menta,
 			},
-			"coffe_beans": {
+			"coffee_beans": {
 				name: "granos de café",
 				icon: granosDeCafe,
 			},

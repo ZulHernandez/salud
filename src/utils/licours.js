@@ -7,10 +7,6 @@ const licours = {
 		name: "campari-style liqueur",
 		color: "#dd0004",
 	},
-	"vermouth Rosso": {
-		name: "vermouth Rosso",
-		color: "#b80007",
-	},
 	"herbal liqueur": {
 		name: "herbal liqueur",
 		color: "#839304",
@@ -251,8 +247,8 @@ const licours = {
 		name: "cherry liqueur",
 		color: "#410210",
 	},
-	"pinapple juice": {
-		name: "pinapple juice",
+	"pineapple juice": {
+		name: "pineapple juice",
 		color: "#f9da5c",
 	},
 	"grenadine": {
@@ -302,6 +298,14 @@ const licours = {
 	"gin": {
 		name: "gin",
 		color: "#dadada",
+	},
+	"jamaican rum": {
+		name: "jamaican rum",
+		color: "#f38500",
+	},
+	"allspice liqueur": {
+		name: "allspice liqueur",
+		color: "#050202",
 	},
 };
 
