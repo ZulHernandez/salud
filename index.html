@@ -12,7 +12,75 @@
 			href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2256%25%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Arial%2C%20Helvetica%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2234%22%20letter-spacing%3D%22-2%22%20fill%3D%22%23FF3F3F%22%3Es!%3C%2Ftext%3E%3C%2Fsvg%3E"
 		/>
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>¡Salud!</title>
+		<title>¡Salud! — cócteles • bebidas • mocktails</title>
+		<!-- Red de seguridad estática (es, el idioma por defecto del sitio):
+		para cualquier visita que NO matchee el regex de bots de
+		public/.htaccess -ese es el que de verdad resuelve esto por ruta e
+		idioma, vía public/og.php, ver su propio comentario-, así el <head>
+		nunca queda completamente vacío de SEO/compartir. React (ver
+		CoMetaDinamica.jsx) pisa el <title>/<meta description>/canonical/
+		hreflang con la versión correcta apenas monta, para cualquiera que sí
+		ejecute JS. -->
+		<meta
+			name="description"
+			content="Receta, ingredientes y visor 3D interactivo"
+		/>
+		<link rel="canonical" href="https://salud.zulhernandez.com/home/es/lista" />
+		<link
+			rel="alternate"
+			hreflang="es"
+			href="https://salud.zulhernandez.com/home/es/lista"
+		/>
+		<link
+			rel="alternate"
+			hreflang="en"
+			href="https://salud.zulhernandez.com/home/en/lista"
+		/>
+		<link
+			rel="alternate"
+			hreflang="ja"
+			href="https://salud.zulhernandez.com/home/ja/lista"
+		/>
+		<link
+			rel="alternate"
+			hreflang="ru"
+			href="https://salud.zulhernandez.com/home/ru/lista"
+		/>
+		<link
+			rel="alternate"
+			hreflang="x-default"
+			href="https://salud.zulhernandez.com/home/es/lista"
+		/>
+		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content="¡Salud!" />
+		<meta
+			property="og:title"
+			content="¡Salud! — cócteles • bebidas • mocktails"
+		/>
+		<meta
+			property="og:description"
+			content="Receta, ingredientes y visor 3D interactivo"
+		/>
+		<meta
+			property="og:image"
+			content="https://salud.zulhernandez.com/og-image-general.php?lang=es"
+		/>
+		<meta property="og:image:width" content="1200" />
+		<meta property="og:image:height" content="630" />
+		<meta property="og:url" content="https://salud.zulhernandez.com/home/es/lista" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta
+			name="twitter:title"
+			content="¡Salud! — cócteles • bebidas • mocktails"
+		/>
+		<meta
+			name="twitter:description"
+			content="Receta, ingredientes y visor 3D interactivo"
+		/>
+		<meta
+			name="twitter:image"
+			content="https://salud.zulhernandez.com/og-image-general.php?lang=es"
+		/>
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link

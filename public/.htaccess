@@ -1,8 +1,25 @@
+# --- Vista previa para bots de redes sociales/chats y buscadores (Open
+# Graph + SEO) ---
+# Estos user-agents -los que generan la "tarjetita" al compartir un link,
+# MÁS los crawlers reales de buscadores (Googlebot, bingbot, etc.)- se
+# desvían a og.php, que sirve <title>/<meta>/hreflang/JSON-LD ya resueltos
+# del lado del servidor (el trago correcto si la ruta es uno, o los
+# genéricos del sitio si no) en vez del índice vacío de la SPA -ningún
+# crawler indexa bien un <div id="root"></div> sin JS, así que esto es lo
+# que de verdad ven en el resultado de búsqueda-. Toda visita normal
+# (humanos, y cualquier bot no listado aquí) sigue de largo al fallback de
+# SPA de abajo, sin tocar PHP para nada -ver og.php para el porqué de
+# esto-. Cubre tanto "/" (home) como "/home/...": antes esta regla solo
+# alcanzaba a home/.*, así que un crawler pidiendo la raíz del dominio no
+# recibía nada de esto.
+RewriteEngine On
+RewriteBase /
+RewriteCond %{HTTP_USER_AGENT} (facebookexternalhit|Facebot|Twitterbot|WhatsApp|TelegramBot|Slackbot|LinkedInBot|Discordbot|redditbot|Pinterest|SkypeUriPreview|vkShare|Viber|Applebot|Googlebot|Google-InspectionTool|AdsBot-Google|bingbot|BingPreview|DuckDuckBot|Baiduspider|YandexBot|PetalBot|SeznamBot) [NC]
+RewriteRule ^(home/.*)?$ /og.php?ruta=$1 [L,QSA]
+
 # SPA fallback: cualquier ruta que no sea un archivo o carpeta real
 # (/trago/negroni, etc.) se sirve con index.html para que React Router
 # la resuelva del lado del cliente.
-RewriteEngine On
-RewriteBase /
 RewriteRule ^index\.html$ - [L]
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d

@@ -36,3 +36,16 @@ jobs:
             git diff -- public/data/drinks.json
             exit 1
           fi
+
+      # El mismo script también genera public/sitemap.xml (una URL por
+      # trago x idioma): si se agrega/saca un trago y nadie vuelve a
+      # correr el script, el sitemap publicado queda con URLs de más o de
+      # menos sin que nada lo avise -este chequeo es ese aviso-.
+      - name: Verificar que public/sitemap.xml está al día
+        run: |
+          if ! git diff --quiet -- public/sitemap.xml; then
+            echo "public/sitemap.xml quedó desactualizado respecto al catálogo."
+            echo "Corre 'node scripts/build-drinks-data.mjs' y commitea el resultado."
+            git diff -- public/sitemap.xml
+            exit 1
+          fi

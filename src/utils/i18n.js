@@ -2,6 +2,10 @@ export const translations = {
 	es: {
 		"navbar-head-logo__h1": "¡Salud!",
 		"navbar-head-logo__h3": "cócteles • bebidas • mocktails",
+		// Meta description por defecto (ver seoDom.js/CoMetaDinamica) y espejo
+		// de la llave "ver" en public/og-textos.php -mismo texto en los 4
+		// idiomas, dos copias porque PHP no puede importar este archivo-.
+		"seo__meta-descripcion": "receta, ingredientes y visor 3D interactivo",
 		"navbar-browse-input__placeholder": "buscar...",
 		"navbar-head-links__aleatorio": "aleatorio",
 		"navbar-head-links__personalizacion": "personalización",
@@ -241,6 +245,7 @@ export const translations = {
 	en: {
 		"navbar-head-logo__h1": "Cheers!",
 		"navbar-head-logo__h3": "cocktails • drinks • mocktails",
+		"seo__meta-descripcion": "recipe, ingredients and interactive 3D viewer",
 		"navbar-browse-input__placeholder": "search...",
 		"navbar-head-links__aleatorio": "random",
 		"navbar-head-links__personalizacion": "customization",
@@ -480,6 +485,7 @@ export const translations = {
 	ja: {
 		"navbar-head-logo__h1": "乾杯!",
 		"navbar-head-logo__h3": "カクテル • ドリンク • モクテル",
+		"seo__meta-descripcion": "レシピ、材料、インタラクティブな3Dビューア",
 		"navbar-browse-input__placeholder": "検索...",
 		"navbar-head-links__aleatorio": "ランダム",
 		"navbar-head-links__personalizacion": "カスタマイズ",
@@ -719,6 +725,7 @@ export const translations = {
 	ru: {
 		"navbar-head-logo__h1": "На здоровье!",
 		"navbar-head-logo__h3": "коктейли • напитки • моктейли",
+		"seo__meta-descripcion": "рецепт, ингредиенты и интерактивный 3D-просмотр",
 		"navbar-browse-input__placeholder": "поиск...",
 		"navbar-head-links__aleatorio": "случайный",
 		"navbar-head-links__personalizacion": "персонализация",

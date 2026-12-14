@@ -1,7 +1,17 @@
 import { useEffect, useMemo } from "react";
+import { useLocation } from "react-router-dom";
 
 import { useLanguage } from "../context/LanguageContext";
 import { useTheme } from "../context/ThemeContext";
+import {
+	capitalizarPrimeraLetra,
+	rutaParaIdioma,
+	setCanonical,
+	setHreflangAlternates,
+	setMetaDescripcion,
+	tituloDeReposo,
+} from "../../utils/seoDom";
+import { SITIO } from "../../utils/sitio";
 
 const CLAVE_FAVICON = "navbar-head-logo__h1";
 
@@ -31,14 +41,17 @@ function construirFaviconSvg(texto, color) {
 }
 
 // Sin salida visual propia (return null): existe solo para sincronizar,
-// con el idioma y el color de acento activos, tres cosas que viven FUERA
-// del árbol de React -el <html lang>, el <title> de reposo de la pestaña
-// y el favicon- y que si no, se quedan pegadas a lo que haya en
-// index.html desde la primera carga, sin importar qué elija la persona
-// después.
+// con el idioma, la ruta y el color de acento activos, lo que vive FUERA
+// del árbol de React -el <html lang>, el <title> de reposo de la pestaña,
+// el favicon, y (para que una SPA no dependa solo de lo que og.php resuelve
+// del lado del servidor para bots) el <link rel="canonical">, los <link
+// rel="alternate" hreflang> y el <meta name="description">- y que si no,
+// se quedan pegados a lo que haya en index.html desde la primera carga,
+// sin importar qué elija la persona después.
 const CoMetaDinamica = () => {
 	const { language, t } = useLanguage();
 	const { accentColor } = useTheme();
+	const location = useLocation();
 
 	useEffect(() => {
 		document.documentElement.lang = language;
@@ -46,11 +59,30 @@ const CoMetaDinamica = () => {
 
 	// "De reposo": el detalle de un trago (ver RoTragoPagina) pisa esto
 	// con su propio título mientras está montado y lo restaura a este
-	// mismo valor -vía t()- al cerrarse, así que no hace falta que este
-	// efecto escuche la ruta actual.
+	// mismo valor -vía tituloDeReposo()- al cerrarse, así que no hace falta
+	// que este efecto escuche la ruta actual.
 	useEffect(() => {
-		document.title = t(CLAVE_FAVICON);
+		document.title = tituloDeReposo(t);
 	}, [t]);
+
+	// canonical + hreflang + meta description: sí reaccionan a la ruta,
+	// porque a diferencia del título (que la modal del catálogo deja tal
+	// cual, ver RoTragoModal) estos tres sí tienen que reflejar la página
+	// "de verdad" visible en cada momento. Mismo criterio que App.jsx para
+	// decidir cuál es esa página: si la navegación actual abrió el detalle
+	// de un trago como modal con URL propia (location.state.
+	// backgroundLocation), la página de fondo -el catálogo- es la que
+	// cuenta, no la URL de la modal.
+	useEffect(() => {
+		const rutaReal = (location.state?.backgroundLocation || location).pathname;
+		const partes = rutaReal.split("/").filter(Boolean);
+		const esTrago = partes[0] === "home" && partes[2] === "trago" && Boolean(partes[3]);
+		const slug = esTrago ? partes[3] : undefined;
+
+		setCanonical(`${SITIO}${rutaParaIdioma(language, esTrago, slug)}`);
+		setHreflangAlternates((idioma) => rutaParaIdioma(idioma, esTrago, slug));
+		setMetaDescripcion(capitalizarPrimeraLetra(t("seo__meta-descripcion")));
+	}, [location, language, t]);
 
 	const faviconHref = useMemo(
 		() => construirFaviconSvg(primeraLetraDeMarca(t(CLAVE_FAVICON)), accentColor),
