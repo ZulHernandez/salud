@@ -66,7 +66,14 @@ const RoHome = () => {
 	const renderRow = (row) => {
 		switch (row.type) {
 			case "header":
-				return (
+				// Vista "color" (ver useFilteredDrinks/CoColorIndex): sin
+				// encabezado -la mayoría de los grupos son de 1 sola bebida (un
+				// color exacto casi nunca se repite), así que un título "1
+				// bebida" + swatch por grupo era puro ruido repetido. El row
+				// sigue existiendo en useCatalogRows (para que
+				// letterRowIndex/scrollToLetter sigan funcionando), solo que acá
+				// no se pinta nada: measureElement mide 0 y no deja hueco.
+				return view === "color" ? null : (
 					<h1 tabIndex={-1}>
 						{row.letter} (
 						{row.count === 1

@@ -70,8 +70,13 @@
     &-visor {
         position: sticky;
         top: 3rem;
-        flex: 0 0 34rem;
-        width: 34rem;
+        // 34rem -> 44rem: con el nav de accesos rápidos oculto en desktop
+        // (ver &-nav más abajo), el visor 3D hereda ese espacio y además
+        // crece un poco más -primer ajuste de tamaño; qué más entra en este
+        // espacio queda pendiente, el usuario aún no decide qué opciones
+        // nuevas agregarle-.
+        flex: 0 0 44rem;
+        width: 44rem;
         min-width: 0;
         height: calc(80vh - 10rem);
         @include fnFlex(column, space-between, center, 2.5rem);
@@ -176,10 +181,18 @@
         position: sticky;
         @include fnFlex(column, center, center, 2.2rem);
         height: 80vh;
+        // Oculto en desktop a partir de acá: los accesos rápidos por ícono
+        // dejan de tener sentido como columna lateral propia una vez que el
+        // visor 3D creció para ocupar ese espacio (ver &-visor); en mobile
+        // siguen siendo útiles como barra de pestañas arriba, así que ahí
+        // se vuelven a mostrar (display:flex explícito dentro del media
+        // query, pisa este display:none).
+        display: none;
         @media (max-width: 900px) {
             // Barra de pestañas (icono + label) fija arriba mientras el
             // contenido larga se desplaza debajo, y con scroll horizontal
             // propio si los tabs no caben en una sola fila.
+            display: flex;
             position: sticky;
             top: 0;
             z-index: 3;

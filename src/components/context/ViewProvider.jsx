@@ -9,7 +9,7 @@ export const ViewContextProvider = ({ children }) => {
 
 	// 1. Calculamos la vista actual directamente del pathname (Sin useMemo para esto)
 	// Esto es síncrono y siempre reflejará la realidad de la URL
-	const viewsAllowed = ["lista", "tarjetas", "cuadricula"];
+	const viewsAllowed = ["lista", "tarjetas", "cuadricula", "color"];
 	const pathSegments = location.pathname.split("/");
 	const currentView =
 		viewsAllowed.find((v) => pathSegments.includes(v)) || "lista";

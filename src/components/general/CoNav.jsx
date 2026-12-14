@@ -18,6 +18,7 @@ import icon_buscar from "../../assets/icons/buscar.svg";
 import icon_list from "../../assets/icons/list.svg";
 import icon_card from "../../assets/icons/card.svg";
 import icon_grid from "../../assets/icons/grid.svg";
+import icon_paleta from "../../assets/icons/paleta.svg";
 import icon_filtros from "../../assets/icons/filtros.svg";
 import icon_favorito from "../../assets/icons/favorito.svg";
 import { useLocation } from "react-router-dom";
@@ -153,7 +154,9 @@ const CoNavLink = ({ name, path, icon, list, action, onAction, activo }) => {
 								? "tarjetas"
 								: view === "tarjetas"
 									? "cuadricula"
-									: "lista";
+									: view === "cuadricula"
+										? "color"
+										: "lista";
 
 						setView(nextView);
 					} else if (action === "toggleSidebar") {
@@ -234,7 +237,7 @@ const CoNav = () => {
 	// Solo true para las rutas del catálogo (lista/tarjetas/cuadrícula): la
 	// barra de búsqueda/filtros/vista no aplica en la página de detalle de un
 	// trago (/home/:lang/trago/:slug).
-	const isHome = /^\/home\/[^/]+\/(lista|tarjetas|cuadricula)(\/|$)/.test(
+	const isHome = /^\/home\/[^/]+\/(lista|tarjetas|cuadricula|color)(\/|$)/.test(
 		location.pathname,
 	);
 	const { totalFilters, soloFavoritos, toggleSoloFavoritos } = useGlassFilter();
@@ -286,7 +289,9 @@ const CoNav = () => {
 					? icon_list
 					: view === "tarjetas"
 						? icon_card
-						: icon_grid,
+						: view === "cuadricula"
+							? icon_grid
+							: icon_paleta,
 			action: "toggleView",
 		});
 	}

@@ -9,6 +9,7 @@ import CoNav from "./components/general/CoNav";
 import CoFilterMenu from "./components/general/CoFilterMenu";
 import CoFilters from "./components/general/CoFilters";
 import CoIndex from "./components/general/CoIndex";
+import CoColorIndex from "./components/general/CoColorIndex";
 import CoErrorBoundary from "./components/general/CoErrorBoundary";
 import { CatalogProvider } from "./components/context/CatalogProvider";
 import RoHome from "./routes/RoHome";
@@ -63,7 +64,11 @@ function App() {
 								</Suspense>
 								<Suspense fallback={<RoCarga />}>
 									<CatalogProvider>
-										{view !== "cuadricula" ? <CoIndex /> : null}
+										{view === "cuadricula" ? null : view === "color" ? (
+									<CoColorIndex />
+								) : (
+									<CoIndex />
+								)}
 										{allFilters.length > 0 && !viewport.isMobile && (
 											<CoFilters filtros={allFilters} />
 										)}

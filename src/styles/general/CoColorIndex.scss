@@ -1,0 +1,73 @@
+@use "../tokens/tokens.scss" as *;
+
+// Misma lógica de acomodo que .index/.index--short en CoIndex.scss -no
+// solo los mismos bounds fijos (top/left/height), sino el mismo
+// space-around + align-items:center-: en vez de centrar un bloque de
+// swatches, los reparte a lo largo de todo el espacio vertical
+// disponible igual que hace con las letras, dejando que el espacio
+// sobrante quede en los gaps entre círculos y no en márgenes arriba/abajo.
+.color-index {
+    // padding-top: 17.2rem (no 3rem) a propósito -mismo valor que
+    // fnWidth(17.2rem, ...) le da a .index en CoIndex.scss-: con el
+    // navbar visible, el contenedor sigue empezando en top:0 del
+    // viewport, así que necesita ese mismo colchón arriba para que las
+    // swatches no arranquen detrás/debajo del navbar. background-color
+    // también igual que .index, para que si algo se pasa de la cuenta
+    // quede tapado por blanco y no se vea encimado con el navbar.
+    @include fnFlex(column, space-around, center, 0rem);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 6rem;
+    padding: 17.2rem 2rem 3rem;
+    background-color: white;
+    height: calc(100dvh - 20.2rem);
+    z-index: 20;
+    transition: all 0.3s ease;
+}
+
+.color-index--short {
+    // Acá sí 3rem -como .index--short-: con el navbar oculto no hay nada
+    // que despejar arriba.
+    @include fnFlex(column, space-around, center, 0rem);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 6rem;
+    padding: 3rem 2rem;
+    background-color: white;
+    z-index: 20;
+    transition: all 0.3s ease;
+    padding-top: 3rem;
+    height: calc(100dvh - 6rem);
+}
+
+// Un solo bloque -no anidado adentro de .color-index/.color-index--short,
+// a propósito-: el botón siempre lleva esta misma clase ("color-index-
+// swatch") en ambos modos (ver CoColorIndex.jsx), solo cambia el
+// contenedor que lo envuelve. Anidarlo adentro de cada contenedor con "&-"
+// compilaría a ".color-index--short-swatch" (una clase distinta que nunca
+// matchea nada), no a un selector descendiente.
+.color-index-swatch {
+    // flex-basis fijo y flex-grow:0 -como las letras de .index, que no se
+    // estiran: el espacio sobrante lo absorbe space-around en los gaps,
+    // no el tamaño de cada ítem-. flex-shrink:1 + aspect-ratio es lo único
+    // que se agrega sobre esa misma lógica: a diferencia del índice
+    // alfabético (máx. ~27 letras), puede haber más colores distintos
+    // entre los tragos que espacio vertical disponible, así que cada
+    // swatch se encoge (mantenién­dose circular) en vez de desbordar el
+    // contenedor.
+    flex: 0 1 1.6rem;
+    min-height: 0;
+    aspect-ratio: 1;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    padding: 0;
+    transition: box-shadow 0.15s ease;
+    &:hover,
+    &:focus-visible {
+        box-shadow: inset 0 0 0 0.2rem $rojo;
+        outline: none;
+    }
+}
