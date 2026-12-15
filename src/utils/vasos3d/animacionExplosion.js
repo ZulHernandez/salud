@@ -51,7 +51,7 @@ export const DELTA_MAXIMO_ANIMACION = 1 / 30;
 // hueco mida exactamente esto -ni de más (si el visor es grande, no se
 // aleja más de lo necesario) ni de menos (si el visor es chico o hay
 // muchas capas, se hace zoom out lo que haga falta para no apretarlas)-.
-const GAP_MINIMO_PX = 50;
+const GAP_MINIMO_PX = 17; // ~1/3 de 50: con muchos ingredientes (recetas de 8-10) se veía exagerado
 
 // Qué tanto tiene que asomar, como mínimo, la capa que MENOS sube al
 // explotar (el último ingrediente de la receta -el más cerca del borde-,
