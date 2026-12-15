@@ -2737,6 +2737,12 @@ const glassware = {
 			width: "120px",
 			height: "93px",
 			marginTop: "104px",
+			// Mismo caso que "toddy": el cuerpo de la taza queda corrido a
+			// la izquierda en el SVG (deja lugar al asa), así que el
+			// relleno necesita este corrimiento para no quedar 'chueco'
+			// respecto al contorno. Nadie usa este vaso todavía, pero el
+			// bug ya estaba ahí (verificado con la misma captura aislada).
+			marginLeft: "-34px",
 		},
 		ganish: {
 			"ice_cube": {
@@ -2987,6 +2993,15 @@ const glassware = {
 			width: "110px",
 			height: "125px",
 			marginTop: "59px",
+			// El cuerpo del vaso (silueta en el SVG "empty") NO está centrado
+			// en el lienzo de 200x200: queda corrido a la izquierda para
+			// dejar lugar al asa a la derecha. El recorte de líquido, en
+			// cambio, se centra solo (vía align-items:center del flex
+			// padre) cuando no se da marginLeft, así que sin este ajuste
+			// el relleno queda corrido hacia la derecha respecto al vaso
+			// -se ve 'chueco'-. Verificado con una captura aislada
+			// (Playwright) comparando el relleno contra el SVG real.
+			marginLeft: "-44px",
 		},
 		ganish: {
 			"ice_cube": {
