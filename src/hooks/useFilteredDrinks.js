@@ -41,11 +41,18 @@ export function useFilteredDrinks() {
 			// glassware.js/licours.js, las mismas que arman los chips en
 			// GlassFilterProvider), en vez de buscar un substring sobre todo
 			// el objeto serializado.
-			const matchesChips = allFilters.every((f) =>
-				f.type === "glass"
+			// Los chips de color NO son un filtro de vaso/licor -ya se evalúan
+			// aparte en matchesColor, más abajo- así que acá se ignoran: antes
+			// cualquier color activo caía en la rama de licores (ningún
+			// ingrediente se llama como un hex) y esto quedaba en false para
+			// absolutamente todos los tragos -el catálogo entero desaparecía
+			// en cuanto se elegía un color-.
+			const matchesChips = allFilters.every((f) => {
+				if (f.type === "color") return true;
+				return f.type === "glass"
 					? drink.glass.name === f.text
-					: drink.ingredients.some((ing) => ing.alcohol.name === f.text),
-			);
+					: drink.ingredients.some((ing) => ing.alcohol.name === f.text);
+			});
 
 			// "Solo favoritos" no es un atributo del trago -es membresía en
 			// el Set de FavoritosProvider- así que se evalúa aparte de los

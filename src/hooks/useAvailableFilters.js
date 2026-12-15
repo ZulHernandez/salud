@@ -49,15 +49,21 @@ export function useAvailableFilters() {
 			sensitivity: "base",
 		});
 
+		// Mismo cuidado que en useFilteredDrinks: un chip de color activo no
+		// es un filtro de vaso/licor, así que se ignora acá (si no, cualquier
+		// color activo volvía "no coincide ningún trago" para TODO candidato,
+		// dejando vasos/licores disponibles en 0 y ocultando esas secciones
+		// enteras del sidebar en cuanto había un color elegido).
 		function algunTragoCoincideCon(candidato) {
 			const filtrosAProbar = [...allFilters, candidato];
 			return entradas.some(([key, drink]) => {
 				if (!t(key).toLowerCase().includes(searchLower)) return false;
-				return filtrosAProbar.every((f) =>
-					f.type === "glass"
+				return filtrosAProbar.every((f) => {
+					if (f.type === "color") return true;
+					return f.type === "glass"
 						? drink.glass.name === f.text
-						: drink.ingredients.some((ing) => ing.alcohol.name === f.text),
-				);
+						: drink.ingredients.some((ing) => ing.alcohol.name === f.text);
+				});
 			});
 		}
 

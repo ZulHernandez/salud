@@ -124,7 +124,7 @@ const CoColapsable = ({ title, list, desc, type, buscable = false, obtenerEtique
 const CoFilterMenu = () => {
 	const { t } = useLanguage();
 	const { accentColor } = useTheme();
-	const { toggleSidebar, isSidebarOpen } = useUI();
+	const { toggleSidebar, closeSidebar, isSidebarOpen } = useUI();
 	const { vasosDisponibles, licoresDisponibles, baldesColor, limitesIngredientes } =
 		useAvailableFilters();
 	const { soloFavoritos, toggleSoloFavoritos } = useGlassFilter();
@@ -136,7 +136,17 @@ const CoFilterMenu = () => {
 	const obtenerNombreColor = (hex) => t(nombrePorHex.get(hex));
 
 	return (
-		<div className={`sidebar${!isSidebarOpen ? "--close" : ""}`}>
+		<>
+			{/* Fondo clickeable detrás del panel: clic afuera = cerrar, igual
+			    que el botón "x". Es su propio elemento (no un listener en
+			    document) a propósito -así el click que cierra el panel queda
+			    atrapado acá y nunca le "pasa de largo" a la card de trago que
+			    hubiera debajo, que si no, abriría su detalle con el mismo
+			    click-. Solo existe mientras el panel está abierto. */}
+			{isSidebarOpen && (
+				<div className="sidebar-backdrop" onClick={closeSidebar}></div>
+			)}
+			<div className={`sidebar${!isSidebarOpen ? "--close" : ""}`}>
 			<div className="sidebar-head">
 				<h2>{t("navbar-browse-links__filtros")}</h2>
 				<div className="sidebar-head-close" onClick={toggleSidebar}>
@@ -190,6 +200,7 @@ const CoFilterMenu = () => {
 				<CoFilterRango limites={limitesIngredientes} />
 			</div>
 		</div>
+		</>
 	);
 };
 

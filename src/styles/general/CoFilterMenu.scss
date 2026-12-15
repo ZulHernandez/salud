@@ -1,5 +1,16 @@
 @use "../tokens/tokens.scss" as *;
 
+// Fondo clickeable detrás del panel (ver CoFilterMenu.jsx): mismo z-index
+// "casi" que el panel (uno menos) para quedar justo atrás, cubre toda la
+// pantalla para que un click afuera del panel SIEMPRE caiga acá primero
+// -nunca le llega a lo que hay debajo (una card de trago, por ejemplo)-.
+.sidebar-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+    cursor: pointer;
+}
+
 .sidebar {
     @include fnFlex(column, flex-start, center, 3rem);
     @include fnWidth(3rem, 3rem, 3rem, 3rem, 40rem);
