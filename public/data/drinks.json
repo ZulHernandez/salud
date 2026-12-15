@@ -1941,8 +1941,12 @@
 		"glass": "highball - hi ball",
 		"ingredients": [
 			{
-				"alcohol": "agave syrup",
-				"quantity": 12
+				"alcohol": "mineral water",
+				"quantity": 22.5
+			},
+			{
+				"alcohol": "cachaça",
+				"quantity": 60
 			}
 		],
 		"ganish": [

@@ -1686,7 +1686,8 @@ const drinks = {
 			glass: glassware["highball - hi ball"],
 		},
 		ingredients: [
-			{ alcohol: licours["agave syrup"], quantity: 12 },
+			{ alcohol: licours["mineral water"], quantity: 22.5 },
+			{ alcohol: licours["cachaça"], quantity: 60 },
 		],
 		ganish: [
 			glassware["highball - hi ball"].ganish.azucar_glas,
