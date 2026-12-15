@@ -115,43 +115,43 @@ const glassware = {
 		},
 		ganish: {
 			"ice_cube": {
-				name: "hielo",
+				name: "ice_cube",
 				icon: hielo,
 			},
 			"lemon": {
-				name: "limón",
+				name: "lemon",
 				icon: limon,
 			},
 			"orange": {
-				name: "naranja",
+				name: "orange",
 				icon: naranja,
 			},
 			"cherries": {
-				name: "cerezas",
+				name: "cherries",
 				icon: cerezas,
 			},
 			"olives_cheese": {
-				name: "aceitunas con queso",
+				name: "olives_cheese",
 				icon: aceitunasConQueso,
 			},
 			"ginger": {
-				name: "jengibre",
+				name: "ginger",
 				icon: jengibre,
 			},
 			"mint": {
-				name: "menta",
+				name: "mint",
 				icon: menta,
 			},
 			"coffee_beans": {
-				name: "granos de café",
+				name: "coffee_beans",
 				icon: granosDeCafe,
 			},
 			"almond": {
-				name: "almendra",
+				name: "almond",
 				icon: almendra,
 			},
 			"basil": {
-				name: "albahaca",
+				name: "basil",
 				icon: albahaca,
 			},
 			"lima": {
@@ -171,7 +171,7 @@ const glassware = {
 				icon: fresa,
 			},
 			"azucar_glas": {
-				name: "azúcar glas",
+				name: "azucar_glas",
 				icon: azucarGlas,
 			},
 			"borraja": {
@@ -179,15 +179,15 @@ const glassware = {
 				icon: borraja,
 			},
 			"almendras_en_salmuera": {
-				name: "almendras en salmuera",
+				name: "almendras_en_salmuera",
 				icon: almendrasEnSalmuera,
 			},
 			"paper_plane": {
-				name: "paper plane",
+				name: "paper_plane",
 				icon: paperPlane,
 			},
 			"uva_sin_semilla": {
-				name: "uva verde sin semilla",
+				name: "uva_sin_semilla",
 				icon: uvaVerdeSinSemilla,
 			},
 			"tomillo": {
@@ -195,11 +195,11 @@ const glassware = {
 				icon: tomillo,
 			},
 			"palito_de_paleta": {
-				name: "palito de paleta",
+				name: "palito_de_paleta",
 				icon: palitoDePaleta,
 			},
 			"pina": {
-				name: "piña",
+				name: "pina",
 				icon: pina,
 			},
 			"toronja": {
@@ -211,11 +211,11 @@ const glassware = {
 				icon: popote,
 			},
 			"nuez_moscada": {
-				name: "nuez moscada",
+				name: "nuez_moscada",
 				icon: nuezMoscada,
 			},
 			"jalapeno": {
-				name: "jalapeño",
+				name: "jalapeno",
 				icon: jalapeno,
 			},
 			"romero": {
@@ -240,43 +240,43 @@ const glassware = {
 		},
 		ganish: {
 			"ice_cube": {
-				name: "hielo",
+				name: "ice_cube",
 				icon: hielo,
 			},
 			"lemon": {
-				name: "limón",
+				name: "lemon",
 				icon: limon,
 			},
 			"orange": {
-				name: "naranja",
+				name: "orange",
 				icon: naranja,
 			},
 			"cherries": {
-				name: "cerezas",
+				name: "cherries",
 				icon: cerezas,
 			},
 			"olives_cheese": {
-				name: "aceitunas con queso",
+				name: "olives_cheese",
 				icon: aceitunasConQueso,
 			},
 			"ginger": {
-				name: "jengibre",
+				name: "ginger",
 				icon: jengibre,
 			},
 			"mint": {
-				name: "menta",
+				name: "mint",
 				icon: menta,
 			},
 			"coffee_beans": {
-				name: "granos de café",
+				name: "coffee_beans",
 				icon: granosDeCafe,
 			},
 			"almond": {
-				name: "almendra",
+				name: "almond",
 				icon: almendra,
 			},
 			"basil": {
-				name: "albahaca",
+				name: "basil",
 				icon: albahaca,
 			},
 			"lima": {
@@ -296,7 +296,7 @@ const glassware = {
 				icon: fresa,
 			},
 			"azucar_glas": {
-				name: "azúcar glas",
+				name: "azucar_glas",
 				icon: azucarGlas,
 			},
 			"borraja": {
@@ -304,15 +304,15 @@ const glassware = {
 				icon: borraja,
 			},
 			"almendras_en_salmuera": {
-				name: "almendras en salmuera",
+				name: "almendras_en_salmuera",
 				icon: almendrasEnSalmuera,
 			},
 			"paper_plane": {
-				name: "paper plane",
+				name: "paper_plane",
 				icon: paperPlane,
 			},
 			"uva_sin_semilla": {
-				name: "uva verde sin semilla",
+				name: "uva_sin_semilla",
 				icon: uvaVerdeSinSemilla,
 			},
 			"tomillo": {
@@ -320,11 +320,11 @@ const glassware = {
 				icon: tomillo,
 			},
 			"palito_de_paleta": {
-				name: "palito de paleta",
+				name: "palito_de_paleta",
 				icon: palitoDePaleta,
 			},
 			"pina": {
-				name: "piña",
+				name: "pina",
 				icon: pina,
 			},
 			"toronja": {
@@ -336,11 +336,11 @@ const glassware = {
 				icon: popote,
 			},
 			"nuez_moscada": {
-				name: "nuez moscada",
+				name: "nuez_moscada",
 				icon: nuezMoscada,
 			},
 			"jalapeno": {
-				name: "jalapeño",
+				name: "jalapeno",
 				icon: jalapeno,
 			},
 			"romero": {
@@ -365,43 +365,43 @@ const glassware = {
 		},
 		ganish: {
 			"ice_cube": {
-				name: "hielo",
+				name: "ice_cube",
 				icon: hielo,
 			},
 			"lemon": {
-				name: "limón",
+				name: "lemon",
 				icon: limon,
 			},
 			"orange": {
-				name: "naranja",
+				name: "orange",
 				icon: naranja,
 			},
 			"cherries": {
-				name: "cerezas",
+				name: "cherries",
 				icon: cerezas,
 			},
 			"olives_cheese": {
-				name: "aceitunas con queso",
+				name: "olives_cheese",
 				icon: aceitunasConQueso,
 			},
 			"ginger": {
-				name: "jengibre",
+				name: "ginger",
 				icon: jengibre,
 			},
 			"mint": {
-				name: "menta",
+				name: "mint",
 				icon: menta,
 			},
 			"coffee_beans": {
-				name: "granos de café",
+				name: "coffee_beans",
 				icon: granosDeCafe,
 			},
 			"almond": {
-				name: "almendra",
+				name: "almond",
 				icon: almendra,
 			},
 			"basil": {
-				name: "albahaca",
+				name: "basil",
 				icon: albahaca,
 			},
 			"lima": {
@@ -421,7 +421,7 @@ const glassware = {
 				icon: fresa,
 			},
 			"azucar_glas": {
-				name: "azúcar glas",
+				name: "azucar_glas",
 				icon: azucarGlas,
 			},
 			"borraja": {
@@ -429,15 +429,15 @@ const glassware = {
 				icon: borraja,
 			},
 			"almendras_en_salmuera": {
-				name: "almendras en salmuera",
+				name: "almendras_en_salmuera",
 				icon: almendrasEnSalmuera,
 			},
 			"paper_plane": {
-				name: "paper plane",
+				name: "paper_plane",
 				icon: paperPlane,
 			},
 			"uva_sin_semilla": {
-				name: "uva verde sin semilla",
+				name: "uva_sin_semilla",
 				icon: uvaVerdeSinSemilla,
 			},
 			"tomillo": {
@@ -445,11 +445,11 @@ const glassware = {
 				icon: tomillo,
 			},
 			"palito_de_paleta": {
-				name: "palito de paleta",
+				name: "palito_de_paleta",
 				icon: palitoDePaleta,
 			},
 			"pina": {
-				name: "piña",
+				name: "pina",
 				icon: pina,
 			},
 			"toronja": {
@@ -461,11 +461,11 @@ const glassware = {
 				icon: popote,
 			},
 			"nuez_moscada": {
-				name: "nuez moscada",
+				name: "nuez_moscada",
 				icon: nuezMoscada,
 			},
 			"jalapeno": {
-				name: "jalapeño",
+				name: "jalapeno",
 				icon: jalapeno,
 			},
 			"romero": {
@@ -490,43 +490,43 @@ const glassware = {
 		},
 		ganish: {
 			"ice_cube": {
-				name: "hielo",
+				name: "ice_cube",
 				icon: hielo,
 			},
 			"lemon": {
-				name: "limón",
+				name: "lemon",
 				icon: limon,
 			},
 			"orange": {
-				name: "naranja",
+				name: "orange",
 				icon: naranja,
 			},
 			"cherries": {
-				name: "cerezas",
+				name: "cherries",
 				icon: cerezas,
 			},
 			"olives_cheese": {
-				name: "aceitunas con queso",
+				name: "olives_cheese",
 				icon: aceitunasConQueso,
 			},
 			"ginger": {
-				name: "jengibre",
+				name: "ginger",
 				icon: jengibre,
 			},
 			"mint": {
-				name: "menta",
+				name: "mint",
 				icon: menta,
 			},
 			"coffee_beans": {
-				name: "granos de café",
+				name: "coffee_beans",
 				icon: granosDeCafe,
 			},
 			"almond": {
-				name: "almendra",
+				name: "almond",
 				icon: almendra,
 			},
 			"basil": {
-				name: "albahaca",
+				name: "basil",
 				icon: albahaca,
 			},
 			"lima": {
@@ -546,7 +546,7 @@ const glassware = {
 				icon: fresa,
 			},
 			"azucar_glas": {
-				name: "azúcar glas",
+				name: "azucar_glas",
 				icon: azucarGlas,
 			},
 			"borraja": {
@@ -554,15 +554,15 @@ const glassware = {
 				icon: borraja,
 			},
 			"almendras_en_salmuera": {
-				name: "almendras en salmuera",
+				name: "almendras_en_salmuera",
 				icon: almendrasEnSalmuera,
 			},
 			"paper_plane": {
-				name: "paper plane",
+				name: "paper_plane",
 				icon: paperPlane,
 			},
 			"uva_sin_semilla": {
-				name: "uva verde sin semilla",
+				name: "uva_sin_semilla",
 				icon: uvaVerdeSinSemilla,
 			},
 			"tomillo": {
@@ -570,11 +570,11 @@ const glassware = {
 				icon: tomillo,
 			},
 			"palito_de_paleta": {
-				name: "palito de paleta",
+				name: "palito_de_paleta",
 				icon: palitoDePaleta,
 			},
 			"pina": {
-				name: "piña",
+				name: "pina",
 				icon: pina,
 			},
 			"toronja": {
@@ -586,11 +586,11 @@ const glassware = {
 				icon: popote,
 			},
 			"nuez_moscada": {
-				name: "nuez moscada",
+				name: "nuez_moscada",
 				icon: nuezMoscada,
 			},
 			"jalapeno": {
-				name: "jalapeño",
+				name: "jalapeno",
 				icon: jalapeno,
 			},
 			"romero": {
@@ -615,43 +615,43 @@ const glassware = {
 		},
 		ganish: {
 			"ice_cube": {
-				name: "hielo",
+				name: "ice_cube",
 				icon: hielo,
 			},
 			"lemon": {
-				name: "limón",
+				name: "lemon",
 				icon: limon,
 			},
 			"orange": {
-				name: "naranja",
+				name: "orange",
 				icon: naranja,
 			},
 			"cherries": {
-				name: "cerezas",
+				name: "cherries",
 				icon: cerezas,
 			},
 			"olives_cheese": {
-				name: "aceitunas con queso",
+				name: "olives_cheese",
 				icon: aceitunasConQueso,
 			},
 			"ginger": {
-				name: "jengibre",
+				name: "ginger",
 				icon: jengibre,
 			},
 			"mint": {
-				name: "menta",
+				name: "mint",
 				icon: menta,
 			},
 			"coffee_beans": {
-				name: "granos de café",
+				name: "coffee_beans",
 				icon: granosDeCafe,
 			},
 			"almond": {
-				name: "almendra",
+				name: "almond",
 				icon: almendra,
 			},
 			"basil": {
-				name: "albahaca",
+				name: "basil",
 				icon: albahaca,
 			},
 			"lima": {
@@ -671,7 +671,7 @@ const glassware = {
 				icon: fresa,
 			},
 			"azucar_glas": {
-				name: "azúcar glas",
+				name: "azucar_glas",
 				icon: azucarGlas,
 			},
 			"borraja": {
@@ -679,15 +679,15 @@ const glassware = {
 				icon: borraja,
 			},
 			"almendras_en_salmuera": {
-				name: "almendras en salmuera",
+				name: "almendras_en_salmuera",
 				icon: almendrasEnSalmuera,
 			},
 			"paper_plane": {
-				name: "paper plane",
+				name: "paper_plane",
 				icon: paperPlane,
 			},
 			"uva_sin_semilla": {
-				name: "uva verde sin semilla",
+				name: "uva_sin_semilla",
 				icon: uvaVerdeSinSemilla,
 			},
 			"tomillo": {
@@ -695,11 +695,11 @@ const glassware = {
 				icon: tomillo,
 			},
 			"palito_de_paleta": {
-				name: "palito de paleta",
+				name: "palito_de_paleta",
 				icon: palitoDePaleta,
 			},
 			"pina": {
-				name: "piña",
+				name: "pina",
 				icon: pina,
 			},
 			"toronja": {
@@ -711,11 +711,11 @@ const glassware = {
 				icon: popote,
 			},
 			"nuez_moscada": {
-				name: "nuez moscada",
+				name: "nuez_moscada",
 				icon: nuezMoscada,
 			},
 			"jalapeno": {
-				name: "jalapeño",
+				name: "jalapeno",
 				icon: jalapeno,
 			},
 			"romero": {
@@ -740,43 +740,43 @@ const glassware = {
 		},
 		ganish: {
 			"ice_cube": {
-				name: "hielo",
+				name: "ice_cube",
 				icon: hielo,
 			},
 			"lemon": {
-				name: "limón",
+				name: "lemon",
 				icon: limon,
 			},
 			"orange": {
-				name: "naranja",
+				name: "orange",
 				icon: naranja,
 			},
 			"cherries": {
-				name: "cerezas",
+				name: "cherries",
 				icon: cerezas,
 			},
 			"olives_cheese": {
-				name: "aceitunas con queso",
+				name: "olives_cheese",
 				icon: aceitunasConQueso,
 			},
 			"ginger": {
-				name: "jengibre",
+				name: "ginger",
 				icon: jengibre,
 			},
 			"mint": {
-				name: "menta",
+				name: "mint",
 				icon: menta,
 			},
 			"coffee_beans": {
-				name: "granos de café",
+				name: "coffee_beans",
 				icon: granosDeCafe,
 			},
 			"almond": {
-				name: "almendra",
+				name: "almond",
 				icon: almendra,
 			},
 			"basil": {
-				name: "albahaca",
+				name: "basil",
 				icon: albahaca,
 			},
 			"lima": {
@@ -796,7 +796,7 @@ const glassware = {
 				icon: fresa,
 			},
 			"azucar_glas": {
-				name: "azúcar glas",
+				name: "azucar_glas",
 				icon: azucarGlas,
 			},
 			"borraja": {
@@ -804,15 +804,15 @@ const glassware = {
 				icon: borraja,
 			},
 			"almendras_en_salmuera": {
-				name: "almendras en salmuera",
+				name: "almendras_en_salmuera",
 				icon: almendrasEnSalmuera,
 			},
 			"paper_plane": {
-				name: "paper plane",
+				name: "paper_plane",
 				icon: paperPlane,
 			},
 			"uva_sin_semilla": {
-				name: "uva verde sin semilla",
+				name: "uva_sin_semilla",
 				icon: uvaVerdeSinSemilla,
 			},
 			"tomillo": {
@@ -820,11 +820,11 @@ const glassware = {
 				icon: tomillo,
 			},
 			"palito_de_paleta": {
-				name: "palito de paleta",
+				name: "palito_de_paleta",
 				icon: palitoDePaleta,
 			},
 			"pina": {
-				name: "piña",
+				name: "pina",
 				icon: pina,
 			},
 			"toronja": {
@@ -836,11 +836,11 @@ const glassware = {
 				icon: popote,
 			},
 			"nuez_moscada": {
-				name: "nuez moscada",
+				name: "nuez_moscada",
 				icon: nuezMoscada,
 			},
 			"jalapeno": {
-				name: "jalapeño",
+				name: "jalapeno",
 				icon: jalapeno,
 			},
 			"romero": {
@@ -865,43 +865,43 @@ const glassware = {
 		},
 		ganish: {
 			"ice_cube": {
-				name: "hielo",
+				name: "ice_cube",
 				icon: hielo,
 			},
 			"lemon": {
-				name: "limón",
+				name: "lemon",
 				icon: limon,
 			},
 			"orange": {
-				name: "naranja",
+				name: "orange",
 				icon: naranja,
 			},
 			"cherries": {
-				name: "cerezas",
+				name: "cherries",
 				icon: cerezas,
 			},
 			"olives_cheese": {
-				name: "aceitunas con queso",
+				name: "olives_cheese",
 				icon: aceitunasConQueso,
 			},
 			"ginger": {
-				name: "jengibre",
+				name: "ginger",
 				icon: jengibre,
 			},
 			"mint": {
-				name: "menta",
+				name: "mint",
 				icon: menta,
 			},
 			"coffee_beans": {
-				name: "granos de café",
+				name: "coffee_beans",
 				icon: granosDeCafe,
 			},
 			"almond": {
-				name: "almendra",
+				name: "almond",
 				icon: almendra,
 			},
 			"basil": {
-				name: "albahaca",
+				name: "basil",
 				icon: albahaca,
 			},
 			"lima": {
@@ -921,7 +921,7 @@ const glassware = {
 				icon: fresa,
 			},
 			"azucar_glas": {
-				name: "azúcar glas",
+				name: "azucar_glas",
 				icon: azucarGlas,
 			},
 			"borraja": {
@@ -929,15 +929,15 @@ const glassware = {
 				icon: borraja,
 			},
 			"almendras_en_salmuera": {
-				name: "almendras en salmuera",
+				name: "almendras_en_salmuera",
 				icon: almendrasEnSalmuera,
 			},
 			"paper_plane": {
-				name: "paper plane",
+				name: "paper_plane",
 				icon: paperPlane,
 			},
 			"uva_sin_semilla": {
-				name: "uva verde sin semilla",
+				name: "uva_sin_semilla",
 				icon: uvaVerdeSinSemilla,
 			},
 			"tomillo": {
@@ -945,11 +945,11 @@ const glassware = {
 				icon: tomillo,
 			},
 			"palito_de_paleta": {
-				name: "palito de paleta",
+				name: "palito_de_paleta",
 				icon: palitoDePaleta,
 			},
 			"pina": {
-				name: "piña",
+				name: "pina",
 				icon: pina,
 			},
 			"toronja": {
@@ -961,11 +961,11 @@ const glassware = {
 				icon: popote,
 			},
 			"nuez_moscada": {
-				name: "nuez moscada",
+				name: "nuez_moscada",
 				icon: nuezMoscada,
 			},
 			"jalapeno": {
-				name: "jalapeño",
+				name: "jalapeno",
 				icon: jalapeno,
 			},
 			"romero": {
@@ -990,43 +990,43 @@ const glassware = {
 		},
 		ganish: {
 			"ice_cube": {
-				name: "hielo",
+				name: "ice_cube",
 				icon: hielo,
 			},
 			"lemon": {
-				name: "limón",
+				name: "lemon",
 				icon: limon,
 			},
 			"orange": {
-				name: "naranja",
+				name: "orange",
 				icon: naranja,
 			},
 			"cherries": {
-				name: "cerezas",
+				name: "cherries",
 				icon: cerezas,
 			},
 			"olives_cheese": {
-				name: "aceitunas con queso",
+				name: "olives_cheese",
 				icon: aceitunasConQueso,
 			},
 			"ginger": {
-				name: "jengibre",
+				name: "ginger",
 				icon: jengibre,
 			},
 			"mint": {
-				name: "menta",
+				name: "mint",
 				icon: menta,
 			},
 			"coffee_beans": {
-				name: "granos de café",
+				name: "coffee_beans",
 				icon: granosDeCafe,
 			},
 			"almond": {
-				name: "almendra",
+				name: "almond",
 				icon: almendra,
 			},
 			"basil": {
-				name: "albahaca",
+				name: "basil",
 				icon: albahaca,
 			},
 			"lima": {
@@ -1046,7 +1046,7 @@ const glassware = {
 				icon: fresa,
 			},
 			"azucar_glas": {
-				name: "azúcar glas",
+				name: "azucar_glas",
 				icon: azucarGlas,
 			},
 			"borraja": {
@@ -1054,15 +1054,15 @@ const glassware = {
 				icon: borraja,
 			},
 			"almendras_en_salmuera": {
-				name: "almendras en salmuera",
+				name: "almendras_en_salmuera",
 				icon: almendrasEnSalmuera,
 			},
 			"paper_plane": {
-				name: "paper plane",
+				name: "paper_plane",
 				icon: paperPlane,
 			},
 			"uva_sin_semilla": {
-				name: "uva verde sin semilla",
+				name: "uva_sin_semilla",
 				icon: uvaVerdeSinSemilla,
 			},
 			"tomillo": {
@@ -1070,11 +1070,11 @@ const glassware = {
 				icon: tomillo,
 			},
 			"palito_de_paleta": {
-				name: "palito de paleta",
+				name: "palito_de_paleta",
 				icon: palitoDePaleta,
 			},
 			"pina": {
-				name: "piña",
+				name: "pina",
 				icon: pina,
 			},
 			"toronja": {
@@ -1086,11 +1086,11 @@ const glassware = {
 				icon: popote,
 			},
 			"nuez_moscada": {
-				name: "nuez moscada",
+				name: "nuez_moscada",
 				icon: nuezMoscada,
 			},
 			"jalapeno": {
-				name: "jalapeño",
+				name: "jalapeno",
 				icon: jalapeno,
 			},
 			"romero": {
@@ -1115,43 +1115,43 @@ const glassware = {
 		},
 		ganish: {
 			"ice_cube": {
-				name: "hielo",
+				name: "ice_cube",
 				icon: hielo,
 			},
 			"lemon": {
-				name: "limón",
+				name: "lemon",
 				icon: limon,
 			},
 			"orange": {
-				name: "naranja",
+				name: "orange",
 				icon: naranja,
 			},
 			"cherries": {
-				name: "cerezas",
+				name: "cherries",
 				icon: cerezas,
 			},
 			"olives_cheese": {
-				name: "aceitunas con queso",
+				name: "olives_cheese",
 				icon: aceitunasConQueso,
 			},
 			"ginger": {
-				name: "jengibre",
+				name: "ginger",
 				icon: jengibre,
 			},
 			"mint": {
-				name: "menta",
+				name: "mint",
 				icon: menta,
 			},
 			"coffee_beans": {
-				name: "granos de café",
+				name: "coffee_beans",
 				icon: granosDeCafe,
 			},
 			"almond": {
-				name: "almendra",
+				name: "almond",
 				icon: almendra,
 			},
 			"basil": {
-				name: "albahaca",
+				name: "basil",
 				icon: albahaca,
 			},
 			"lima": {
@@ -1171,7 +1171,7 @@ const glassware = {
 				icon: fresa,
 			},
 			"azucar_glas": {
-				name: "azúcar glas",
+				name: "azucar_glas",
 				icon: azucarGlas,
 			},
 			"borraja": {
@@ -1179,15 +1179,15 @@ const glassware = {
 				icon: borraja,
 			},
 			"almendras_en_salmuera": {
-				name: "almendras en salmuera",
+				name: "almendras_en_salmuera",
 				icon: almendrasEnSalmuera,
 			},
 			"paper_plane": {
-				name: "paper plane",
+				name: "paper_plane",
 				icon: paperPlane,
 			},
 			"uva_sin_semilla": {
-				name: "uva verde sin semilla",
+				name: "uva_sin_semilla",
 				icon: uvaVerdeSinSemilla,
 			},
 			"tomillo": {
@@ -1195,11 +1195,11 @@ const glassware = {
 				icon: tomillo,
 			},
 			"palito_de_paleta": {
-				name: "palito de paleta",
+				name: "palito_de_paleta",
 				icon: palitoDePaleta,
 			},
 			"pina": {
-				name: "piña",
+				name: "pina",
 				icon: pina,
 			},
 			"toronja": {
@@ -1211,11 +1211,11 @@ const glassware = {
 				icon: popote,
 			},
 			"nuez_moscada": {
-				name: "nuez moscada",
+				name: "nuez_moscada",
 				icon: nuezMoscada,
 			},
 			"jalapeno": {
-				name: "jalapeño",
+				name: "jalapeno",
 				icon: jalapeno,
 			},
 			"romero": {
@@ -1240,43 +1240,43 @@ const glassware = {
 		},
 		ganish: {
 			"ice_cube": {
-				name: "hielo",
+				name: "ice_cube",
 				icon: hielo,
 			},
 			"lemon": {
-				name: "limón",
+				name: "lemon",
 				icon: limon,
 			},
 			"orange": {
-				name: "naranja",
+				name: "orange",
 				icon: naranja,
 			},
 			"cherries": {
-				name: "cerezas",
+				name: "cherries",
 				icon: cerezas,
 			},
 			"olives_cheese": {
-				name: "aceitunas con queso",
+				name: "olives_cheese",
 				icon: aceitunasConQueso,
 			},
 			"ginger": {
-				name: "jengibre",
+				name: "ginger",
 				icon: jengibre,
 			},
 			"mint": {
-				name: "menta",
+				name: "mint",
 				icon: menta,
 			},
 			"coffee_beans": {
-				name: "granos de café",
+				name: "coffee_beans",
 				icon: granosDeCafe,
 			},
 			"almond": {
-				name: "almendra",
+				name: "almond",
 				icon: almendra,
 			},
 			"basil": {
-				name: "albahaca",
+				name: "basil",
 				icon: albahaca,
 			},
 			"lima": {
@@ -1296,7 +1296,7 @@ const glassware = {
 				icon: fresa,
 			},
 			"azucar_glas": {
-				name: "azúcar glas",
+				name: "azucar_glas",
 				icon: azucarGlas,
 			},
 			"borraja": {
@@ -1304,15 +1304,15 @@ const glassware = {
 				icon: borraja,
 			},
 			"almendras_en_salmuera": {
-				name: "almendras en salmuera",
+				name: "almendras_en_salmuera",
 				icon: almendrasEnSalmuera,
 			},
 			"paper_plane": {
-				name: "paper plane",
+				name: "paper_plane",
 				icon: paperPlane,
 			},
 			"uva_sin_semilla": {
-				name: "uva verde sin semilla",
+				name: "uva_sin_semilla",
 				icon: uvaVerdeSinSemilla,
 			},
 			"tomillo": {
@@ -1320,11 +1320,11 @@ const glassware = {
 				icon: tomillo,
 			},
 			"palito_de_paleta": {
-				name: "palito de paleta",
+				name: "palito_de_paleta",
 				icon: palitoDePaleta,
 			},
 			"pina": {
-				name: "piña",
+				name: "pina",
 				icon: pina,
 			},
 			"toronja": {
@@ -1336,11 +1336,11 @@ const glassware = {
 				icon: popote,
 			},
 			"nuez_moscada": {
-				name: "nuez moscada",
+				name: "nuez_moscada",
 				icon: nuezMoscada,
 			},
 			"jalapeno": {
-				name: "jalapeño",
+				name: "jalapeno",
 				icon: jalapeno,
 			},
 			"romero": {
@@ -1365,43 +1365,43 @@ const glassware = {
 		},
 		ganish: {
 			"ice_cube": {
-				name: "hielo",
+				name: "ice_cube",
 				icon: hielo,
 			},
 			"lemon": {
-				name: "limón",
+				name: "lemon",
 				icon: limon,
 			},
 			"orange": {
-				name: "naranja",
+				name: "orange",
 				icon: naranja,
 			},
 			"cherries": {
-				name: "cerezas",
+				name: "cherries",
 				icon: cerezas,
 			},
 			"olives_cheese": {
-				name: "aceitunas con queso",
+				name: "olives_cheese",
 				icon: aceitunasConQueso,
 			},
 			"ginger": {
-				name: "jengibre",
+				name: "ginger",
 				icon: jengibre,
 			},
 			"mint": {
-				name: "menta",
+				name: "mint",
 				icon: menta,
 			},
 			"coffee_beans": {
-				name: "granos de café",
+				name: "coffee_beans",
 				icon: granosDeCafe,
 			},
 			"almond": {
-				name: "almendra",
+				name: "almond",
 				icon: almendra,
 			},
 			"basil": {
-				name: "albahaca",
+				name: "basil",
 				icon: albahaca,
 			},
 			"lima": {
@@ -1421,7 +1421,7 @@ const glassware = {
 				icon: fresa,
 			},
 			"azucar_glas": {
-				name: "azúcar glas",
+				name: "azucar_glas",
 				icon: azucarGlas,
 			},
 			"borraja": {
@@ -1429,15 +1429,15 @@ const glassware = {
 				icon: borraja,
 			},
 			"almendras_en_salmuera": {
-				name: "almendras en salmuera",
+				name: "almendras_en_salmuera",
 				icon: almendrasEnSalmuera,
 			},
 			"paper_plane": {
-				name: "paper plane",
+				name: "paper_plane",
 				icon: paperPlane,
 			},
 			"uva_sin_semilla": {
-				name: "uva verde sin semilla",
+				name: "uva_sin_semilla",
 				icon: uvaVerdeSinSemilla,
 			},
 			"tomillo": {
@@ -1445,11 +1445,11 @@ const glassware = {
 				icon: tomillo,
 			},
 			"palito_de_paleta": {
-				name: "palito de paleta",
+				name: "palito_de_paleta",
 				icon: palitoDePaleta,
 			},
 			"pina": {
-				name: "piña",
+				name: "pina",
 				icon: pina,
 			},
 			"toronja": {
@@ -1461,11 +1461,11 @@ const glassware = {
 				icon: popote,
 			},
 			"nuez_moscada": {
-				name: "nuez moscada",
+				name: "nuez_moscada",
 				icon: nuezMoscada,
 			},
 			"jalapeno": {
-				name: "jalapeño",
+				name: "jalapeno",
 				icon: jalapeno,
 			},
 			"romero": {
@@ -1490,43 +1490,43 @@ const glassware = {
 		},
 		ganish: {
 			"ice_cube": {
-				name: "hielo",
+				name: "ice_cube",
 				icon: hielo,
 			},
 			"lemon": {
-				name: "limón",
+				name: "lemon",
 				icon: limon,
 			},
 			"orange": {
-				name: "naranja",
+				name: "orange",
 				icon: naranja,
 			},
 			"cherries": {
-				name: "cerezas",
+				name: "cherries",
 				icon: cerezas,
 			},
 			"olives_cheese": {
-				name: "aceitunas con queso",
+				name: "olives_cheese",
 				icon: aceitunasConQueso,
 			},
 			"ginger": {
-				name: "jengibre",
+				name: "ginger",
 				icon: jengibre,
 			},
 			"mint": {
-				name: "menta",
+				name: "mint",
 				icon: menta,
 			},
 			"coffee_beans": {
-				name: "granos de café",
+				name: "coffee_beans",
 				icon: granosDeCafe,
 			},
 			"almond": {
-				name: "almendra",
+				name: "almond",
 				icon: almendra,
 			},
 			"basil": {
-				name: "albahaca",
+				name: "basil",
 				icon: albahaca,
 			},
 			"lima": {
@@ -1546,7 +1546,7 @@ const glassware = {
 				icon: fresa,
 			},
 			"azucar_glas": {
-				name: "azúcar glas",
+				name: "azucar_glas",
 				icon: azucarGlas,
 			},
 			"borraja": {
@@ -1554,15 +1554,15 @@ const glassware = {
 				icon: borraja,
 			},
 			"almendras_en_salmuera": {
-				name: "almendras en salmuera",
+				name: "almendras_en_salmuera",
 				icon: almendrasEnSalmuera,
 			},
 			"paper_plane": {
-				name: "paper plane",
+				name: "paper_plane",
 				icon: paperPlane,
 			},
 			"uva_sin_semilla": {
-				name: "uva verde sin semilla",
+				name: "uva_sin_semilla",
 				icon: uvaVerdeSinSemilla,
 			},
 			"tomillo": {
@@ -1570,11 +1570,11 @@ const glassware = {
 				icon: tomillo,
 			},
 			"palito_de_paleta": {
-				name: "palito de paleta",
+				name: "palito_de_paleta",
 				icon: palitoDePaleta,
 			},
 			"pina": {
-				name: "piña",
+				name: "pina",
 				icon: pina,
 			},
 			"toronja": {
@@ -1586,11 +1586,11 @@ const glassware = {
 				icon: popote,
 			},
 			"nuez_moscada": {
-				name: "nuez moscada",
+				name: "nuez_moscada",
 				icon: nuezMoscada,
 			},
 			"jalapeno": {
-				name: "jalapeño",
+				name: "jalapeno",
 				icon: jalapeno,
 			},
 			"romero": {
@@ -1615,43 +1615,43 @@ const glassware = {
 		},
 		ganish: {
 			"ice_cube": {
-				name: "hielo",
+				name: "ice_cube",
 				icon: hielo,
 			},
 			"lemon": {
-				name: "limón",
+				name: "lemon",
 				icon: limon,
 			},
 			"orange": {
-				name: "naranja",
+				name: "orange",
 				icon: naranja,
 			},
 			"cherries": {
-				name: "cerezas",
+				name: "cherries",
 				icon: cerezas,
 			},
 			"olives_cheese": {
-				name: "aceitunas con queso",
+				name: "olives_cheese",
 				icon: aceitunasConQueso,
 			},
 			"ginger": {
-				name: "jengibre",
+				name: "ginger",
 				icon: jengibre,
 			},
 			"mint": {
-				name: "menta",
+				name: "mint",
 				icon: menta,
 			},
 			"coffee_beans": {
-				name: "granos de café",
+				name: "coffee_beans",
 				icon: granosDeCafe,
 			},
 			"almond": {
-				name: "almendra",
+				name: "almond",
 				icon: almendra,
 			},
 			"basil": {
-				name: "albahaca",
+				name: "basil",
 				icon: albahaca,
 			},
 			"lima": {
@@ -1671,7 +1671,7 @@ const glassware = {
 				icon: fresa,
 			},
 			"azucar_glas": {
-				name: "azúcar glas",
+				name: "azucar_glas",
 				icon: azucarGlas,
 			},
 			"borraja": {
@@ -1679,15 +1679,15 @@ const glassware = {
 				icon: borraja,
 			},
 			"almendras_en_salmuera": {
-				name: "almendras en salmuera",
+				name: "almendras_en_salmuera",
 				icon: almendrasEnSalmuera,
 			},
 			"paper_plane": {
-				name: "paper plane",
+				name: "paper_plane",
 				icon: paperPlane,
 			},
 			"uva_sin_semilla": {
-				name: "uva verde sin semilla",
+				name: "uva_sin_semilla",
 				icon: uvaVerdeSinSemilla,
 			},
 			"tomillo": {
@@ -1695,11 +1695,11 @@ const glassware = {
 				icon: tomillo,
 			},
 			"palito_de_paleta": {
-				name: "palito de paleta",
+				name: "palito_de_paleta",
 				icon: palitoDePaleta,
 			},
 			"pina": {
-				name: "piña",
+				name: "pina",
 				icon: pina,
 			},
 			"toronja": {
@@ -1711,11 +1711,11 @@ const glassware = {
 				icon: popote,
 			},
 			"nuez_moscada": {
-				name: "nuez moscada",
+				name: "nuez_moscada",
 				icon: nuezMoscada,
 			},
 			"jalapeno": {
-				name: "jalapeño",
+				name: "jalapeno",
 				icon: jalapeno,
 			},
 			"romero": {
@@ -1740,43 +1740,43 @@ const glassware = {
 		},
 		ganish: {
 			"ice_cube": {
-				name: "hielo",
+				name: "ice_cube",
 				icon: hielo,
 			},
 			"lemon": {
-				name: "limón",
+				name: "lemon",
 				icon: limon,
 			},
 			"orange": {
-				name: "naranja",
+				name: "orange",
 				icon: naranja,
 			},
 			"cherries": {
-				name: "cerezas",
+				name: "cherries",
 				icon: cerezas,
 			},
 			"olives_cheese": {
-				name: "aceitunas con queso",
+				name: "olives_cheese",
 				icon: aceitunasConQueso,
 			},
 			"ginger": {
-				name: "jengibre",
+				name: "ginger",
 				icon: jengibre,
 			},
 			"mint": {
-				name: "menta",
+				name: "mint",
 				icon: menta,
 			},
 			"coffee_beans": {
-				name: "granos de café",
+				name: "coffee_beans",
 				icon: granosDeCafe,
 			},
 			"almond": {
-				name: "almendra",
+				name: "almond",
 				icon: almendra,
 			},
 			"basil": {
-				name: "albahaca",
+				name: "basil",
 				icon: albahaca,
 			},
 			"lima": {
@@ -1796,7 +1796,7 @@ const glassware = {
 				icon: fresa,
 			},
 			"azucar_glas": {
-				name: "azúcar glas",
+				name: "azucar_glas",
 				icon: azucarGlas,
 			},
 			"borraja": {
@@ -1804,15 +1804,15 @@ const glassware = {
 				icon: borraja,
 			},
 			"almendras_en_salmuera": {
-				name: "almendras en salmuera",
+				name: "almendras_en_salmuera",
 				icon: almendrasEnSalmuera,
 			},
 			"paper_plane": {
-				name: "paper plane",
+				name: "paper_plane",
 				icon: paperPlane,
 			},
 			"uva_sin_semilla": {
-				name: "uva verde sin semilla",
+				name: "uva_sin_semilla",
 				icon: uvaVerdeSinSemilla,
 			},
 			"tomillo": {
@@ -1820,11 +1820,11 @@ const glassware = {
 				icon: tomillo,
 			},
 			"palito_de_paleta": {
-				name: "palito de paleta",
+				name: "palito_de_paleta",
 				icon: palitoDePaleta,
 			},
 			"pina": {
-				name: "piña",
+				name: "pina",
 				icon: pina,
 			},
 			"toronja": {
@@ -1836,11 +1836,11 @@ const glassware = {
 				icon: popote,
 			},
 			"nuez_moscada": {
-				name: "nuez moscada",
+				name: "nuez_moscada",
 				icon: nuezMoscada,
 			},
 			"jalapeno": {
-				name: "jalapeño",
+				name: "jalapeno",
 				icon: jalapeno,
 			},
 			"romero": {
@@ -1865,43 +1865,43 @@ const glassware = {
 		},
 		ganish: {
 			"ice_cube": {
-				name: "hielo",
+				name: "ice_cube",
 				icon: hielo,
 			},
 			"lemon": {
-				name: "limón",
+				name: "lemon",
 				icon: limon,
 			},
 			"orange": {
-				name: "naranja",
+				name: "orange",
 				icon: naranja,
 			},
 			"cherries": {
-				name: "cerezas",
+				name: "cherries",
 				icon: cerezas,
 			},
 			"olives_cheese": {
-				name: "aceitunas con queso",
+				name: "olives_cheese",
 				icon: aceitunasConQueso,
 			},
 			"ginger": {
-				name: "jengibre",
+				name: "ginger",
 				icon: jengibre,
 			},
 			"mint": {
-				name: "menta",
+				name: "mint",
 				icon: menta,
 			},
 			"coffee_beans": {
-				name: "granos de café",
+				name: "coffee_beans",
 				icon: granosDeCafe,
 			},
 			"almond": {
-				name: "almendra",
+				name: "almond",
 				icon: almendra,
 			},
 			"basil": {
-				name: "albahaca",
+				name: "basil",
 				icon: albahaca,
 			},
 			"lima": {
@@ -1921,7 +1921,7 @@ const glassware = {
 				icon: fresa,
 			},
 			"azucar_glas": {
-				name: "azúcar glas",
+				name: "azucar_glas",
 				icon: azucarGlas,
 			},
 			"borraja": {
@@ -1929,15 +1929,15 @@ const glassware = {
 				icon: borraja,
 			},
 			"almendras_en_salmuera": {
-				name: "almendras en salmuera",
+				name: "almendras_en_salmuera",
 				icon: almendrasEnSalmuera,
 			},
 			"paper_plane": {
-				name: "paper plane",
+				name: "paper_plane",
 				icon: paperPlane,
 			},
 			"uva_sin_semilla": {
-				name: "uva verde sin semilla",
+				name: "uva_sin_semilla",
 				icon: uvaVerdeSinSemilla,
 			},
 			"tomillo": {
@@ -1945,11 +1945,11 @@ const glassware = {
 				icon: tomillo,
 			},
 			"palito_de_paleta": {
-				name: "palito de paleta",
+				name: "palito_de_paleta",
 				icon: palitoDePaleta,
 			},
 			"pina": {
-				name: "piña",
+				name: "pina",
 				icon: pina,
 			},
 			"toronja": {
@@ -1961,11 +1961,11 @@ const glassware = {
 				icon: popote,
 			},
 			"nuez_moscada": {
-				name: "nuez moscada",
+				name: "nuez_moscada",
 				icon: nuezMoscada,
 			},
 			"jalapeno": {
-				name: "jalapeño",
+				name: "jalapeno",
 				icon: jalapeno,
 			},
 			"romero": {
@@ -1990,43 +1990,43 @@ const glassware = {
 		},
 		ganish: {
 			"ice_cube": {
-				name: "hielo",
+				name: "ice_cube",
 				icon: hielo,
 			},
 			"lemon": {
-				name: "limón",
+				name: "lemon",
 				icon: limon,
 			},
 			"orange": {
-				name: "naranja",
+				name: "orange",
 				icon: naranja,
 			},
 			"cherries": {
-				name: "cerezas",
+				name: "cherries",
 				icon: cerezas,
 			},
 			"olives_cheese": {
-				name: "aceitunas con queso",
+				name: "olives_cheese",
 				icon: aceitunasConQueso,
 			},
 			"ginger": {
-				name: "jengibre",
+				name: "ginger",
 				icon: jengibre,
 			},
 			"mint": {
-				name: "menta",
+				name: "mint",
 				icon: menta,
 			},
 			"coffee_beans": {
-				name: "granos de café",
+				name: "coffee_beans",
 				icon: granosDeCafe,
 			},
 			"almond": {
-				name: "almendra",
+				name: "almond",
 				icon: almendra,
 			},
 			"basil": {
-				name: "albahaca",
+				name: "basil",
 				icon: albahaca,
 			},
 			"lima": {
@@ -2046,7 +2046,7 @@ const glassware = {
 				icon: fresa,
 			},
 			"azucar_glas": {
-				name: "azúcar glas",
+				name: "azucar_glas",
 				icon: azucarGlas,
 			},
 			"borraja": {
@@ -2054,15 +2054,15 @@ const glassware = {
 				icon: borraja,
 			},
 			"almendras_en_salmuera": {
-				name: "almendras en salmuera",
+				name: "almendras_en_salmuera",
 				icon: almendrasEnSalmuera,
 			},
 			"paper_plane": {
-				name: "paper plane",
+				name: "paper_plane",
 				icon: paperPlane,
 			},
 			"uva_sin_semilla": {
-				name: "uva verde sin semilla",
+				name: "uva_sin_semilla",
 				icon: uvaVerdeSinSemilla,
 			},
 			"tomillo": {
@@ -2070,11 +2070,11 @@ const glassware = {
 				icon: tomillo,
 			},
 			"palito_de_paleta": {
-				name: "palito de paleta",
+				name: "palito_de_paleta",
 				icon: palitoDePaleta,
 			},
 			"pina": {
-				name: "piña",
+				name: "pina",
 				icon: pina,
 			},
 			"toronja": {
@@ -2086,11 +2086,11 @@ const glassware = {
 				icon: popote,
 			},
 			"nuez_moscada": {
-				name: "nuez moscada",
+				name: "nuez_moscada",
 				icon: nuezMoscada,
 			},
 			"jalapeno": {
-				name: "jalapeño",
+				name: "jalapeno",
 				icon: jalapeno,
 			},
 			"romero": {
@@ -2115,43 +2115,43 @@ const glassware = {
 		},
 		ganish: {
 			"ice_cube": {
-				name: "hielo",
+				name: "ice_cube",
 				icon: hielo,
 			},
 			"lemon": {
-				name: "limón",
+				name: "lemon",
 				icon: limon,
 			},
 			"orange": {
-				name: "naranja",
+				name: "orange",
 				icon: naranja,
 			},
 			"cherries": {
-				name: "cerezas",
+				name: "cherries",
 				icon: cerezas,
 			},
 			"olives_cheese": {
-				name: "aceitunas con queso",
+				name: "olives_cheese",
 				icon: aceitunasConQueso,
 			},
 			"ginger": {
-				name: "jengibre",
+				name: "ginger",
 				icon: jengibre,
 			},
 			"mint": {
-				name: "menta",
+				name: "mint",
 				icon: menta,
 			},
 			"coffee_beans": {
-				name: "granos de café",
+				name: "coffee_beans",
 				icon: granosDeCafe,
 			},
 			"almond": {
-				name: "almendra",
+				name: "almond",
 				icon: almendra,
 			},
 			"basil": {
-				name: "albahaca",
+				name: "basil",
 				icon: albahaca,
 			},
 			"lima": {
@@ -2171,7 +2171,7 @@ const glassware = {
 				icon: fresa,
 			},
 			"azucar_glas": {
-				name: "azúcar glas",
+				name: "azucar_glas",
 				icon: azucarGlas,
 			},
 			"borraja": {
@@ -2179,15 +2179,15 @@ const glassware = {
 				icon: borraja,
 			},
 			"almendras_en_salmuera": {
-				name: "almendras en salmuera",
+				name: "almendras_en_salmuera",
 				icon: almendrasEnSalmuera,
 			},
 			"paper_plane": {
-				name: "paper plane",
+				name: "paper_plane",
 				icon: paperPlane,
 			},
 			"uva_sin_semilla": {
-				name: "uva verde sin semilla",
+				name: "uva_sin_semilla",
 				icon: uvaVerdeSinSemilla,
 			},
 			"tomillo": {
@@ -2195,11 +2195,11 @@ const glassware = {
 				icon: tomillo,
 			},
 			"palito_de_paleta": {
-				name: "palito de paleta",
+				name: "palito_de_paleta",
 				icon: palitoDePaleta,
 			},
 			"pina": {
-				name: "piña",
+				name: "pina",
 				icon: pina,
 			},
 			"toronja": {
@@ -2211,11 +2211,11 @@ const glassware = {
 				icon: popote,
 			},
 			"nuez_moscada": {
-				name: "nuez moscada",
+				name: "nuez_moscada",
 				icon: nuezMoscada,
 			},
 			"jalapeno": {
-				name: "jalapeño",
+				name: "jalapeno",
 				icon: jalapeno,
 			},
 			"romero": {
@@ -2240,43 +2240,43 @@ const glassware = {
 		},
 		ganish: {
 			"ice_cube": {
-				name: "hielo",
+				name: "ice_cube",
 				icon: hielo,
 			},
 			"lemon": {
-				name: "limón",
+				name: "lemon",
 				icon: limon,
 			},
 			"orange": {
-				name: "naranja",
+				name: "orange",
 				icon: naranja,
 			},
 			"cherries": {
-				name: "cerezas",
+				name: "cherries",
 				icon: cerezas,
 			},
 			"olives_cheese": {
-				name: "aceitunas con queso",
+				name: "olives_cheese",
 				icon: aceitunasConQueso,
 			},
 			"ginger": {
-				name: "jengibre",
+				name: "ginger",
 				icon: jengibre,
 			},
 			"mint": {
-				name: "menta",
+				name: "mint",
 				icon: menta,
 			},
 			"coffee_beans": {
-				name: "granos de café",
+				name: "coffee_beans",
 				icon: granosDeCafe,
 			},
 			"almond": {
-				name: "almendra",
+				name: "almond",
 				icon: almendra,
 			},
 			"basil": {
-				name: "albahaca",
+				name: "basil",
 				icon: albahaca,
 			},
 			"lima": {
@@ -2296,7 +2296,7 @@ const glassware = {
 				icon: fresa,
 			},
 			"azucar_glas": {
-				name: "azúcar glas",
+				name: "azucar_glas",
 				icon: azucarGlas,
 			},
 			"borraja": {
@@ -2304,15 +2304,15 @@ const glassware = {
 				icon: borraja,
 			},
 			"almendras_en_salmuera": {
-				name: "almendras en salmuera",
+				name: "almendras_en_salmuera",
 				icon: almendrasEnSalmuera,
 			},
 			"paper_plane": {
-				name: "paper plane",
+				name: "paper_plane",
 				icon: paperPlane,
 			},
 			"uva_sin_semilla": {
-				name: "uva verde sin semilla",
+				name: "uva_sin_semilla",
 				icon: uvaVerdeSinSemilla,
 			},
 			"tomillo": {
@@ -2320,11 +2320,11 @@ const glassware = {
 				icon: tomillo,
 			},
 			"palito_de_paleta": {
-				name: "palito de paleta",
+				name: "palito_de_paleta",
 				icon: palitoDePaleta,
 			},
 			"pina": {
-				name: "piña",
+				name: "pina",
 				icon: pina,
 			},
 			"toronja": {
@@ -2336,11 +2336,11 @@ const glassware = {
 				icon: popote,
 			},
 			"nuez_moscada": {
-				name: "nuez moscada",
+				name: "nuez_moscada",
 				icon: nuezMoscada,
 			},
 			"jalapeno": {
-				name: "jalapeño",
+				name: "jalapeno",
 				icon: jalapeno,
 			},
 			"romero": {
@@ -2365,43 +2365,43 @@ const glassware = {
 		},
 		ganish: {
 			"ice_cube": {
-				name: "hielo",
+				name: "ice_cube",
 				icon: hielo,
 			},
 			"lemon": {
-				name: "limón",
+				name: "lemon",
 				icon: limon,
 			},
 			"orange": {
-				name: "naranja",
+				name: "orange",
 				icon: naranja,
 			},
 			"cherries": {
-				name: "cerezas",
+				name: "cherries",
 				icon: cerezas,
 			},
 			"olives_cheese": {
-				name: "aceitunas con queso",
+				name: "olives_cheese",
 				icon: aceitunasConQueso,
 			},
 			"ginger": {
-				name: "jengibre",
+				name: "ginger",
 				icon: jengibre,
 			},
 			"mint": {
-				name: "menta",
+				name: "mint",
 				icon: menta,
 			},
 			"coffee_beans": {
-				name: "granos de café",
+				name: "coffee_beans",
 				icon: granosDeCafe,
 			},
 			"almond": {
-				name: "almendra",
+				name: "almond",
 				icon: almendra,
 			},
 			"basil": {
-				name: "albahaca",
+				name: "basil",
 				icon: albahaca,
 			},
 			"lima": {
@@ -2421,7 +2421,7 @@ const glassware = {
 				icon: fresa,
 			},
 			"azucar_glas": {
-				name: "azúcar glas",
+				name: "azucar_glas",
 				icon: azucarGlas,
 			},
 			"borraja": {
@@ -2429,15 +2429,15 @@ const glassware = {
 				icon: borraja,
 			},
 			"almendras_en_salmuera": {
-				name: "almendras en salmuera",
+				name: "almendras_en_salmuera",
 				icon: almendrasEnSalmuera,
 			},
 			"paper_plane": {
-				name: "paper plane",
+				name: "paper_plane",
 				icon: paperPlane,
 			},
 			"uva_sin_semilla": {
-				name: "uva verde sin semilla",
+				name: "uva_sin_semilla",
 				icon: uvaVerdeSinSemilla,
 			},
 			"tomillo": {
@@ -2445,11 +2445,11 @@ const glassware = {
 				icon: tomillo,
 			},
 			"palito_de_paleta": {
-				name: "palito de paleta",
+				name: "palito_de_paleta",
 				icon: palitoDePaleta,
 			},
 			"pina": {
-				name: "piña",
+				name: "pina",
 				icon: pina,
 			},
 			"toronja": {
@@ -2461,11 +2461,11 @@ const glassware = {
 				icon: popote,
 			},
 			"nuez_moscada": {
-				name: "nuez moscada",
+				name: "nuez_moscada",
 				icon: nuezMoscada,
 			},
 			"jalapeno": {
-				name: "jalapeño",
+				name: "jalapeno",
 				icon: jalapeno,
 			},
 			"romero": {
@@ -2490,43 +2490,43 @@ const glassware = {
 		},
 		ganish: {
 			"ice_cube": {
-				name: "hielo",
+				name: "ice_cube",
 				icon: hielo,
 			},
 			"lemon": {
-				name: "limón",
+				name: "lemon",
 				icon: limon,
 			},
 			"orange": {
-				name: "naranja",
+				name: "orange",
 				icon: naranja,
 			},
 			"cherries": {
-				name: "cerezas",
+				name: "cherries",
 				icon: cerezas,
 			},
 			"olives_cheese": {
-				name: "aceitunas con queso",
+				name: "olives_cheese",
 				icon: aceitunasConQueso,
 			},
 			"ginger": {
-				name: "jengibre",
+				name: "ginger",
 				icon: jengibre,
 			},
 			"mint": {
-				name: "menta",
+				name: "mint",
 				icon: menta,
 			},
 			"coffee_beans": {
-				name: "granos de café",
+				name: "coffee_beans",
 				icon: granosDeCafe,
 			},
 			"almond": {
-				name: "almendra",
+				name: "almond",
 				icon: almendra,
 			},
 			"basil": {
-				name: "albahaca",
+				name: "basil",
 				icon: albahaca,
 			},
 			"lima": {
@@ -2546,7 +2546,7 @@ const glassware = {
 				icon: fresa,
 			},
 			"azucar_glas": {
-				name: "azúcar glas",
+				name: "azucar_glas",
 				icon: azucarGlas,
 			},
 			"borraja": {
@@ -2554,15 +2554,15 @@ const glassware = {
 				icon: borraja,
 			},
 			"almendras_en_salmuera": {
-				name: "almendras en salmuera",
+				name: "almendras_en_salmuera",
 				icon: almendrasEnSalmuera,
 			},
 			"paper_plane": {
-				name: "paper plane",
+				name: "paper_plane",
 				icon: paperPlane,
 			},
 			"uva_sin_semilla": {
-				name: "uva verde sin semilla",
+				name: "uva_sin_semilla",
 				icon: uvaVerdeSinSemilla,
 			},
 			"tomillo": {
@@ -2570,11 +2570,11 @@ const glassware = {
 				icon: tomillo,
 			},
 			"palito_de_paleta": {
-				name: "palito de paleta",
+				name: "palito_de_paleta",
 				icon: palitoDePaleta,
 			},
 			"pina": {
-				name: "piña",
+				name: "pina",
 				icon: pina,
 			},
 			"toronja": {
@@ -2586,11 +2586,11 @@ const glassware = {
 				icon: popote,
 			},
 			"nuez_moscada": {
-				name: "nuez moscada",
+				name: "nuez_moscada",
 				icon: nuezMoscada,
 			},
 			"jalapeno": {
-				name: "jalapeño",
+				name: "jalapeno",
 				icon: jalapeno,
 			},
 			"romero": {
@@ -2615,43 +2615,43 @@ const glassware = {
 		},
 		ganish: {
 			"ice_cube": {
-				name: "hielo",
+				name: "ice_cube",
 				icon: hielo,
 			},
 			"lemon": {
-				name: "limón",
+				name: "lemon",
 				icon: limon,
 			},
 			"orange": {
-				name: "naranja",
+				name: "orange",
 				icon: naranja,
 			},
 			"cherries": {
-				name: "cerezas",
+				name: "cherries",
 				icon: cerezas,
 			},
 			"olives_cheese": {
-				name: "aceitunas con queso",
+				name: "olives_cheese",
 				icon: aceitunasConQueso,
 			},
 			"ginger": {
-				name: "jengibre",
+				name: "ginger",
 				icon: jengibre,
 			},
 			"mint": {
-				name: "menta",
+				name: "mint",
 				icon: menta,
 			},
 			"coffee_beans": {
-				name: "granos de café",
+				name: "coffee_beans",
 				icon: granosDeCafe,
 			},
 			"almond": {
-				name: "almendra",
+				name: "almond",
 				icon: almendra,
 			},
 			"basil": {
-				name: "albahaca",
+				name: "basil",
 				icon: albahaca,
 			},
 			"lima": {
@@ -2671,7 +2671,7 @@ const glassware = {
 				icon: fresa,
 			},
 			"azucar_glas": {
-				name: "azúcar glas",
+				name: "azucar_glas",
 				icon: azucarGlas,
 			},
 			"borraja": {
@@ -2679,15 +2679,15 @@ const glassware = {
 				icon: borraja,
 			},
 			"almendras_en_salmuera": {
-				name: "almendras en salmuera",
+				name: "almendras_en_salmuera",
 				icon: almendrasEnSalmuera,
 			},
 			"paper_plane": {
-				name: "paper plane",
+				name: "paper_plane",
 				icon: paperPlane,
 			},
 			"uva_sin_semilla": {
-				name: "uva verde sin semilla",
+				name: "uva_sin_semilla",
 				icon: uvaVerdeSinSemilla,
 			},
 			"tomillo": {
@@ -2695,11 +2695,11 @@ const glassware = {
 				icon: tomillo,
 			},
 			"palito_de_paleta": {
-				name: "palito de paleta",
+				name: "palito_de_paleta",
 				icon: palitoDePaleta,
 			},
 			"pina": {
-				name: "piña",
+				name: "pina",
 				icon: pina,
 			},
 			"toronja": {
@@ -2711,11 +2711,11 @@ const glassware = {
 				icon: popote,
 			},
 			"nuez_moscada": {
-				name: "nuez moscada",
+				name: "nuez_moscada",
 				icon: nuezMoscada,
 			},
 			"jalapeno": {
-				name: "jalapeño",
+				name: "jalapeno",
 				icon: jalapeno,
 			},
 			"romero": {
@@ -2740,43 +2740,43 @@ const glassware = {
 		},
 		ganish: {
 			"ice_cube": {
-				name: "hielo",
+				name: "ice_cube",
 				icon: hielo,
 			},
 			"lemon": {
-				name: "limón",
+				name: "lemon",
 				icon: limon,
 			},
 			"orange": {
-				name: "naranja",
+				name: "orange",
 				icon: naranja,
 			},
 			"cherries": {
-				name: "cerezas",
+				name: "cherries",
 				icon: cerezas,
 			},
 			"olives_cheese": {
-				name: "aceitunas con queso",
+				name: "olives_cheese",
 				icon: aceitunasConQueso,
 			},
 			"ginger": {
-				name: "jengibre",
+				name: "ginger",
 				icon: jengibre,
 			},
 			"mint": {
-				name: "menta",
+				name: "mint",
 				icon: menta,
 			},
 			"coffee_beans": {
-				name: "granos de café",
+				name: "coffee_beans",
 				icon: granosDeCafe,
 			},
 			"almond": {
-				name: "almendra",
+				name: "almond",
 				icon: almendra,
 			},
 			"basil": {
-				name: "albahaca",
+				name: "basil",
 				icon: albahaca,
 			},
 			"lima": {
@@ -2796,7 +2796,7 @@ const glassware = {
 				icon: fresa,
 			},
 			"azucar_glas": {
-				name: "azúcar glas",
+				name: "azucar_glas",
 				icon: azucarGlas,
 			},
 			"borraja": {
@@ -2804,15 +2804,15 @@ const glassware = {
 				icon: borraja,
 			},
 			"almendras_en_salmuera": {
-				name: "almendras en salmuera",
+				name: "almendras_en_salmuera",
 				icon: almendrasEnSalmuera,
 			},
 			"paper_plane": {
-				name: "paper plane",
+				name: "paper_plane",
 				icon: paperPlane,
 			},
 			"uva_sin_semilla": {
-				name: "uva verde sin semilla",
+				name: "uva_sin_semilla",
 				icon: uvaVerdeSinSemilla,
 			},
 			"tomillo": {
@@ -2820,11 +2820,11 @@ const glassware = {
 				icon: tomillo,
 			},
 			"palito_de_paleta": {
-				name: "palito de paleta",
+				name: "palito_de_paleta",
 				icon: palitoDePaleta,
 			},
 			"pina": {
-				name: "piña",
+				name: "pina",
 				icon: pina,
 			},
 			"toronja": {
@@ -2836,11 +2836,11 @@ const glassware = {
 				icon: popote,
 			},
 			"nuez_moscada": {
-				name: "nuez moscada",
+				name: "nuez_moscada",
 				icon: nuezMoscada,
 			},
 			"jalapeno": {
-				name: "jalapeño",
+				name: "jalapeno",
 				icon: jalapeno,
 			},
 			"romero": {
@@ -2865,43 +2865,43 @@ const glassware = {
 		},
 		ganish: {
 			"ice_cube": {
-				name: "hielo",
+				name: "ice_cube",
 				icon: hielo,
 			},
 			"lemon": {
-				name: "limón",
+				name: "lemon",
 				icon: limon,
 			},
 			"orange": {
-				name: "naranja",
+				name: "orange",
 				icon: naranja,
 			},
 			"cherries": {
-				name: "cerezas",
+				name: "cherries",
 				icon: cerezas,
 			},
 			"olives_cheese": {
-				name: "aceitunas con queso",
+				name: "olives_cheese",
 				icon: aceitunasConQueso,
 			},
 			"ginger": {
-				name: "jengibre",
+				name: "ginger",
 				icon: jengibre,
 			},
 			"mint": {
-				name: "menta",
+				name: "mint",
 				icon: menta,
 			},
 			"coffee_beans": {
-				name: "granos de café",
+				name: "coffee_beans",
 				icon: granosDeCafe,
 			},
 			"almond": {
-				name: "almendra",
+				name: "almond",
 				icon: almendra,
 			},
 			"basil": {
-				name: "albahaca",
+				name: "basil",
 				icon: albahaca,
 			},
 			"lima": {
@@ -2921,7 +2921,7 @@ const glassware = {
 				icon: fresa,
 			},
 			"azucar_glas": {
-				name: "azúcar glas",
+				name: "azucar_glas",
 				icon: azucarGlas,
 			},
 			"borraja": {
@@ -2929,15 +2929,15 @@ const glassware = {
 				icon: borraja,
 			},
 			"almendras_en_salmuera": {
-				name: "almendras en salmuera",
+				name: "almendras_en_salmuera",
 				icon: almendrasEnSalmuera,
 			},
 			"paper_plane": {
-				name: "paper plane",
+				name: "paper_plane",
 				icon: paperPlane,
 			},
 			"uva_sin_semilla": {
-				name: "uva verde sin semilla",
+				name: "uva_sin_semilla",
 				icon: uvaVerdeSinSemilla,
 			},
 			"tomillo": {
@@ -2945,11 +2945,11 @@ const glassware = {
 				icon: tomillo,
 			},
 			"palito_de_paleta": {
-				name: "palito de paleta",
+				name: "palito_de_paleta",
 				icon: palitoDePaleta,
 			},
 			"pina": {
-				name: "piña",
+				name: "pina",
 				icon: pina,
 			},
 			"toronja": {
@@ -2961,11 +2961,11 @@ const glassware = {
 				icon: popote,
 			},
 			"nuez_moscada": {
-				name: "nuez moscada",
+				name: "nuez_moscada",
 				icon: nuezMoscada,
 			},
 			"jalapeno": {
-				name: "jalapeño",
+				name: "jalapeno",
 				icon: jalapeno,
 			},
 			"romero": {
@@ -2990,43 +2990,43 @@ const glassware = {
 		},
 		ganish: {
 			"ice_cube": {
-				name: "hielo",
+				name: "ice_cube",
 				icon: hielo,
 			},
 			"lemon": {
-				name: "limón",
+				name: "lemon",
 				icon: limon,
 			},
 			"orange": {
-				name: "naranja",
+				name: "orange",
 				icon: naranja,
 			},
 			"cherries": {
-				name: "cerezas",
+				name: "cherries",
 				icon: cerezas,
 			},
 			"olives_cheese": {
-				name: "aceitunas con queso",
+				name: "olives_cheese",
 				icon: aceitunasConQueso,
 			},
 			"ginger": {
-				name: "jengibre",
+				name: "ginger",
 				icon: jengibre,
 			},
 			"mint": {
-				name: "menta",
+				name: "mint",
 				icon: menta,
 			},
 			"coffee_beans": {
-				name: "granos de café",
+				name: "coffee_beans",
 				icon: granosDeCafe,
 			},
 			"almond": {
-				name: "almendra",
+				name: "almond",
 				icon: almendra,
 			},
 			"basil": {
-				name: "albahaca",
+				name: "basil",
 				icon: albahaca,
 			},
 			"lima": {
@@ -3046,7 +3046,7 @@ const glassware = {
 				icon: fresa,
 			},
 			"azucar_glas": {
-				name: "azúcar glas",
+				name: "azucar_glas",
 				icon: azucarGlas,
 			},
 			"borraja": {
@@ -3054,15 +3054,15 @@ const glassware = {
 				icon: borraja,
 			},
 			"almendras_en_salmuera": {
-				name: "almendras en salmuera",
+				name: "almendras_en_salmuera",
 				icon: almendrasEnSalmuera,
 			},
 			"paper_plane": {
-				name: "paper plane",
+				name: "paper_plane",
 				icon: paperPlane,
 			},
 			"uva_sin_semilla": {
-				name: "uva verde sin semilla",
+				name: "uva_sin_semilla",
 				icon: uvaVerdeSinSemilla,
 			},
 			"tomillo": {
@@ -3070,11 +3070,11 @@ const glassware = {
 				icon: tomillo,
 			},
 			"palito_de_paleta": {
-				name: "palito de paleta",
+				name: "palito_de_paleta",
 				icon: palitoDePaleta,
 			},
 			"pina": {
-				name: "piña",
+				name: "pina",
 				icon: pina,
 			},
 			"toronja": {
@@ -3086,11 +3086,11 @@ const glassware = {
 				icon: popote,
 			},
 			"nuez_moscada": {
-				name: "nuez moscada",
+				name: "nuez_moscada",
 				icon: nuezMoscada,
 			},
 			"jalapeno": {
-				name: "jalapeño",
+				name: "jalapeno",
 				icon: jalapeno,
 			},
 			"romero": {
@@ -3115,43 +3115,43 @@ const glassware = {
 		},
 		ganish: {
 			"ice_cube": {
-				name: "hielo",
+				name: "ice_cube",
 				icon: hielo,
 			},
 			"lemon": {
-				name: "limón",
+				name: "lemon",
 				icon: limon,
 			},
 			"orange": {
-				name: "naranja",
+				name: "orange",
 				icon: naranja,
 			},
 			"cherries": {
-				name: "cerezas",
+				name: "cherries",
 				icon: cerezas,
 			},
 			"olives_cheese": {
-				name: "aceitunas con queso",
+				name: "olives_cheese",
 				icon: aceitunasConQueso,
 			},
 			"ginger": {
-				name: "jengibre",
+				name: "ginger",
 				icon: jengibre,
 			},
 			"mint": {
-				name: "menta",
+				name: "mint",
 				icon: menta,
 			},
 			"coffee_beans": {
-				name: "granos de café",
+				name: "coffee_beans",
 				icon: granosDeCafe,
 			},
 			"almond": {
-				name: "almendra",
+				name: "almond",
 				icon: almendra,
 			},
 			"basil": {
-				name: "albahaca",
+				name: "basil",
 				icon: albahaca,
 			},
 			"lima": {
@@ -3171,7 +3171,7 @@ const glassware = {
 				icon: fresa,
 			},
 			"azucar_glas": {
-				name: "azúcar glas",
+				name: "azucar_glas",
 				icon: azucarGlas,
 			},
 			"borraja": {
@@ -3179,15 +3179,15 @@ const glassware = {
 				icon: borraja,
 			},
 			"almendras_en_salmuera": {
-				name: "almendras en salmuera",
+				name: "almendras_en_salmuera",
 				icon: almendrasEnSalmuera,
 			},
 			"paper_plane": {
-				name: "paper plane",
+				name: "paper_plane",
 				icon: paperPlane,
 			},
 			"uva_sin_semilla": {
-				name: "uva verde sin semilla",
+				name: "uva_sin_semilla",
 				icon: uvaVerdeSinSemilla,
 			},
 			"tomillo": {
@@ -3195,11 +3195,11 @@ const glassware = {
 				icon: tomillo,
 			},
 			"palito_de_paleta": {
-				name: "palito de paleta",
+				name: "palito_de_paleta",
 				icon: palitoDePaleta,
 			},
 			"pina": {
-				name: "piña",
+				name: "pina",
 				icon: pina,
 			},
 			"toronja": {
@@ -3211,11 +3211,11 @@ const glassware = {
 				icon: popote,
 			},
 			"nuez_moscada": {
-				name: "nuez moscada",
+				name: "nuez_moscada",
 				icon: nuezMoscada,
 			},
 			"jalapeno": {
-				name: "jalapeño",
+				name: "jalapeno",
 				icon: jalapeno,
 			},
 			"romero": {

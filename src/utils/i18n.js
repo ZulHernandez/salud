@@ -191,6 +191,10 @@ export const translations = {
 			"pina": "piña",
 			"toronja": "toronja",
 			"popote": "popote",
+			"nuez_moscada": "nuez moscada",
+			"jalapeno": "jalapeño",
+			"romero": "romero",
+			"pepino": "pepino",
 		},
 		drinks: {
 			"negroni": "negroni",
@@ -434,6 +438,10 @@ export const translations = {
 			"pina": "pineapple",
 			"toronja": "grapefruit",
 			"popote": "straw",
+			"nuez_moscada": "nutmeg",
+			"jalapeno": "jalapeno",
+			"romero": "rosemary",
+			"pepino": "cucumber",
 		},
 		drinks: {
 			"negroni": "negroni",
@@ -677,6 +685,10 @@ export const translations = {
 			"pina": "パイナップル",
 			"toronja": "グレープフルーツ",
 			"popote": "ストロー",
+			"nuez_moscada": "ナツメグ",
+			"jalapeno": "ハラペーニョ",
+			"romero": "ローズマリー",
+			"pepino": "きゅうり",
 		},
 		drinks: {
 			"negroni": "ネグローニ",
@@ -920,6 +932,10 @@ export const translations = {
 			"pina": "ананас",
 			"toronja": "грейпфрут",
 			"popote": "трубочка",
+			"nuez_moscada": "мускатный орех",
+			"jalapeno": "халапеньо",
+			"romero": "розмарин",
+			"pepino": "огурец",
 		},
 		drinks: {
 			"negroni": "негрони",
