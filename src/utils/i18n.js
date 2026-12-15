@@ -247,7 +247,17 @@ export const translations = {
 			"ramos gin fizz": "ramos gin fizz",
 			"rum swizzle": "rum swizzle",
 			"winter": "winter",
-		},
+					"irish coffee": "irish coffee",
+			"fire & brimstone": "fire & brimstone",
+			"mai tai": "mai tai",
+			"illegal margarita": "illegal margarita",
+			"three dots and dash": "three dots and dash",
+			"pink frozen margarita": "pink frozen margarita",
+			"christmas negroni": "christmas negroni",
+			"alpine negroni": "alpine negroni",
+			"maid in cuba": "maid in cuba",
+			"mezcalita": "mezcalita",
+},
 	},
 	en: {
 		"navbar-head-logo__h1": "Cheers!",
@@ -493,7 +503,18 @@ export const translations = {
 			"pisco sour": "pisco sour",
 			"ramos gin fizz": "ramos gin fizz",
 			"rum swizzle": "rum swizzle",
-			"winter": "winter"
+			"winter": "winter",
+			"irish coffee": "irish coffee",
+			"fire & brimstone": "fire & brimstone",
+			"mai tai": "mai tai",
+			"illegal margarita": "illegal margarita",
+			"three dots and dash": "three dots and dash",
+			"pink frozen margarita": "pink frozen margarita",
+			"christmas negroni": "christmas negroni",
+			"alpine negroni": "alpine negroni",
+			"maid in cuba": "maid in cuba",
+			"mezcalita": "mezcalita",
+
 		}
 	},
 	ja: {
@@ -740,7 +761,18 @@ export const translations = {
 			"pisco sour": "ピスコサワー",
 			"ramos gin fizz": "ラモスジンフィズ",
 			"rum swizzle": "ラムスウィズル",
-			"winter": "ウィンター"
+			"winter": "ウィンター",
+			"irish coffee": "irish coffee",
+			"fire & brimstone": "fire & brimstone",
+			"mai tai": "mai tai",
+			"illegal margarita": "illegal margarita",
+			"three dots and dash": "three dots and dash",
+			"pink frozen margarita": "pink frozen margarita",
+			"christmas negroni": "christmas negroni",
+			"alpine negroni": "alpine negroni",
+			"maid in cuba": "maid in cuba",
+			"mezcalita": "mezcalita",
+
 		}
 	},
 	ru: {
@@ -987,7 +1019,18 @@ export const translations = {
 			"pisco sour": "писко сауэр",
 			"ramos gin fizz": "рамос джин физ",
 			"rum swizzle": "ром свизл",
-			"winter": "винтер"
+			"winter": "винтер",
+			"irish coffee": "ирландский кофе",
+			"fire & brimstone": "файр энд бримстоун",
+			"mai tai": "май тай",
+			"illegal margarita": "иллегал маргарита",
+			"three dots and dash": "три точки и тире",
+			"pink frozen margarita": "розовая замороженная маргарита",
+			"christmas negroni": "рождественский негрони",
+			"alpine negroni": "альпийский негрони",
+			"maid in cuba": "мейд ин куба",
+			"mezcalita": "мескалита",
+
 		}
 	},
 };
