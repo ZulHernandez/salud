@@ -33,6 +33,16 @@ const CoViewer = memo(({ drink, kind }) => {
 						height: drink.glass.glass.liquid.height,
 						marginTop: drink.glass.glass.liquid.marginTop,
 						marginLeft: drink.glass.glass.liquid.marginLeft || "0px",
+						// Opcional: algunos vasos (ver glassware.js, ej. "toddy")
+						// definen la forma del líquido calcada de la cavidad
+						// real, que deja prácticamente cero pared visible -se
+						// ve "pegado" al contorno-. `escala` encoge el relleno
+						// (clip incluido) desde su propio centro, dejando un
+						// borde de pared parejo en todo el contorno sin tocar
+						// la posición/alineación ya corregida.
+						transform: drink.glass.glass.liquid.escala
+							? `scale(${drink.glass.glass.liquid.escala})`
+							: undefined,
 					}}
 				>
 					{/* El relleno real vive en este div interno, anclado abajo

@@ -3002,6 +3002,11 @@ const glassware = {
 			// -se ve 'chueco'-. Verificado con una captura aislada
 			// (Playwright) comparando el relleno contra el SVG real.
 			marginLeft: "-44px",
+			// La cavidad real (este path) deja casi cero pared visible contra
+			// el contorno (ver CoViewer.jsx): se encoge el relleno un poco para
+			// que se note un borde de vaso parejo alrededor, como en el resto
+			// de los vasos del catálogo.
+			escala: 0.85,
 		},
 		ganish: {
 			"ice_cube": {
