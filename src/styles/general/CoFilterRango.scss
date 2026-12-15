@@ -1,0 +1,84 @@
+@use "../tokens/tokens.scss" as *;
+
+// Slider de dos manijas: dos <input type="range"> nativos ocupando
+// exactamente el mismo espacio (position: absolute, inset: 0), con su
+// track transparente e invisible a los clics -solo la "manija" (thumb)
+// de cada uno recibe eventos- para que ambos convivan sobre el mismo
+// riel visual sin estorbarse. El riel y el relleno coloreado entre las
+// dos manijas (filtro-rango-riel-relleno) son puro adorno debajo, no
+// reciben ningún evento.
+.filtro-rango {
+	@include fnFlex(column, flex-start, flex-start, 1rem);
+	width: 100%;
+
+	&-label {
+		@include fnFont(1.6rem, 600, normal, normal, $negro);
+		strong {
+			color: $rojo;
+		}
+	}
+
+	&-riel {
+		position: relative;
+		width: 100%;
+		height: 3rem;
+
+		&-relleno {
+			position: absolute;
+			top: 50%;
+			transform: translateY(-50%);
+			height: 0.4rem;
+			border-radius: 0.2rem;
+			background-color: $rojo;
+		}
+
+		// El track (la línea) de cada input vive debajo del relleno y es
+		// invisible -el relleno ya pinta el tramo elegido-; solo el thumb
+		// (la bolita) se ve y recibe clics/arrastre.
+		input[type="range"] {
+			position: absolute;
+			inset: 0;
+			width: 100%;
+			margin: 0;
+			background: transparent;
+			pointer-events: none;
+			-webkit-appearance: none;
+			appearance: none;
+
+			&::-webkit-slider-runnable-track {
+				background: rgba($negro, 0.15);
+				height: 0.4rem;
+				border-radius: 0.2rem;
+			}
+			&::-moz-range-track {
+				background: rgba($negro, 0.15);
+				height: 0.4rem;
+				border-radius: 0.2rem;
+			}
+
+			&::-webkit-slider-thumb {
+				-webkit-appearance: none;
+				appearance: none;
+				pointer-events: auto;
+				width: 2rem;
+				height: 2rem;
+				border-radius: 50%;
+				background: $rojo;
+				border: #fff 0.3rem solid;
+				box-shadow: 0 0 0 1px rgba($negro, 0.2);
+				cursor: pointer;
+				margin-top: -0.8rem;
+			}
+			&::-moz-range-thumb {
+				pointer-events: auto;
+				width: 2rem;
+				height: 2rem;
+				border-radius: 50%;
+				background: $rojo;
+				border: #fff 0.3rem solid;
+				box-shadow: 0 0 0 1px rgba($negro, 0.2);
+				cursor: pointer;
+			}
+		}
+	}
+}

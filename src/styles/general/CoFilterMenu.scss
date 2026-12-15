@@ -149,3 +149,67 @@
         }
     }
 }
+
+.colapsable-activos {
+    @include fnFlex(row, flex-start, flex-start, 1rem);
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+.colapsable-buscador {
+    @include fnFlex(row, flex-start, center, 1rem);
+    width: 100%;
+    border: rgba($negro, 0.2) solid 1px;
+    border-radius: 1rem;
+    padding: 1rem 1.5rem;
+    &:focus-within {
+        border-color: $rojo;
+    }
+    &-icono {
+        width: 1.6rem;
+        opacity: 0.5;
+        flex-shrink: 0;
+    }
+    input {
+        border: none;
+        outline: none;
+        background: transparent;
+        width: 100%;
+        @include fnFont(1.5rem, 500, normal, normal, $negro);
+        &::placeholder {
+            color: rgba($negro, 0.4);
+        }
+    }
+}
+
+.colapsable-buscador-resultados {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    max-height: 22rem;
+    overflow-y: auto;
+    @include fnFlex(column, flex-start, flex-start, 0.8rem);
+
+    li {
+        width: 100%;
+    }
+}
+
+.colapsable-buscador-vacio {
+    @include fnFont(1.4rem, 500, normal, normal, rgba($negro, 0.5));
+    padding: 0.5rem 0;
+}
+
+// Drawer en mobile/tablet: sin esto el panel abría con el mismo ancho fijo
+// de escritorio (34rem efectivos) sin importar el tamaño de pantalla -en
+// un viewport angosto se veía apachurrado contra el borde derecho en vez
+// de ocupar la pantalla como un drawer de verdad-. El estado cerrado
+// (.sidebar--close) no necesita su propio ajuste: -100rem ya alcanza para
+// sacar de pantalla un panel de 100dvw en cualquier celular.
+@media (max-width: 900px) {
+    .sidebar {
+        @include fnWidth(2rem, 2rem, 2rem, 2rem, 100dvw);
+        gap: 2rem;
+    }
+}

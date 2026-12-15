@@ -4,6 +4,7 @@ import { useGlassFilter } from "../components/context/GlassFilterContext";
 import { getCatalogoPromise } from "../utils/drinksSource";
 import { glassware_names } from "../utils/glassware";
 import { licoursNames } from "../utils/licours";
+import { useColorClusters } from "./useColorClusters";
 
 // De todo el universo de vasos/licores declarado en glassware.js/licours.js,
 // calcula cuáles de verdad dejan al menos un resultado si se agregan a los
@@ -21,6 +22,20 @@ export function useAvailableFilters() {
 	const { t, language } = useLanguage();
 	const { allFilters, searchQuery } = useGlassFilter();
 	const drinks = use(getCatalogoPromise());
+	const { baldes } = useColorClusters();
+
+	// Rango real de cantidad de ingredientes en TODO el catálogo (no solo
+	// lo que ya pasa otros filtros, mismo criterio que los baldes de color
+	// -ver useColorClusters-: así los topes del slider no se mueven solos
+	// según qué más esté activo, y un extremo ya elegido no deja de tener
+	// sentido de la nada).
+	const limitesIngredientes = useMemo(() => {
+		const cantidades = Object.values(drinks).map((d) => d.ingredients.length);
+		return {
+			min: Math.min(...cantidades),
+			max: Math.max(...cantidades),
+		};
+	}, [drinks]);
 
 	return useMemo(() => {
 		const searchLower = searchQuery.toLowerCase();
@@ -60,11 +75,11 @@ export function useAvailableFilters() {
 			)
 			.sort((a, b) => collator.compare(t(a.toLowerCase()), t(b.toLowerCase())));
 
-		return { vasosDisponibles, licoresDisponibles };
+		return { vasosDisponibles, licoresDisponibles, baldesColor: baldes, limitesIngredientes };
 		// IMPORTANTE: language debe estar en las deps para que se dispare el
 		// re-render del orden cuando cambia el idioma (mismo motivo que en
 		// useFilteredDrinks).
-	}, [drinks, allFilters, searchQuery, t, language]);
+	}, [drinks, allFilters, searchQuery, t, language, baldes, limitesIngredientes]);
 }
 
 export default useAvailableFilters;

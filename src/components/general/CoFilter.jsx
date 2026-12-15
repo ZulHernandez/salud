@@ -6,9 +6,9 @@ import licours from "../../utils/licours";
 import { useLanguage } from "../context/LanguageContext";
 import { useGlassFilter } from "../context/GlassFilterContext";
 
-const CoFilter = ({ text, type }) => {
+const CoFilter = ({ text, type, label }) => {
 	const { t } = useLanguage();
-	const { toggleGlass, toggleSpirit, allFilters } = useGlassFilter();
+	const { toggleGlass, toggleSpirit, toggleColor, allFilters } = useGlassFilter();
 
 	const technicalKey = text?.toLowerCase();
 
@@ -23,10 +23,17 @@ const CoFilter = ({ text, type }) => {
 	const handleToggle = () => {
 		if (type === "licours") {
 			toggleSpirit(text);
+		} else if (type === "color") {
+			toggleColor(text);
 		} else {
 			toggleGlass(text);
 		}
 	};
+
+	// Para los chips de color, `text` es un hex (ej. "#e9e2c6"), no una
+	// llave traducible -el nombre a mostrar viene del balde ya calculado
+	// por useColorClusters (ver CoFilterMenu), no de t()-.
+	const etiqueta = type === "color" ? label : t(technicalKey);
 
 	return (
 		<div
@@ -44,6 +51,17 @@ const CoFilter = ({ text, type }) => {
 						flexShrink: 0,
 					}}
 				></div>
+			) : type === "color" ? (
+				<div
+					style={{
+						backgroundColor: text,
+						width: "1rem",
+						height: "1rem",
+						borderRadius: "50%",
+						border: "#333 solid 2px",
+						flexShrink: 0,
+					}}
+				></div>
 			) : (
 				<>
 					<img
@@ -58,7 +76,7 @@ const CoFilter = ({ text, type }) => {
 					/>
 				</>
 			)}
-			<span>{t(technicalKey)}</span>
+			<span>{etiqueta}</span>
 			<img className="filter-toogle-close" src={close} alt="close" />
 		</div>
 	);

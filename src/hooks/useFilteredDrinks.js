@@ -4,11 +4,8 @@ import { useView } from "../components/context/ViewContext";
 import { useGlassFilter } from "../components/context/GlassFilterContext";
 import { useFavoritos } from "../components/context/FavoritosContext";
 import { getCatalogoPromise } from "../utils/drinksSource";
-import {
-	clusterizarColores,
-	compararPorHue,
-	obtenerColorTrago,
-} from "../utils/color";
+import { compararPorHue } from "../utils/color";
+import { useColorClusters } from "./useColorClusters";
 
 // Filtra, ordena (según el idioma activo) y agrupa el catálogo completo de
 // tragos -por inicial, o por color si la vista activa es "color" (ver más
@@ -20,18 +17,13 @@ import {
 // render hasta que el fetch de drinksSource resuelve (ver CatalogProvider,
 // que ahora vive dentro de un <Suspense>), y de ahí en adelante queda en
 // memoria para el resto de la sesión.
-// Igual de escala que el índice alfabético (~27 letras como mucho), para
-// que el navegador lateral de colores (CoColorIndex) siempre tenga
-// espacio de sobra para repartirlos con space-around en vez de
-// encogerlos hasta que se toquen.
-const MAX_GRUPOS_COLOR = 10;
-
 export function useFilteredDrinks() {
 	const { t, language } = useLanguage();
 	const { view } = useView();
-	const { allFilters, searchQuery, soloFavoritos } = useGlassFilter();
+	const { allFilters, searchQuery, soloFavoritos, activeColors, ingredientRange } = useGlassFilter();
 	const { esFavorito } = useFavoritos();
 	const drinks = use(getCatalogoPromise());
+	const { clusterPorTrago, baldes } = useColorClusters();
 
 	return useMemo(() => {
 		const collator = new Intl.Collator(language, {
@@ -60,7 +52,26 @@ export function useFilteredDrinks() {
 			// chips de cristalería/licores.
 			const matchesFavoritos = !soloFavoritos || esFavorito(key);
 
-			return matchesChips && matchesFavoritos && translatedName.includes(searchLower);
+			// Filtro por color (ver useColorClusters): el trago pertenece a
+			// alguno de los baldes elegidos. Sin colores activos, no filtra
+			// nada (igual que los demás filtros vacíos).
+			const matchesColor =
+				activeColors.length === 0 || activeColors.includes(clusterPorTrago.get(key));
+
+			// Filtro por cantidad de ingredientes (slider min-max, ver
+			// GlassFilterProvider/CoFilterMenu). null/null = sin filtro.
+			const cantidad = drink.ingredients.length;
+			const matchesIngredientes =
+				(ingredientRange.min == null || cantidad >= ingredientRange.min) &&
+				(ingredientRange.max == null || cantidad <= ingredientRange.max);
+
+			return (
+				matchesChips &&
+				matchesFavoritos &&
+				matchesColor &&
+				matchesIngredientes &&
+				translatedName.includes(searchLower)
+			);
 		});
 
 		// Vista "color" (ver ViewProvider/CoColorIndex): un grupo por CLÚSTER
@@ -77,26 +88,18 @@ export function useFilteredDrinks() {
 		// siguen ordenando por nombre traducido para que el orden no "baile"
 		// entre renders.
 		if (view === "color") {
-			const coloresPorTrago = filtered.map(
-				([, data]) => obtenerColorTrago(data),
-			);
-			const coloresUnicos = [...new Set(coloresPorTrago)];
-			const mapaClusters = clusterizarColores(
-				coloresUnicos,
-				MAX_GRUPOS_COLOR,
-			);
-
-			const groups = filtered.reduce((acc, [key, data]) => {
-				const color = obtenerColorTrago(data);
-				const representante = mapaClusters.get(color);
-				let group = acc.find((g) => g.letter === representante);
-				if (!group) {
-					group = { letter: representante, drinks: [] };
-					acc.push(group);
-				}
-				group.drinks.push({ key, ...data });
-				return acc;
-			}, []);
+			// Mismos baldes que calcula useColorClusters (compartido con el
+			// filtro por color): un grupo por representante, aunque ya no
+			// queden tragos de ese balde entre los filtrados (el balde
+			// simplemente sale vacío y no se muestra).
+			const groups = baldes
+				.map(({ hex }) => ({
+					letter: hex,
+					drinks: filtered
+						.filter(([key]) => clusterPorTrago.get(key) === hex)
+						.map(([key, data]) => ({ key, ...data })),
+				}))
+				.filter((group) => group.drinks.length > 0);
 
 			groups.forEach((group) => {
 				group.drinks.sort((a, b) => collator.compare(t(a.key), t(b.key)));
@@ -126,7 +129,7 @@ export function useFilteredDrinks() {
 
 		// IMPORTANTE: language y view deben estar en las deps para que se
 		// dispare el re-render (view decide el criterio de agrupado).
-	}, [drinks, language, view, searchQuery, allFilters, soloFavoritos, esFavorito, t]);
+	}, [drinks, language, view, searchQuery, allFilters, soloFavoritos, esFavorito, t, activeColors, ingredientRange, clusterPorTrago, baldes]);
 }
 
 export default useFilteredDrinks;
