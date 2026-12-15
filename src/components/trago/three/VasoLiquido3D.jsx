@@ -14,6 +14,13 @@ import { calcularExplosion, DELTA_MAXIMO_ANIMACION, TOLERANCIA_ASENTADO, VELOCID
 // como dos láminas de vidrio de color superpuestas, mezclándose de verdad.
 const OPACIDAD_MAXIMA_CAPA = 0.7;
 
+// Cuánto se atenúa una capa que NO es la resaltada por la leyenda (ver
+// CoTragoViewer3D): se baja su opacidad a esta fracción de la que le
+// tocaría normalmente, nunca a 0 -que se siga adivinando que ahí hay
+// líquido ayuda a leer "esta es la fila resaltada" por contraste, en vez
+// de que el resto simplemente desaparezca-.
+const FACTOR_ATENUACION_LEYENDA = 0.25;
+
 // Fresnel de cada capa de líquido (mismo truco que ya usa el cascarón del
 // vaso, ver crearMaterialVidrioFresnel más abajo): el borde se ve un poco
 // más claro/menos saturado y más opaco que el centro, como el filo de una
@@ -223,18 +230,38 @@ function fijarOpacidadLiquido(material, opacidadBase) {
 // Es el patrón estándar de three.js/R3F para animar sin pasar por
 // re-renders de React; vive fuera del cuerpo de useFrame para que el
 // compilador no lo trate como "mutar un valor devuelto por un hook".
-function aplicarProgresoExplosion(grupos, materialesBanda, materialMezcla, progreso, offsetsExplosion) {
+function aplicarProgresoExplosion(
+	grupos,
+	materialesBanda,
+	materialMezcla,
+	progreso,
+	offsetsExplosion,
+	opacidadLiquido,
+	bandaResaltada,
+) {
 	grupos.forEach((grupo, index) => {
 		if (!grupo) return;
 		grupo.position.y = progreso * (offsetsExplosion[index] ?? 0);
 	});
-	materialesBanda.forEach((material) => {
-		fijarOpacidadLiquido(material, progreso * OPACIDAD_MAXIMA_CAPA);
+	materialesBanda.forEach((material, index) => {
+		const opacidadCapa = progreso * OPACIDAD_MAXIMA_CAPA * opacidadLiquido;
+		// Con la leyenda (ver CoTragoViewer3D): al pasar el mouse/foco sobre
+		// un ingrediente, su capa se queda a su opacidad normal y TODAS las
+		// demás se atenúan -nunca al revés, resaltando de más la elegida-,
+		// para que sea evidente cuál capa le corresponde a esa fila sin
+		// tener que cambiarle color ni tamaño.
+		const atenuar = bandaResaltada != null && bandaResaltada !== index;
+		fijarOpacidadLiquido(material, atenuar ? opacidadCapa * FACTOR_ATENUACION_LEYENDA : opacidadCapa);
 	});
-	fijarOpacidadLiquido(materialMezcla, 1 - progreso);
+	// opacidadLiquido (ver useFrame más abajo): 1 en mezclado/explotado, 0 en
+	// "vacío" -se multiplica acá en vez de en el estado de React porque es
+	// el mismo patrón de siempre en este archivo (animar mutando objetos
+	// three.js ya desreferenciados, cuadro a cuadro, nunca como atributo
+	// controlado por React)-.
+	fijarOpacidadLiquido(materialMezcla, (1 - progreso) * opacidadLiquido);
 }
 
-const VasoLiquido3D = ({ perfil, bandas, mixColor, exploded }) => {
+const VasoLiquido3D = ({ perfil, bandas, mixColor, exploded, liquidoVisible, bandaResaltada }) => {
 	const tieneGrosorReal = Boolean(perfil.perfilInterior);
 
 	const cascaronDelgadoGeo = useMemo(
@@ -336,29 +363,58 @@ const VasoLiquido3D = ({ perfil, bandas, mixColor, exploded }) => {
 	}, [materialMezcla, materialesBanda, cascaronMaterialDelgado, cascaronMaterialGrosorReal]);
 
 	const progresoRef = useRef(0);
+	// Opacidad del líquido (mezcla + capas), por separado del progreso
+	// mezcla<->explosión: el modo "vacío" (ver CoTragoViewer3D) no cambia la
+	// separación de las capas ni el encuadre de cámara -reusa el mismo
+	// "mezclado"-, solo desvanece el líquido a 0 dejando el vaso solo. Un
+	// damp propio (mismo patrón que progresoRef) para que entrar/salir de
+	// vacío también se sienta animado y no como un corte seco.
+	const opacidadLiquidoRef = useRef(1);
 	const gruposBandaRef = useRef([]);
 
 	useFrame(({ size, invalidate }, delta) => {
-		const objetivo = exploded ? 1 : 0;
 		// Ver DELTA_MAXIMO_ANIMACION en animacionExplosion.js: con
 		// frameloop="demand" el delta del primer cuadro tras estar quieto
 		// puede ser enorme (todo el tiempo real idle), y sin este límite el
 		// damp saltaría casi entero al objetivo de golpe en vez de animar.
-		const siguiente = THREE.MathUtils.damp(
-			progresoRef.current,
-			objetivo,
-			VELOCIDAD_ANIMACION,
-			Math.min(delta, DELTA_MAXIMO_ANIMACION),
-		);
+		// Se comparte entre los dos damp de este cuadro (progreso y
+		// opacidadLiquido) por la misma razón de siempre: mismo reloj, mismo
+		// límite, para que ninguno se adelante al otro.
+		const deltaAnimacion = Math.min(delta, DELTA_MAXIMO_ANIMACION);
+
+		const objetivo = exploded ? 1 : 0;
+		const siguiente = THREE.MathUtils.damp(progresoRef.current, objetivo, VELOCIDAD_ANIMACION, deltaAnimacion);
 		progresoRef.current = siguiente;
+
+		const objetivoOpacidadLiquido = liquidoVisible ? 1 : 0;
+		const siguienteOpacidadLiquido = THREE.MathUtils.damp(
+			opacidadLiquidoRef.current,
+			objetivoOpacidadLiquido,
+			VELOCIDAD_ANIMACION,
+			deltaAnimacion,
+		);
+		opacidadLiquidoRef.current = siguienteOpacidadLiquido;
+
 		const { offsets } = calcularExplosion(perfil, bandas, size.height);
-		aplicarProgresoExplosion(gruposBandaRef.current, materialesBanda, materialMezcla, siguiente, offsets);
+		aplicarProgresoExplosion(
+			gruposBandaRef.current,
+			materialesBanda,
+			materialMezcla,
+			siguiente,
+			offsets,
+			siguienteOpacidadLiquido,
+			bandaResaltada,
+		);
 
 		// Con frameloop="demand" (ver CoTragoViewer3D) este useFrame también
 		// tiene que seguir pidiendo renders mientras su propio progreso
 		// (independiente del de la cámara, ver el comentario de
-		// VELOCIDAD_ANIMACION en animacionExplosion.js) no haya convergido.
-		if (Math.abs(siguiente - objetivo) > TOLERANCIA_ASENTADO) {
+		// VELOCIDAD_ANIMACION en animacionExplosion.js) o la opacidad del
+		// líquido no hayan convergido.
+		const siguenAnimando =
+			Math.abs(siguiente - objetivo) > TOLERANCIA_ASENTADO ||
+			Math.abs(siguienteOpacidadLiquido - objetivoOpacidadLiquido) > TOLERANCIA_ASENTADO;
+		if (siguenAnimando) {
 			invalidate();
 		}
 	});

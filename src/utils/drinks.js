@@ -2060,6 +2060,442 @@ const drinks = {
 		],
 		mix_color: "#ab570d",
 	},
+	"irish coffee": {
+		name: "irish coffee",
+		glass: {
+			name: "toddy",
+			glass: glassware["toddy"],
+		},
+		ingredients: [
+			{ alcohol: licours["heavy cream"], quantity: 30 },
+			{ alcohol: licours["filter coffee"], quantity: 60 },
+			{ alcohol: licours["brown sugar syrup"], quantity: 10 },
+			{ alcohol: licours["irish whiskey"], quantity: 30 },
+		],
+		ganish: [
+			glassware["toddy"].ganish.coffee_beans,
+			glassware["toddy"].ganish.nuez_moscada,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 163,
+			alcVol: 6.79,
+		},
+		preparacion: [
+			"calienta previamente un toddy sumergiéndolo en agua hirviendo",
+			"prepara un poco de nuez moscada rallada y algunos granos de café",
+		],
+		servir: [
+			"calienta y bate o agita la crema para montarla, si tienes un espumador puedes usarlo",
+			"vacía el agua caliente del vaso",
+			"vierte el whiskey, el sirope de azúcar moreno y el café caliente",
+			"mezcla ligeramente",
+			"agrega la crema buscando que flote sobre el liquido",
+		],
+		adorno: [
+			"adorno con un poco de ralladura de nuez y 3 granos de café tostado",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#1a0804",
+	},
+	"fire & brimstone": {
+		name: "fire & brimstone",
+		glass: {
+			name: "old fashioned",
+			glass: glassware["old fashioned"],
+		},
+		ingredients: [
+			{ alcohol: licours["agave syrup"], quantity: 7.5 },
+			{ alcohol: licours["lemon juice"], quantity: 20 },
+			{ alcohol: licours["triple sec liqueur"], quantity: 15 },
+			{ alcohol: licours["mezcal cristalino"], quantity: 45 },
+		],
+		ganish: [
+			glassware["old fashioned"].ganish.ice_cube,
+			glassware["old fashioned"].ganish.jalapeno,
+			glassware["old fashioned"].ganish.lima,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: null,
+			alcVol: null,
+		},
+		preparacion: [
+			"enfría previamente un old fashioned",
+			"prepara un poco de cáscara de lima",
+		],
+		servir: [
+			"macera algunos chiles sin semillas en el fondo del shaker",
+			"agrega el resto de ingrediente y agita con hielo",
+			"cuela en el vaso lleno de hielo",
+		],
+		adorno: [
+			"exprime un poco de la cascara sobre el trago y usa como adorno",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#e0d2a7",
+	},
+	"mai tai": {
+		name: "mai tai",
+		glass: {
+			name: "old fashioned",
+			glass: glassware["old fashioned"],
+		},
+		ingredients: [
+			{ alcohol: licours["saline solution"], quantity: 0.5 },
+			{ alcohol: licours["absinthe"], quantity: 0.5 },
+			{ alcohol: licours["white crème de menthe liqueur"], quantity: 2.5 },
+			{ alcohol: licours["falernum liqueur"], quantity: 7.5 },
+			{ alcohol: licours["amaretto liqueur"], quantity: 7.5 },
+			{ alcohol: licours["almond sugar syrup"], quantity: 7.5 },
+			{ alcohol: licours["lime juice"], quantity: 22.5 },
+			{ alcohol: licours["dry curaçao liqueur"], quantity: 15 },
+			{ alcohol: licours["pineapple rum"], quantity: 30 },
+			{ alcohol: licours["caribbean blended rum"], quantity: 30 },
+		],
+		ganish: [
+			glassware["old fashioned"].ganish.cherries,
+			glassware["old fashioned"].ganish.ice_cube,
+			glassware["old fashioned"].ganish.lemon,
+			glassware["old fashioned"].ganish.mint,
+			glassware["old fashioned"].ganish.pina,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 271,
+			alcVol: 20.58,
+		},
+		preparacion: [
+			"enfría previamente un old fashioned",
+			"prepara la cáscara la mitad de un limón, hojas de menta y un palillo con piña y cerezas ensartadas",
+		],
+		servir: [
+			"agita todos los ingredientes con hielo",
+			"cuela en el vaso lleno de hielo triturado",
+		],
+		adorno: [
+			"adorna con la cáscara, las hojas y la fruta ensartada",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#d4ab40",
+	},
+	"illegal margarita": {
+		name: "illegal margarita",
+		glass: {
+			name: "coupe - coupette - champagne",
+			glass: glassware["coupe - coupette - champagne"],
+		},
+		ingredients: [
+			{ alcohol: licours["saline solution"], quantity: 0.5 },
+			{ alcohol: licours["egg white"], quantity: 10 },
+			{ alcohol: licours["sugar syrup \"rich\""], quantity: 10 },
+			{ alcohol: licours["lime juice"], quantity: 22.5 },
+			{ alcohol: licours["maraschino liqueur"], quantity: 5 },
+			{ alcohol: licours["falernum liqueur"], quantity: 15 },
+			{ alcohol: licours["jamaican white rum"], quantity: 15 },
+			{ alcohol: licours["mezcal cristalino"], quantity: 30 },
+		],
+		ganish: [
+			glassware["coupe - coupette - champagne"].ganish.lemon,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 195,
+			alcVol: 18.02,
+		},
+		preparacion: [
+			"enfría previamente una copa",
+			"prepara un poco de cáscara de limón y una rodaja deshidratada también de limón",
+		],
+		servir: [
+			"agita todos los ingredientes con hielo",
+			"vuelve a agitar sin hielo para emulsificar",
+			"cuela en la copa fría",
+		],
+		adorno: [
+			"exprime un poco de la cáscara de limón en el trago y descarta",
+			"deja la rodaja deshidrata de limón flotando en el trago",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#d4c6a0",
+	},
+	"three dots and dash": {
+		name: "three dots and dash",
+		glass: {
+			name: "tiki",
+			glass: glassware["tiki"],
+		},
+		ingredients: [
+			{ alcohol: licours["aromatic bitters"], quantity: 0.5 },
+			{ alcohol: licours["honey syrup"], quantity: 15 },
+			{ alcohol: licours["orange juice"], quantity: 15 },
+			{ alcohol: licours["lime juice"], quantity: 15 },
+			{ alcohol: licours["allspice liqueur"], quantity: 7.5 },
+			{ alcohol: licours["falernum liqueur"], quantity: 7.5 },
+			{ alcohol: licours["caribbean blended rum"], quantity: 15 },
+			{ alcohol: licours["cane juice rum"], quantity: 45 },
+		],
+		ganish: [
+			glassware["tiki"].ganish.cherries,
+			glassware["tiki"].ganish.pina,
+			glassware["tiki"].ganish.popote,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 268,
+			alcVol: 22.24,
+		},
+		preparacion: [
+			"enfría previamente el tiki",
+			"prepara un palillo con 3 carezas y una rectángulo grande de piña (referencia al nombre)",
+		],
+		servir: [
+			"mezcla rápidamente todos los ingredientes con aprox. 7oz de hielo triturado y viértelo al tiki",
+		],
+		adorno: [
+			"usa la brocheta de fruta como adorno",
+			"sírvelo con un popote",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#f6c76c",
+	},
+	"pink frozen margarita": {
+		name: "pink frozen margarita",
+		glass: {
+			name: "coupe - coupette - champagne",
+			glass: glassware["coupe - coupette - champagne"],
+		},
+		ingredients: [
+			{ alcohol: licours["agave syrup"], quantity: 20 },
+			{ alcohol: licours["lime juice"], quantity: 20 },
+			{ alcohol: licours["campari-style liqueur"], quantity: 10 },
+			{ alcohol: licours["triple sec liqueur"], quantity: 20 },
+			{ alcohol: licours["plata tequila"], quantity: 30 },
+		],
+		ganish: [
+			glassware["coupe - coupette - champagne"].ganish.lemon,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: null,
+			alcVol: null,
+		},
+		preparacion: [
+			"enfría previamente una copa",
+			"prepara una rodaja de limón",
+		],
+		servir: [
+			"mezcla sin hielo todos los ingredientes",
+			"agrega unas 7oz de hielo triturado y mezcla un poco más",
+			"viértelo en la copa fría",
+		],
+		adorno: [
+			"adorna con la rodaja de limón",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#d79669",
+	},
+	"christmas negroni": {
+		name: "christmas negroni",
+		glass: {
+			name: "old fashioned",
+			glass: glassware["old fashioned"],
+		},
+		ingredients: [
+			{ alcohol: licours["falernum liqueur"], quantity: 2.5 },
+			{ alcohol: licours["sloe gin liqueur"], quantity: 5 },
+			{ alcohol: licours["campari-style liqueur"], quantity: 10 },
+			{ alcohol: licours["becherovka liqueur"], quantity: 15 },
+			{ alcohol: licours["vermouth antica"], quantity: 30 },
+			{ alcohol: licours["london dry gin"], quantity: 30 },
+		],
+		ganish: [
+			glassware["old fashioned"].ganish.ice_cube,
+			glassware["old fashioned"].ganish.orange,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: null,
+			alcVol: 23.21,
+		},
+		preparacion: [
+			"enfría previamente un old fashioned",
+			"prepara una rodaja de naranja",
+		],
+		servir: [
+			"mezcla todos los ingredientes con hielo",
+			"cuela sobre un vaso con hielo, preferentemente un bloque grande de hielo",
+		],
+		adorno: [
+			"exprime un poco de la rodaja de naranja y úsala como adorno",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#f4570b",
+	},
+	"alpine negroni": {
+		name: "alpine negroni",
+		glass: {
+			name: "old fashioned",
+			glass: glassware["old fashioned"],
+		},
+		ingredients: [
+			{ alcohol: licours["saline solution"], quantity: 0.5 },
+			{ alcohol: licours["lemon bitters"], quantity: 0.5 },
+			{ alcohol: licours["white crème de menthe liqueur"], quantity: 5 },
+			{ alcohol: licours["génépy liqueur"], quantity: 15 },
+			{ alcohol: licours["americano bianco"], quantity: 22.5 },
+			{ alcohol: licours["gentiane liqueur"], quantity: 22.5 },
+			{ alcohol: licours["london dry gin"], quantity: 30 },
+		],
+		ganish: [
+			glassware["old fashioned"].ganish.ice_cube,
+			glassware["old fashioned"].ganish.romero,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 203,
+			alcVol: 20.08,
+		},
+		preparacion: [
+			"enfría previamente un old fashioned",
+			"prepara una ramita de romero",
+		],
+		servir: [
+			"mezcla todos los ingredientes con hielo",
+			"cuela en el vaso frío con hielo, preferiblemente en un bloque grande de hielo",
+		],
+		adorno: [
+			"agrega el romero como decoración",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#fcfacd",
+	},
+	"maid in cuba": {
+		name: "maid in cuba",
+		glass: {
+			name: "coupe - coupette - champagne",
+			glass: glassware["coupe - coupette - champagne"],
+		},
+		ingredients: [
+			{ alcohol: licours["soda water"], quantity: 10, chill: true },
+			{ alcohol: licours["sugar syrup \"rich\""], quantity: 15 },
+			{ alcohol: licours["lime juice"], quantity: 22.5 },
+			{ alcohol: licours["light white rum"], quantity: 60 },
+			{ alcohol: licours["absinthe"], quantity: 2.5 },
+		],
+		ganish: [
+			glassware["coupe - coupette - champagne"].ganish.pepino,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: null,
+			alcVol: null,
+		},
+		preparacion: [
+			"enfría previamente una copa",
+			"prepara una rodaja de pepino",
+		],
+		servir: [
+			"enjuaga la copa con absinthe mojando todo el cuerpo interior de la copa, descarta el exceso",
+			"macera un poco de pepino con menta en el fondo del shaker",
+			"agrega el ron, el jugo de limón y el azúcar, y agita con hielo",
+			"cuela en la copa fría con el enjuague previo de absinthe",
+			"llena con agua gasificada",
+		],
+		adorno: [
+			"adorna con una rodaja de pepino flotando",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#d5cc94",
+	},
+	"mezcalita": {
+		name: "mezcalita",
+		glass: {
+			name: "old fashioned",
+			glass: glassware["old fashioned"],
+		},
+		ingredients: [
+			{ alcohol: licours["saline solution"], quantity: 0.5 },
+			{ alcohol: licours["agave syrup"], quantity: 5 },
+			{ alcohol: licours["orange juice"], quantity: 15 },
+			{ alcohol: licours["lime juice"], quantity: 22.5 },
+			{ alcohol: licours["triple sec liqueur"], quantity: 22.5 },
+			{ alcohol: licours["mezcal cristalino"], quantity: 45 },
+		],
+		ganish: [
+			glassware["old fashioned"].ganish.ice_cube,
+			glassware["old fashioned"].ganish.lemon,
+		],
+		unity: "ml",
+		infoAli: {
+			calories: 170,
+			alcVol: 18.66,
+		},
+		preparacion: [
+			"enfría previamente un old fashioned",
+			"escarcha con una combinación de polvo de chile, azúcar y sal usando juego de limón o naranja",
+			"prepara una rodaja de limón",
+		],
+		servir: [
+			"agita todos los ingredientes con hielo",
+			"cuela en el vaso lleno de hielo",
+		],
+		adorno: [
+			"adorna con la rodaja de limón",
+		],
+		historia: [
+		],
+		nutricion: [
+		],
+		referencias: [
+		],
+		mix_color: "#d8b74e",
+	},
 };
 
 export default drinks;

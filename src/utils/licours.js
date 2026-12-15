@@ -307,6 +307,58 @@ const licours = {
 		name: "allspice liqueur",
 		color: "#050202",
 	},
+	"irish whiskey": {
+		name: "irish whiskey",
+		color: "#954b03",
+	},
+	"filter coffee": {
+		name: "filter coffee",
+		color: "#8e0606",
+	},
+	"heavy cream": {
+		name: "heavy cream",
+		color: "#e8e1d6",
+	},
+	"pineapple rum": {
+		name: "pineapple rum",
+		color: "#ee9702",
+	},
+	"white crème de menthe liqueur": {
+		name: "white crème de menthe liqueur",
+		color: "#d8e5ec",
+	},
+	"absinthe": {
+		name: "absinthe",
+		color: "#5a4a06",
+	},
+	"jamaican white rum": {
+		name: "jamaican white rum",
+		color: "#eeeeee",
+	},
+	"cane juice rum": {
+		name: "cane juice rum",
+		color: "#f09702",
+	},
+	"becherovka liqueur": {
+		name: "becherovka liqueur",
+		color: "#cbb17c",
+	},
+	"sloe gin liqueur": {
+		name: "sloe gin liqueur",
+		color: "#9f2514",
+	},
+	"gentiane liqueur": {
+		name: "gentiane liqueur",
+		color: "#fedf4f",
+	},
+	"americano bianco": {
+		name: "americano bianco",
+		color: "#ecdfaf",
+	},
+	"lemon bitters": {
+		name: "lemon bitters",
+		color: "#99b05c",
+	},
 };
 
 export default licours;

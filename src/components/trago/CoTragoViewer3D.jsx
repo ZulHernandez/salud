@@ -159,7 +159,23 @@ function ActualizadorCamara({ perfil, bandas, exploded, controlsRef, encuadreBas
 const CoTragoViewer3D = ({ drink }) => {
 	const { t } = useLanguage();
 	const { perfil, bandas } = useLiquidBands3D(drink);
-	const [exploded, setExploded] = useState(false);
+
+	// Tres estados del visor en vez de un simple on/off: "mezclado" (como
+	// llega la copa), "explotado" (capas separadas, ver VasoLiquido3D) y
+	// "vacio" (solo el vaso, sin nada de líquido). La cámara solo distingue
+	// mezclado de explotado -"vacio" reusa el encuadre de "mezclado" tal
+	// cual, ver ActualizadorCamara más abajo, que sigue recibiendo un
+	// booleano-; lo único que "vacio" cambia es la opacidad del líquido
+	// (liquidoVisible, ver VasoLiquido3D).
+	const [modo, setModo] = useState("mezclado");
+	const explotado = modo === "explotado";
+	const liquidoVisible = modo !== "vacio";
+
+	// Qué capa (índice en `bandas`, ver useLiquidBands3D) está resaltada por
+	// la leyenda de ingredientes -null cuando no hay mouse/foco sobre
+	// ninguna fila, o sencillamente cuando no se está en modo "explotado"
+	// (la leyenda ni se pinta entonces, ver el render más abajo)-.
+	const [bandaResaltada, setBandaResaltada] = useState(null);
 
 	// Encuadre inicial: en reposo (sin explotar), el visor arranca
 	// encuadrando solo el vaso -el trago se ve lo más grande posible desde
@@ -178,6 +194,13 @@ const CoTragoViewer3D = ({ drink }) => {
 	);
 	const miraInicial = useMemo(() => [0, perfil.altura / 2, 0], [perfil.altura]);
 	const radioMaximoPerfil = useMemo(() => obtenerRadioMaximo(perfil), [perfil]);
+
+	// La leyenda se lee de arriba hacia abajo, como se ve la copa ya
+	// explotada: `bandas` viene de abajo hacia arriba (ver
+	// useLiquidBands3D), así que alcanza con recorrerla al revés -nunca se
+	// reordena `bandas` en sí, que tiene que seguir indexada tal cual para
+	// gruposBandaRef/materialesBanda dentro de VasoLiquido3D-.
+	const bandasLeyenda = useMemo(() => bandas.map((banda, indice) => ({ banda, indice })).reverse(), [bandas]);
 
 	const controlsRef = useRef(null);
 	// Flags simples compartidos con el interior del Canvas; no necesitan
@@ -230,6 +253,28 @@ const CoTragoViewer3D = ({ drink }) => {
 		estadoPuntero.current.resetting = false;
 	};
 
+	// Cambiar de modo también apaga cualquier resaltado de leyenda que haya
+	// quedado pendiente -si no, al volver a "explotado" después de pasar por
+	// "mezclado"/"vacio" con una fila todavía resaltada (ej. por foco de
+	// teclado) se vería una capa atenuada de más sin que el mouse siga
+	// encima-. Y como el modo en sí no es un atributo three.js (se lee por
+	// closure dentro de useFrame, igual que antes hacía `exploded`),
+	// frameloop="demand" sigue necesitando el invalidate manual de siempre
+	// para que el cambio se vea en el próximo cuadro.
+	const cambiarModo = (siguienteModo) => {
+		setModo(siguienteModo);
+		setBandaResaltada(null);
+		estadoPuntero.current.invalidate?.();
+	};
+
+	// Mismo razonamiento: resaltar o quitarle el resaltado a una fila de la
+	// leyenda tampoco es un atributo three.js, hay que despertar el render
+	// loop a mano.
+	const resaltarBanda = (indice) => {
+		setBandaResaltada(indice);
+		estadoPuntero.current.invalidate?.();
+	};
+
 	return (
 		<div className="detalle-viewer-3d">
 			<div className="detalle-viewer-3d-lienzo">
@@ -249,7 +294,9 @@ const CoTragoViewer3D = ({ drink }) => {
 						perfil={perfil}
 						bandas={bandas}
 						mixColor={drink.mix_color || drink.ingredients[0]?.alcohol?.color || "#8a5a3c"}
-						exploded={exploded}
+						exploded={explotado}
+						liquidoVisible={liquidoVisible}
+						bandaResaltada={bandaResaltada}
 					/>
 
 					<OrbitControls
@@ -264,7 +311,7 @@ const CoTragoViewer3D = ({ drink }) => {
 					<ActualizadorCamara
 						perfil={perfil}
 						bandas={bandas}
-						exploded={exploded}
+						exploded={explotado}
 						controlsRef={controlsRef}
 						encuadreBase={encuadreBase}
 						estadoPuntero={estadoPuntero}
@@ -273,25 +320,59 @@ const CoTragoViewer3D = ({ drink }) => {
 				</Canvas>
 			</div>
 
-			<button
-				type="button"
-				className={`detalle-viewer-3d-explotar${exploded ? " activo" : ""}`}
-				onClick={() => {
-					// El toggle en sí (exploded) no está escrito como atributo de
-					// un elemento three.js dentro del <Canvas> -VasoLiquido3D y
-					// ActualizadorCamara solo lo leen por closure dentro de su
-					// useFrame-, así que su cambio NO dispara la invalidación
-					// automática de r3f (esa solo ve commits sobre props de
-					// objetos three.js). Con frameloop="demand" hay que
-					// despertar el render loop a mano para que la animación
-					// mezcla <-> explosión arranque.
-					setExploded((valor) => !valor);
-					estadoPuntero.current.invalidate?.();
-				}}
-				aria-pressed={exploded}
-			>
-				{t(exploded ? "trago-detalle__ver-mezclado" : "trago-detalle__ver-capas")}
-			</button>
+			{/* Leyenda de ingredientes: solo tiene sentido con las capas ya
+			    separadas -mezclado/vacío no muestran nada que ligar a un
+			    nombre-. Pasar el mouse o el foco por una fila resalta esa
+			    capa en el 3D (ver bandaResaltada/VasoLiquido3D) sin tocar su
+			    color ni su tamaño. */}
+			{explotado && bandasLeyenda.length > 0 && (
+				<ul className="detalle-viewer-3d-leyenda">
+					{bandasLeyenda.map(({ banda, indice }) => (
+						<li
+							key={banda.key}
+							className={`detalle-viewer-3d-leyenda-item${bandaResaltada === indice ? " activa" : ""}`}
+							tabIndex={0}
+							onMouseEnter={() => resaltarBanda(indice)}
+							onMouseLeave={() => resaltarBanda(null)}
+							onFocus={() => resaltarBanda(indice)}
+							onBlur={() => resaltarBanda(null)}
+						>
+							<span className="detalle-viewer-3d-leyenda-color" style={{ backgroundColor: banda.color }} />
+							<span className="detalle-viewer-3d-leyenda-cantidad">
+								{banda.cantidad} {drink.unity}
+							</span>
+							<span className="detalle-viewer-3d-leyenda-nombre">{t(banda.nombre)}</span>
+						</li>
+					))}
+				</ul>
+			)}
+
+			<div className="detalle-viewer-3d-modos" role="group" aria-label={t("trago-detalle__viewer-modos-aria")}>
+				<button
+					type="button"
+					className={`detalle-viewer-3d-modo${modo === "mezclado" ? " activo" : ""}`}
+					onClick={() => cambiarModo("mezclado")}
+					aria-pressed={modo === "mezclado"}
+				>
+					{t("trago-detalle__ver-mezclado")}
+				</button>
+				<button
+					type="button"
+					className={`detalle-viewer-3d-modo${explotado ? " activo" : ""}`}
+					onClick={() => cambiarModo("explotado")}
+					aria-pressed={explotado}
+				>
+					{t("trago-detalle__ver-capas")}
+				</button>
+				<button
+					type="button"
+					className={`detalle-viewer-3d-modo${modo === "vacio" ? " activo" : ""}`}
+					onClick={() => cambiarModo("vacio")}
+					aria-pressed={modo === "vacio"}
+				>
+					{t("trago-detalle__ver-vacio")}
+				</button>
+			</div>
 		</div>
 	);
 };

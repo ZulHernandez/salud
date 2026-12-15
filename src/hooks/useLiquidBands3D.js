@@ -42,6 +42,13 @@ function construirBandas(layers, perfil) {
 		return {
 			key: `${capa.alcohol?.name ?? "ingrediente"}-${index}`,
 			color: capa.alcohol.color,
+			// Llave de traducción del ingrediente y su cantidad: no hacían
+			// falta hasta ahora (nada pintaba texto por banda), pero la
+			// leyenda de capas de CoTragoViewer3D sí necesita mostrar "qué es"
+			// cada una -mismos datos que ya muestra la ficha de ingredientes,
+			// nomás reempacados acá para no tener que ir a buscarlos aparte-.
+			nombre: capa.alcohol?.name,
+			cantidad: capa.quantity,
 			yBottom,
 			yTop,
 			orden: index,

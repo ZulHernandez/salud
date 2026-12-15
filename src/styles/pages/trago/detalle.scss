@@ -136,7 +136,7 @@
         // (.trago-detalle-visor, ya con su propio padding) le deje
         // disponible, en vez de quedarse en un cuadro chico de ancho fijo
         // (22rem) que dejaba aire sin usar a los lados cuando el visor es
-        // más ancho que eso -que es el caso normal, ver "width: 34rem" en
+        // más ancho que eso -que es el caso normal, ver "width: 44rem" en
         // .trago-detalle-visor-.
         width: 100%;
         flex: 1 1 auto;
@@ -154,7 +154,17 @@
                 }
             }
         }
-        &-explotar {
+        // Fila de 3 modos (mezclado/capas/vacío) en vez del único botón de
+        // antes: ahora los tres están siempre a la vista -se eligió no
+        // esconder ninguno detrás de un toggle- así que alcanza con
+        // envolverlos y dejar que se acomoden en wrap si el visor queda
+        // angosto.
+        &-modos {
+            @include fnFlex(row, center, center, 0.8rem);
+            flex-wrap: wrap;
+        }
+
+        &-modo {
             @include fnFont(1.2rem, 600, normal, normal, rgba($negro, 0.6));
             background-color: transparent;
             border: rgba($negro, 0.2) solid 1px;
@@ -170,6 +180,55 @@
                 background-color: $rojo;
                 border-color: $rojo;
                 color: white;
+            }
+        }
+
+        // Leyenda de ingredientes del modo "capas" (ver CoTragoViewer3D):
+        // una fila de píldoras -color + cantidad + nombre-, la misma idea
+        // que ya usa &-modos de envolver en vez de forzar una sola línea.
+        // Vive fuera del <Canvas> (es HTML normal, no three.js): el
+        // resaltado al pasar el mouse/foco es lo único que cruza hacia el
+        // 3D, vía la prop bandaResaltada.
+        &-leyenda {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            @include fnFlex(row, center, center, 0.8rem);
+            flex-wrap: wrap;
+
+            &-item {
+                @include fnFlex(row, flex-start, center, 0.6rem);
+                padding: 0.5rem 1rem;
+                border-radius: 2rem;
+                border: rgba($negro, 0.12) solid 1px;
+                cursor: default;
+                transition: all 0.15s ease;
+                outline: none;
+
+                &:hover,
+                &:focus-visible,
+                &.activa {
+                    border-color: $rojo;
+                    background-color: rgba($rojo, 0.06);
+                }
+            }
+
+            &-color {
+                width: 1.1rem;
+                height: 1.1rem;
+                border-radius: 50%;
+                flex-shrink: 0;
+            }
+
+            &-cantidad {
+                @include fnFont(1.2rem, 700, normal, normal, $negro);
+                white-space: nowrap;
+            }
+
+            &-nombre {
+                @include fnFont(1.2rem, 500, normal, normal, rgba($negro, 0.75));
+                white-space: nowrap;
             }
         }
     }

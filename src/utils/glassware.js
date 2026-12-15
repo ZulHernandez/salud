@@ -97,6 +97,10 @@ import palitoDePaleta from "../assets/icons/ganish/palito-de-paleta.svg";
 import pina from "../assets/icons/ganish/pina.svg";
 import toronja from "../assets/icons/ganish/toronja.svg";
 import popote from "../assets/icons/ganish/popote.svg";
+import nuezMoscada from "../assets/icons/ganish/nuez-moscada.svg";
+import jalapeno from "../assets/icons/ganish/jalapeno.svg";
+import romero from "../assets/icons/ganish/romero.svg";
+import pepino from "../assets/icons/ganish/pepino.svg";
 
 const glassware = {
 	"absinthe": {
@@ -205,6 +209,22 @@ const glassware = {
 			"popote": {
 				name: "popote",
 				icon: popote,
+			},
+			"nuez_moscada": {
+				name: "nuez moscada",
+				icon: nuezMoscada,
+			},
+			"jalapeno": {
+				name: "jalapeño",
+				icon: jalapeno,
+			},
+			"romero": {
+				name: "romero",
+				icon: romero,
+			},
+			"pepino": {
+				name: "pepino",
+				icon: pepino,
 			},
 		},
 	},
@@ -315,6 +335,22 @@ const glassware = {
 				name: "popote",
 				icon: popote,
 			},
+			"nuez_moscada": {
+				name: "nuez moscada",
+				icon: nuezMoscada,
+			},
+			"jalapeno": {
+				name: "jalapeño",
+				icon: jalapeno,
+			},
+			"romero": {
+				name: "romero",
+				icon: romero,
+			},
+			"pepino": {
+				name: "pepino",
+				icon: pepino,
+			},
 		},
 	},
 	"collins": {
@@ -423,6 +459,22 @@ const glassware = {
 			"popote": {
 				name: "popote",
 				icon: popote,
+			},
+			"nuez_moscada": {
+				name: "nuez moscada",
+				icon: nuezMoscada,
+			},
+			"jalapeno": {
+				name: "jalapeño",
+				icon: jalapeno,
+			},
+			"romero": {
+				name: "romero",
+				icon: romero,
+			},
+			"pepino": {
+				name: "pepino",
+				icon: pepino,
 			},
 		},
 	},
@@ -533,6 +585,22 @@ const glassware = {
 				name: "popote",
 				icon: popote,
 			},
+			"nuez_moscada": {
+				name: "nuez moscada",
+				icon: nuezMoscada,
+			},
+			"jalapeno": {
+				name: "jalapeño",
+				icon: jalapeno,
+			},
+			"romero": {
+				name: "romero",
+				icon: romero,
+			},
+			"pepino": {
+				name: "pepino",
+				icon: pepino,
+			},
 		},
 	},
 	"coupe - coupette - champagne": {
@@ -641,6 +709,22 @@ const glassware = {
 			"popote": {
 				name: "popote",
 				icon: popote,
+			},
+			"nuez_moscada": {
+				name: "nuez moscada",
+				icon: nuezMoscada,
+			},
+			"jalapeno": {
+				name: "jalapeño",
+				icon: jalapeno,
+			},
+			"romero": {
+				name: "romero",
+				icon: romero,
+			},
+			"pepino": {
+				name: "pepino",
+				icon: pepino,
 			},
 		},
 	},
@@ -751,6 +835,22 @@ const glassware = {
 				name: "popote",
 				icon: popote,
 			},
+			"nuez_moscada": {
+				name: "nuez moscada",
+				icon: nuezMoscada,
+			},
+			"jalapeno": {
+				name: "jalapeño",
+				icon: jalapeno,
+			},
+			"romero": {
+				name: "romero",
+				icon: romero,
+			},
+			"pepino": {
+				name: "pepino",
+				icon: pepino,
+			},
 		},
 	},
 	"flute": {
@@ -859,6 +959,22 @@ const glassware = {
 			"popote": {
 				name: "popote",
 				icon: popote,
+			},
+			"nuez_moscada": {
+				name: "nuez moscada",
+				icon: nuezMoscada,
+			},
+			"jalapeno": {
+				name: "jalapeño",
+				icon: jalapeno,
+			},
+			"romero": {
+				name: "romero",
+				icon: romero,
+			},
+			"pepino": {
+				name: "pepino",
+				icon: pepino,
 			},
 		},
 	},
@@ -969,6 +1085,22 @@ const glassware = {
 				name: "popote",
 				icon: popote,
 			},
+			"nuez_moscada": {
+				name: "nuez moscada",
+				icon: nuezMoscada,
+			},
+			"jalapeno": {
+				name: "jalapeño",
+				icon: jalapeno,
+			},
+			"romero": {
+				name: "romero",
+				icon: romero,
+			},
+			"pepino": {
+				name: "pepino",
+				icon: pepino,
+			},
 		},
 	},
 	"highball - hi ball": {
@@ -1077,6 +1209,22 @@ const glassware = {
 			"popote": {
 				name: "popote",
 				icon: popote,
+			},
+			"nuez_moscada": {
+				name: "nuez moscada",
+				icon: nuezMoscada,
+			},
+			"jalapeno": {
+				name: "jalapeño",
+				icon: jalapeno,
+			},
+			"romero": {
+				name: "romero",
+				icon: romero,
+			},
+			"pepino": {
+				name: "pepino",
+				icon: pepino,
 			},
 		},
 	},
@@ -1187,6 +1335,22 @@ const glassware = {
 				name: "popote",
 				icon: popote,
 			},
+			"nuez_moscada": {
+				name: "nuez moscada",
+				icon: nuezMoscada,
+			},
+			"jalapeno": {
+				name: "jalapeño",
+				icon: jalapeno,
+			},
+			"romero": {
+				name: "romero",
+				icon: romero,
+			},
+			"pepino": {
+				name: "pepino",
+				icon: pepino,
+			},
 		},
 	},
 	"julep": {
@@ -1295,6 +1459,22 @@ const glassware = {
 			"popote": {
 				name: "popote",
 				icon: popote,
+			},
+			"nuez_moscada": {
+				name: "nuez moscada",
+				icon: nuezMoscada,
+			},
+			"jalapeno": {
+				name: "jalapeño",
+				icon: jalapeno,
+			},
+			"romero": {
+				name: "romero",
+				icon: romero,
+			},
+			"pepino": {
+				name: "pepino",
+				icon: pepino,
 			},
 		},
 	},
@@ -1405,6 +1585,22 @@ const glassware = {
 				name: "popote",
 				icon: popote,
 			},
+			"nuez_moscada": {
+				name: "nuez moscada",
+				icon: nuezMoscada,
+			},
+			"jalapeno": {
+				name: "jalapeño",
+				icon: jalapeno,
+			},
+			"romero": {
+				name: "romero",
+				icon: romero,
+			},
+			"pepino": {
+				name: "pepino",
+				icon: pepino,
+			},
 		},
 	},
 	"martini": {
@@ -1513,6 +1709,22 @@ const glassware = {
 			"popote": {
 				name: "popote",
 				icon: popote,
+			},
+			"nuez_moscada": {
+				name: "nuez moscada",
+				icon: nuezMoscada,
+			},
+			"jalapeno": {
+				name: "jalapeño",
+				icon: jalapeno,
+			},
+			"romero": {
+				name: "romero",
+				icon: romero,
+			},
+			"pepino": {
+				name: "pepino",
+				icon: pepino,
 			},
 		},
 	},
@@ -1623,6 +1835,22 @@ const glassware = {
 				name: "popote",
 				icon: popote,
 			},
+			"nuez_moscada": {
+				name: "nuez moscada",
+				icon: nuezMoscada,
+			},
+			"jalapeno": {
+				name: "jalapeño",
+				icon: jalapeno,
+			},
+			"romero": {
+				name: "romero",
+				icon: romero,
+			},
+			"pepino": {
+				name: "pepino",
+				icon: pepino,
+			},
 		},
 	},
 	"nick & nora": {
@@ -1731,6 +1959,22 @@ const glassware = {
 			"popote": {
 				name: "popote",
 				icon: popote,
+			},
+			"nuez_moscada": {
+				name: "nuez moscada",
+				icon: nuezMoscada,
+			},
+			"jalapeno": {
+				name: "jalapeño",
+				icon: jalapeno,
+			},
+			"romero": {
+				name: "romero",
+				icon: romero,
+			},
+			"pepino": {
+				name: "pepino",
+				icon: pepino,
 			},
 		},
 	},
@@ -1841,6 +2085,22 @@ const glassware = {
 				name: "popote",
 				icon: popote,
 			},
+			"nuez_moscada": {
+				name: "nuez moscada",
+				icon: nuezMoscada,
+			},
+			"jalapeno": {
+				name: "jalapeño",
+				icon: jalapeno,
+			},
+			"romero": {
+				name: "romero",
+				icon: romero,
+			},
+			"pepino": {
+				name: "pepino",
+				icon: pepino,
+			},
 		},
 	},
 	"poco grande - piña colada": {
@@ -1949,6 +2209,22 @@ const glassware = {
 			"popote": {
 				name: "popote",
 				icon: popote,
+			},
+			"nuez_moscada": {
+				name: "nuez moscada",
+				icon: nuezMoscada,
+			},
+			"jalapeno": {
+				name: "jalapeño",
+				icon: jalapeno,
+			},
+			"romero": {
+				name: "romero",
+				icon: romero,
+			},
+			"pepino": {
+				name: "pepino",
+				icon: pepino,
 			},
 		},
 	},
@@ -2059,6 +2335,22 @@ const glassware = {
 				name: "popote",
 				icon: popote,
 			},
+			"nuez_moscada": {
+				name: "nuez moscada",
+				icon: nuezMoscada,
+			},
+			"jalapeno": {
+				name: "jalapeño",
+				icon: jalapeno,
+			},
+			"romero": {
+				name: "romero",
+				icon: romero,
+			},
+			"pepino": {
+				name: "pepino",
+				icon: pepino,
+			},
 		},
 	},
 	"sling": {
@@ -2167,6 +2459,22 @@ const glassware = {
 			"popote": {
 				name: "popote",
 				icon: popote,
+			},
+			"nuez_moscada": {
+				name: "nuez moscada",
+				icon: nuezMoscada,
+			},
+			"jalapeno": {
+				name: "jalapeño",
+				icon: jalapeno,
+			},
+			"romero": {
+				name: "romero",
+				icon: romero,
+			},
+			"pepino": {
+				name: "pepino",
+				icon: pepino,
 			},
 		},
 	},
@@ -2277,6 +2585,22 @@ const glassware = {
 				name: "popote",
 				icon: popote,
 			},
+			"nuez_moscada": {
+				name: "nuez moscada",
+				icon: nuezMoscada,
+			},
+			"jalapeno": {
+				name: "jalapeño",
+				icon: jalapeno,
+			},
+			"romero": {
+				name: "romero",
+				icon: romero,
+			},
+			"pepino": {
+				name: "pepino",
+				icon: pepino,
+			},
 		},
 	},
 	"sour": {
@@ -2385,6 +2709,22 @@ const glassware = {
 			"popote": {
 				name: "popote",
 				icon: popote,
+			},
+			"nuez_moscada": {
+				name: "nuez moscada",
+				icon: nuezMoscada,
+			},
+			"jalapeno": {
+				name: "jalapeño",
+				icon: jalapeno,
+			},
+			"romero": {
+				name: "romero",
+				icon: romero,
+			},
+			"pepino": {
+				name: "pepino",
+				icon: pepino,
 			},
 		},
 	},
@@ -2495,6 +2835,22 @@ const glassware = {
 				name: "popote",
 				icon: popote,
 			},
+			"nuez_moscada": {
+				name: "nuez moscada",
+				icon: nuezMoscada,
+			},
+			"jalapeno": {
+				name: "jalapeño",
+				icon: jalapeno,
+			},
+			"romero": {
+				name: "romero",
+				icon: romero,
+			},
+			"pepino": {
+				name: "pepino",
+				icon: pepino,
+			},
 		},
 	},
 	"tiki": {
@@ -2603,6 +2959,22 @@ const glassware = {
 			"popote": {
 				name: "popote",
 				icon: popote,
+			},
+			"nuez_moscada": {
+				name: "nuez moscada",
+				icon: nuezMoscada,
+			},
+			"jalapeno": {
+				name: "jalapeño",
+				icon: jalapeno,
+			},
+			"romero": {
+				name: "romero",
+				icon: romero,
+			},
+			"pepino": {
+				name: "pepino",
+				icon: pepino,
 			},
 		},
 	},
@@ -2713,6 +3085,22 @@ const glassware = {
 				name: "popote",
 				icon: popote,
 			},
+			"nuez_moscada": {
+				name: "nuez moscada",
+				icon: nuezMoscada,
+			},
+			"jalapeno": {
+				name: "jalapeño",
+				icon: jalapeno,
+			},
+			"romero": {
+				name: "romero",
+				icon: romero,
+			},
+			"pepino": {
+				name: "pepino",
+				icon: pepino,
+			},
 		},
 	},
 	"rocks": {
@@ -2821,6 +3209,22 @@ const glassware = {
 			"popote": {
 				name: "popote",
 				icon: popote,
+			},
+			"nuez_moscada": {
+				name: "nuez moscada",
+				icon: nuezMoscada,
+			},
+			"jalapeno": {
+				name: "jalapeño",
+				icon: jalapeno,
+			},
+			"romero": {
+				name: "romero",
+				icon: romero,
+			},
+			"pepino": {
+				name: "pepino",
+				icon: pepino,
 			},
 		},
 	},

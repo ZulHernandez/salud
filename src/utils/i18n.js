@@ -45,6 +45,8 @@ export const translations = {
 		"trago-detalle__no-encontrado__probar-azar": "probar algo al azar",
 		"trago-detalle__ver-capas": "ver capas",
 		"trago-detalle__ver-mezclado": "ver mezclado",
+		"trago-detalle__ver-vacio": "ver vacío",
+		"trago-detalle__viewer-modos-aria": "vista del visor",
 		glassware: {
 			"absinthe": "absenta",
 			"boston - pint": "cerveza - pinta",
@@ -286,6 +288,8 @@ export const translations = {
 		"trago-detalle__no-encontrado__probar-azar": "try something random",
 		"trago-detalle__ver-capas": "view layers",
 		"trago-detalle__ver-mezclado": "view mixed",
+		"trago-detalle__ver-vacio": "view empty",
+		"trago-detalle__viewer-modos-aria": "viewer view",
 		glassware: {
 			"absinthe": "absinthe",
 			"boston - pint": "boston - pint",
@@ -527,6 +531,8 @@ export const translations = {
 		"trago-detalle__no-encontrado__probar-azar": "ランダムに試す",
 		"trago-detalle__ver-capas": "レイヤーを見る",
 		"trago-detalle__ver-mezclado": "ミックスを見る",
+		"trago-detalle__ver-vacio": "空の状態を見る",
+		"trago-detalle__viewer-modos-aria": "ビューアーの表示",
 		glassware: {
 			"absinthe": "アブサン",
 			"boston - pint": "ボストン - パイント",
@@ -768,6 +774,8 @@ export const translations = {
 		"trago-detalle__no-encontrado__probar-azar": "попробовать наугад",
 		"trago-detalle__ver-capas": "посмотреть слои",
 		"trago-detalle__ver-mezclado": "посмотреть смешанным",
+		"trago-detalle__ver-vacio": "посмотреть пустым",
+		"trago-detalle__viewer-modos-aria": "вид визуализатора",
 		glassware: {
 			"absinthe": "абсент",
 			"boston - pint": "бостон - пинта",

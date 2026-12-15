@@ -2394,5 +2394,561 @@
 		"historia": [],
 		"nutricion": [],
 		"referencias": []
+	},
+	"irish coffee": {
+		"glass": "toddy",
+		"ingredients": [
+			{
+				"alcohol": "heavy cream",
+				"quantity": 30
+			},
+			{
+				"alcohol": "filter coffee",
+				"quantity": 60
+			},
+			{
+				"alcohol": "brown sugar syrup",
+				"quantity": 10
+			},
+			{
+				"alcohol": "irish whiskey",
+				"quantity": 30
+			}
+		],
+		"ganish": [
+			"coffee_beans",
+			"nuez_moscada"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": 163,
+			"alcVol": 6.79
+		},
+		"mix_color": "#1a0804",
+		"preparacion": [
+			"calienta previamente un toddy sumergiéndolo en agua hirviendo",
+			"prepara un poco de nuez moscada rallada y algunos granos de café"
+		],
+		"servir": [
+			"calienta y bate o agita la crema para montarla, si tienes un espumador puedes usarlo",
+			"vacía el agua caliente del vaso",
+			"vierte el whiskey, el sirope de azúcar moreno y el café caliente",
+			"mezcla ligeramente",
+			"agrega la crema buscando que flote sobre el liquido"
+		],
+		"adorno": [
+			"adorno con un poco de ralladura de nuez y 3 granos de café tostado"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
+	},
+	"fire & brimstone": {
+		"glass": "old fashioned",
+		"ingredients": [
+			{
+				"alcohol": "agave syrup",
+				"quantity": 7.5
+			},
+			{
+				"alcohol": "lemon juice",
+				"quantity": 20
+			},
+			{
+				"alcohol": "triple sec liqueur",
+				"quantity": 15
+			},
+			{
+				"alcohol": "mezcal cristalino",
+				"quantity": 45
+			}
+		],
+		"ganish": [
+			"ice_cube",
+			"jalapeno",
+			"lima"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": null,
+			"alcVol": null
+		},
+		"mix_color": "#e0d2a7",
+		"preparacion": [
+			"enfría previamente un old fashioned",
+			"prepara un poco de cáscara de lima"
+		],
+		"servir": [
+			"macera algunos chiles sin semillas en el fondo del shaker",
+			"agrega el resto de ingrediente y agita con hielo",
+			"cuela en el vaso lleno de hielo"
+		],
+		"adorno": [
+			"exprime un poco de la cascara sobre el trago y usa como adorno"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
+	},
+	"mai tai": {
+		"glass": "old fashioned",
+		"ingredients": [
+			{
+				"alcohol": "saline solution",
+				"quantity": 0.5
+			},
+			{
+				"alcohol": "absinthe",
+				"quantity": 0.5
+			},
+			{
+				"alcohol": "white crème de menthe liqueur",
+				"quantity": 2.5
+			},
+			{
+				"alcohol": "falernum liqueur",
+				"quantity": 7.5
+			},
+			{
+				"alcohol": "amaretto liqueur",
+				"quantity": 7.5
+			},
+			{
+				"alcohol": "almond sugar syrup",
+				"quantity": 7.5
+			},
+			{
+				"alcohol": "lime juice",
+				"quantity": 22.5
+			},
+			{
+				"alcohol": "dry curaçao liqueur",
+				"quantity": 15
+			},
+			{
+				"alcohol": "pineapple rum",
+				"quantity": 30
+			},
+			{
+				"alcohol": "caribbean blended rum",
+				"quantity": 30
+			}
+		],
+		"ganish": [
+			"cherries",
+			"ice_cube",
+			"lemon",
+			"mint",
+			"pina"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": 271,
+			"alcVol": 20.58
+		},
+		"mix_color": "#d4ab40",
+		"preparacion": [
+			"enfría previamente un old fashioned",
+			"prepara la cáscara la mitad de un limón, hojas de menta y un palillo con piña y cerezas ensartadas"
+		],
+		"servir": [
+			"agita todos los ingredientes con hielo",
+			"cuela en el vaso lleno de hielo triturado"
+		],
+		"adorno": [
+			"adorna con la cáscara, las hojas y la fruta ensartada"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
+	},
+	"illegal margarita": {
+		"glass": "coupe - coupette - champagne",
+		"ingredients": [
+			{
+				"alcohol": "saline solution",
+				"quantity": 0.5
+			},
+			{
+				"alcohol": "egg white",
+				"quantity": 10
+			},
+			{
+				"alcohol": "sugar syrup \"rich\"",
+				"quantity": 10
+			},
+			{
+				"alcohol": "lime juice",
+				"quantity": 22.5
+			},
+			{
+				"alcohol": "maraschino liqueur",
+				"quantity": 5
+			},
+			{
+				"alcohol": "falernum liqueur",
+				"quantity": 15
+			},
+			{
+				"alcohol": "jamaican white rum",
+				"quantity": 15
+			},
+			{
+				"alcohol": "mezcal cristalino",
+				"quantity": 30
+			}
+		],
+		"ganish": [
+			"lemon"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": 195,
+			"alcVol": 18.02
+		},
+		"mix_color": "#d4c6a0",
+		"preparacion": [
+			"enfría previamente una copa",
+			"prepara un poco de cáscara de limón y una rodaja deshidratada también de limón"
+		],
+		"servir": [
+			"agita todos los ingredientes con hielo",
+			"vuelve a agitar sin hielo para emulsificar",
+			"cuela en la copa fría"
+		],
+		"adorno": [
+			"exprime un poco de la cáscara de limón en el trago y descarta",
+			"deja la rodaja deshidrata de limón flotando en el trago"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
+	},
+	"three dots and dash": {
+		"glass": "tiki",
+		"ingredients": [
+			{
+				"alcohol": "aromatic bitters",
+				"quantity": 0.5
+			},
+			{
+				"alcohol": "honey syrup",
+				"quantity": 15
+			},
+			{
+				"alcohol": "orange juice",
+				"quantity": 15
+			},
+			{
+				"alcohol": "lime juice",
+				"quantity": 15
+			},
+			{
+				"alcohol": "allspice liqueur",
+				"quantity": 7.5
+			},
+			{
+				"alcohol": "falernum liqueur",
+				"quantity": 7.5
+			},
+			{
+				"alcohol": "caribbean blended rum",
+				"quantity": 15
+			},
+			{
+				"alcohol": "cane juice rum",
+				"quantity": 45
+			}
+		],
+		"ganish": [
+			"cherries",
+			"pina",
+			"popote"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": 268,
+			"alcVol": 22.24
+		},
+		"mix_color": "#f6c76c",
+		"preparacion": [
+			"enfría previamente el tiki",
+			"prepara un palillo con 3 carezas y una rectángulo grande de piña (referencia al nombre)"
+		],
+		"servir": [
+			"mezcla rápidamente todos los ingredientes con aprox. 7oz de hielo triturado y viértelo al tiki"
+		],
+		"adorno": [
+			"usa la brocheta de fruta como adorno",
+			"sírvelo con un popote"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
+	},
+	"pink frozen margarita": {
+		"glass": "coupe - coupette - champagne",
+		"ingredients": [
+			{
+				"alcohol": "agave syrup",
+				"quantity": 20
+			},
+			{
+				"alcohol": "lime juice",
+				"quantity": 20
+			},
+			{
+				"alcohol": "campari-style liqueur",
+				"quantity": 10
+			},
+			{
+				"alcohol": "triple sec liqueur",
+				"quantity": 20
+			},
+			{
+				"alcohol": "plata tequila",
+				"quantity": 30
+			}
+		],
+		"ganish": [
+			"lemon"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": null,
+			"alcVol": null
+		},
+		"mix_color": "#d79669",
+		"preparacion": [
+			"enfría previamente una copa",
+			"prepara una rodaja de limón"
+		],
+		"servir": [
+			"mezcla sin hielo todos los ingredientes",
+			"agrega unas 7oz de hielo triturado y mezcla un poco más",
+			"viértelo en la copa fría"
+		],
+		"adorno": [
+			"adorna con la rodaja de limón"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
+	},
+	"christmas negroni": {
+		"glass": "old fashioned",
+		"ingredients": [
+			{
+				"alcohol": "falernum liqueur",
+				"quantity": 2.5
+			},
+			{
+				"alcohol": "sloe gin liqueur",
+				"quantity": 5
+			},
+			{
+				"alcohol": "campari-style liqueur",
+				"quantity": 10
+			},
+			{
+				"alcohol": "becherovka liqueur",
+				"quantity": 15
+			},
+			{
+				"alcohol": "vermouth antica",
+				"quantity": 30
+			},
+			{
+				"alcohol": "london dry gin",
+				"quantity": 30
+			}
+		],
+		"ganish": [
+			"ice_cube",
+			"orange"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": null,
+			"alcVol": 23.21
+		},
+		"mix_color": "#f4570b",
+		"preparacion": [
+			"enfría previamente un old fashioned",
+			"prepara una rodaja de naranja"
+		],
+		"servir": [
+			"mezcla todos los ingredientes con hielo",
+			"cuela sobre un vaso con hielo, preferentemente un bloque grande de hielo"
+		],
+		"adorno": [
+			"exprime un poco de la rodaja de naranja y úsala como adorno"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
+	},
+	"alpine negroni": {
+		"glass": "old fashioned",
+		"ingredients": [
+			{
+				"alcohol": "saline solution",
+				"quantity": 0.5
+			},
+			{
+				"alcohol": "lemon bitters",
+				"quantity": 0.5
+			},
+			{
+				"alcohol": "white crème de menthe liqueur",
+				"quantity": 5
+			},
+			{
+				"alcohol": "génépy liqueur",
+				"quantity": 15
+			},
+			{
+				"alcohol": "americano bianco",
+				"quantity": 22.5
+			},
+			{
+				"alcohol": "gentiane liqueur",
+				"quantity": 22.5
+			},
+			{
+				"alcohol": "london dry gin",
+				"quantity": 30
+			}
+		],
+		"ganish": [
+			"ice_cube",
+			"romero"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": 203,
+			"alcVol": 20.08
+		},
+		"mix_color": "#fcfacd",
+		"preparacion": [
+			"enfría previamente un old fashioned",
+			"prepara una ramita de romero"
+		],
+		"servir": [
+			"mezcla todos los ingredientes con hielo",
+			"cuela en el vaso frío con hielo, preferiblemente en un bloque grande de hielo"
+		],
+		"adorno": [
+			"agrega el romero como decoración"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
+	},
+	"maid in cuba": {
+		"glass": "coupe - coupette - champagne",
+		"ingredients": [
+			{
+				"alcohol": "soda water",
+				"quantity": 10,
+				"chill": true
+			},
+			{
+				"alcohol": "sugar syrup \"rich\"",
+				"quantity": 15
+			},
+			{
+				"alcohol": "lime juice",
+				"quantity": 22.5
+			},
+			{
+				"alcohol": "light white rum",
+				"quantity": 60
+			},
+			{
+				"alcohol": "absinthe",
+				"quantity": 2.5
+			}
+		],
+		"ganish": [
+			"pepino"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": null,
+			"alcVol": null
+		},
+		"mix_color": "#d5cc94",
+		"preparacion": [
+			"enfría previamente una copa",
+			"prepara una rodaja de pepino"
+		],
+		"servir": [
+			"enjuaga la copa con absinthe mojando todo el cuerpo interior de la copa, descarta el exceso",
+			"macera un poco de pepino con menta en el fondo del shaker",
+			"agrega el ron, el jugo de limón y el azúcar, y agita con hielo",
+			"cuela en la copa fría con el enjuague previo de absinthe",
+			"llena con agua gasificada"
+		],
+		"adorno": [
+			"adorna con una rodaja de pepino flotando"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
+	},
+	"mezcalita": {
+		"glass": "old fashioned",
+		"ingredients": [
+			{
+				"alcohol": "saline solution",
+				"quantity": 0.5
+			},
+			{
+				"alcohol": "agave syrup",
+				"quantity": 5
+			},
+			{
+				"alcohol": "orange juice",
+				"quantity": 15
+			},
+			{
+				"alcohol": "lime juice",
+				"quantity": 22.5
+			},
+			{
+				"alcohol": "triple sec liqueur",
+				"quantity": 22.5
+			},
+			{
+				"alcohol": "mezcal cristalino",
+				"quantity": 45
+			}
+		],
+		"ganish": [
+			"ice_cube",
+			"lemon"
+		],
+		"unity": "ml",
+		"infoAli": {
+			"calories": 170,
+			"alcVol": 18.66
+		},
+		"mix_color": "#d8b74e",
+		"preparacion": [
+			"enfría previamente un old fashioned",
+			"escarcha con una combinación de polvo de chile, azúcar y sal usando juego de limón o naranja",
+			"prepara una rodaja de limón"
+		],
+		"servir": [
+			"agita todos los ingredientes con hielo",
+			"cuela en el vaso lleno de hielo"
+		],
+		"adorno": [
+			"adorna con la rodaja de limón"
+		],
+		"historia": [],
+		"nutricion": [],
+		"referencias": []
 	}
 }

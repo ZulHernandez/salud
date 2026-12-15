@@ -76,7 +76,20 @@
 		"crema batida": "#dfdcd2",
 		"gin": "#dadada",
 		"jamaican rum": "#f38500",
-		"allspice liqueur": "#050202"
+		"allspice liqueur": "#050202",
+		"irish whiskey": "#954b03",
+		"filter coffee": "#8e0606",
+		"heavy cream": "#e8e1d6",
+		"pineapple rum": "#ee9702",
+		"white crème de menthe liqueur": "#d8e5ec",
+		"absinthe": "#5a4a06",
+		"jamaican white rum": "#eeeeee",
+		"cane juice rum": "#f09702",
+		"becherovka liqueur": "#cbb17c",
+		"sloe gin liqueur": "#9f2514",
+		"gentiane liqueur": "#fedf4f",
+		"americano bianco": "#ecdfaf",
+		"lemon bitters": "#99b05c"
 	},
 	"nombresTragosPorIdioma": {
 		"es": {
