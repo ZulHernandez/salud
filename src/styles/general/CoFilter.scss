@@ -76,3 +76,16 @@
         }
     }
 }
+
+// Chip de color: sin nombre visible (ver CoFilter.jsx), solo el swatch
+// -se vuelve un círculo compacto en vez del pill alargado pensado para
+// ícono+texto, y el swatch crece un poco porque ahora es todo el
+// contenido, no un acompañante del texto.
+.filter-toogle--color {
+    padding: 0.6rem;
+    border-radius: 50%;
+    div {
+        width: 1.8rem !important;
+        height: 1.8rem !important;
+    }
+}

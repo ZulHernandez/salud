@@ -32,13 +32,19 @@ const CoFilter = ({ text, type, label }) => {
 
 	// Para los chips de color, `text` es un hex (ej. "#e9e2c6"), no una
 	// llave traducible -el nombre a mostrar viene del balde ya calculado
-	// por useColorClusters (ver CoFilterMenu), no de t()-.
+	// por useColorClusters (ver CoFilterMenu), no de t()-. No se pinta
+	// como texto (el usuario prefirió el swatch solo, sin "adivinarle"
+	// nombre a cada tono), pero se deja como title/aria-label para que
+	// el swatch siga siendo describible al pasar el mouse o con lector
+	// de pantalla.
 	const etiqueta = type === "color" ? label : t(technicalKey);
 
 	return (
 		<div
-			className={`filter-toogle${isActive ? "--active" : ""}`}
+			className={`filter-toogle${isActive ? "--active" : ""}${type === "color" ? " filter-toogle--color" : ""}`}
 			onClick={handleToggle} // <--- Ahora sí sabe qué filtrar
+			title={type === "color" ? etiqueta : undefined}
+			aria-label={type === "color" ? etiqueta : undefined}
 		>
 			{type === "licours" ? (
 				<div
@@ -76,7 +82,7 @@ const CoFilter = ({ text, type, label }) => {
 					/>
 				</>
 			)}
-			<span>{etiqueta}</span>
+			{type !== "color" && <span>{etiqueta}</span>}
 			<img className="filter-toogle-close" src={close} alt="close" />
 		</div>
 	);
