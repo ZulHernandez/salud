@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef } from "react";
-import { useFrame } from "@react-three/fiber";
+import { useFrame, useThree } from "@react-three/fiber";
 import * as THREE from "three";
 
 import { radioInteriorEnAltura } from "../../../utils/vasos3d/perfilesVasos3d";
@@ -371,6 +371,29 @@ const VasoLiquido3D = ({ perfil, bandas, mixColor, exploded, liquidoVisible, ban
 	// vacío también se sienta animado y no como un corte seco.
 	const opacidadLiquidoRef = useRef(1);
 	const gruposBandaRef = useRef([]);
+
+	// bandaResaltada es un prop "de golpe" (no se anima con damp, cambia de
+	// un valor a otro en el mismo instante en que el mouse entra/sale de una
+	// pill de la leyenda -ver CoTragoViewer3D-), a diferencia de exploded/
+	// liquidoVisible, cuyo propio damp en el useFrame de abajo ya se encarga
+	// de seguir pidiendo frames mientras no convergen. Si solo cambia
+	// bandaResaltada (ya estábamos asentados en "explotado"), el useFrame de
+	// abajo no vuelve a invalidar por su cuenta -siguenAnimando da false- así
+	// que, sin este efecto, el primer invalidate() que dispara el hover (ver
+	// resaltarBanda) puede alcanzar a pintar el cuadro ANTES de que React
+	// haya terminado de propagar el nuevo prop a este componente (la
+	// condición de carrera clásica de frameloop="demand": invalidate()
+	// agenda el próximo requestAnimationFrame, pero no garantiza que el
+	// commit de React ya haya corrido para entonces), dejando ese primer
+	// frame con el bandaResaltada viejo y sin que nada vuelva a pedir otro
+	// -hasta que alguna otra interacción (ej. un click, que sí dispara
+	// invalidate() por OrbitControls) fuerce un segundo cuadro y recién ahí
+	// se note el resaltado. useEffect corre después del commit, así que para
+	// cuando llama a invalidate() el prop ya está actualizado de verdad.
+	const invalidate = useThree((estado) => estado.invalidate);
+	useEffect(() => {
+		invalidate();
+	}, [bandaResaltada, invalidate]);
 
 	useFrame(({ size, invalidate }, delta) => {
 		// Ver DELTA_MAXIMO_ANIMACION en animacionExplosion.js: con
